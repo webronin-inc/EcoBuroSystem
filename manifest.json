@@ -1,16 +1,16 @@
 {
-  "version": "1.5.2.3",
+  "version": "1.5.2.4",
   "release_date": "2026-12-07",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.3/EcoBuroSystem-Setup-1.5.2.3.exe",
-  "sha256": "1fac5ef62c83f904e9d6f0e726d2b263d52ed27ff69bb926146c9b9444da1569",
-  "notes": "- **Хаб снова аккуратный, без прокрутки и обрезаний**: белый скроллбар убран полностью, высота карточки считается по реальному содержимому, окно подбирается ровно под сетку (1188×802 на рабочей области 1920×1040), между рядами отступ 8–28 px, кнопки внутри карточек.\n- **Сервер: агент больше не получает «Неизвестный путь /v1»** — запрос на базовый адрес /v1 (и /v1/, /v1/messages/) теперь считается тем же Messages-запросом. Это чинит случай, когда обычный чат отвечает, а агент падает. Требуется git pull + Reload на сервере.",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.4/EcoBuroSystem-Setup-1.5.2.4.exe",
+  "sha256": "2ec8913d5b3341f0780b2d3715e7d3dad36941720d7141cbc65a7f7bf2690aa1",
+  "notes": "- Журнал движка AI теперь пишется в **%APPDATA%\\PhotoEnjoyer\\dsh\\engine.log** — туда, где его всегда можно открыть без прав администратора (раньше при установке в Program Files он уходил в %TEMP% с непонятным именем).\n- Серверные правки для агента: GET /v1 отдаёт список моделей (а не «Неизвестный путь»), а отказы Messages пишутся в proxy.log строкой messages rejected ... reason=....",
   "plugins": [],
   "patch": {
-    "from_version": "1.5.2.2",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.3/patch-1.5.2.2-to-1.5.2.3.zip",
-    "sha256": "1a303db2e44aa284756199e2f4c62d6fce854d10e9a5357dbe214acea2074a72",
-    "size": 9429195
+    "from_version": "1.5.2.3",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.4/patch-1.5.2.3-to-1.5.2.4.zip",
+    "sha256": "68b64cf0df595302dba4b73721bfb8267291c1397ff476b767abff6cb06908d9",
+    "size": 9428965
   },
-  "signature": "4jL9EB99b8U5WdxTxMQsEqyBlkB+uKHquaKPmdBfZh9UqyViTfZj/e1gQAczhGdmEHecIVveGD8iDeF6s9TWDg=="
+  "signature": "NsGdGYZQgpUjV6vjyamdgvxyy+a6k9djMVKNNEFD4CAAhHcLDcxzBt7kd7Jlrdm8VZwAew9cFa01S11xiI+IBA=="
 }

@@ -1,16 +1,16 @@
 {
-  "version": "1.5.1.1",
+  "version": "1.5.1.2",
   "release_date": "2026-12-07",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.1.1/EcoBuroSystem-Setup-1.5.1.1.exe",
-  "sha256": "8ad351e079e7a72e382a7504838a2a8ad66fa5663af49fa092f31c36732359df",
-  "notes": "- Исправлен обрезанный хаб на небольших экранах и при высоком масштабе: окно больше не выходит за рабочую область, а после первого показа размер проверяется ещё раз — если Windows ужал окно, карточки пересчитываются и помещаются целиком (проверено на 900×600 и 960×620).\n- Убрано «уезжание» правого столбца и служебных иконок за край окна.",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.1.2/EcoBuroSystem-Setup-1.5.1.2.exe",
+  "sha256": "72baf93c65bb5605627d552c0d0b4812fd663c190b5ba5964e7251c842bc16aa",
+  "notes": "- Убран переключатель «КП | Договор» внутри окна документа: при переключении форма пропадала и оставался пустой экран. Теперь КП и Договор открываются отдельными окнами из хаба, как и раньше, — каждая форма строится заново и целиком.",
   "plugins": [],
   "patch": {
-    "from_version": "1.5.1.0",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.1.1/patch-1.5.1.0-to-1.5.1.1.zip",
-    "sha256": "8bf7ed9aa76d88f19f2f5fe347db88f4f4d446b8b067fc7da18ce618a24a22a7",
-    "size": 11598723
+    "from_version": "1.5.1.1",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.1.2/patch-1.5.1.1-to-1.5.1.2.zip",
+    "sha256": "acf65790fd7ee5c038b55a8085faa52733e4db405493e59908a6c4d166fa1396",
+    "size": 9401709
   },
-  "signature": "nrQRHJt13Hen1kXo8U2GkrfJQKFDo1ry/3+LCJ4kbrci8F3qMQ4JdIkTFqx9Smp1oEMC8N7LeBhSyZYU6MhwAw=="
+  "signature": "hA/og4U59QdEUGMn6BAEzpO08O9JijblcXethxlau9XmH69JvBcRWODclj1FGLU7k95KSxcfi77cZJ+oi5GDDQ=="
 }

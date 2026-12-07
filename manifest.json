@@ -1,16 +1,16 @@
 {
-  "version": "1.5.2.4",
+  "version": "1.5.2.5",
   "release_date": "2026-12-07",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.4/EcoBuroSystem-Setup-1.5.2.4.exe",
-  "sha256": "2ec8913d5b3341f0780b2d3715e7d3dad36941720d7141cbc65a7f7bf2690aa1",
-  "notes": "- Журнал движка AI теперь пишется в **%APPDATA%\\PhotoEnjoyer\\dsh\\engine.log** — туда, где его всегда можно открыть без прав администратора (раньше при установке в Program Files он уходил в %TEMP% с непонятным именем).\n- Серверные правки для агента: GET /v1 отдаёт список моделей (а не «Неизвестный путь»), а отказы Messages пишутся в proxy.log строкой messages rejected ... reason=....",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.5/EcoBuroSystem-Setup-1.5.2.5.exe",
+  "sha256": "6b663ea33b9205c9f630f9f8f82cf96f25bef06d4a9b10431acced5906e79452",
+  "notes": "- В журнал движка добавлена проверка **самого агентского эндпоинта**: перед стартом агента клиент шлёт POST {base}/messages с неполным телом и пишет результат в \u001bngine.log строкой probe messages: .... Так сразу видно, что мешает: сервер старый (404), токен (401) или тело запроса (400) — без вызова модели и без списания токенов.",
   "plugins": [],
   "patch": {
-    "from_version": "1.5.2.3",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.4/patch-1.5.2.3-to-1.5.2.4.zip",
-    "sha256": "68b64cf0df595302dba4b73721bfb8267291c1397ff476b767abff6cb06908d9",
-    "size": 9428965
+    "from_version": "1.5.2.4",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.5/patch-1.5.2.4-to-1.5.2.5.zip",
+    "sha256": "35d7a040dd43a111a5fc80b721f1e36251d0a7afc4681215a49f07d6ce018819",
+    "size": 9430697
   },
-  "signature": "NsGdGYZQgpUjV6vjyamdgvxyy+a6k9djMVKNNEFD4CAAhHcLDcxzBt7kd7Jlrdm8VZwAew9cFa01S11xiI+IBA=="
+  "signature": "Ico3WwbEeagB6W99q8+6r2BT77ZsXMEiQUDoPmc9FU/gwrXRHB0gMdy7L+fUEyXlpEq9TCCayUY1/gWfTVt0Dw=="
 }

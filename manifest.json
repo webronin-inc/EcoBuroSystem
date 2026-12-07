@@ -1,16 +1,16 @@
 {
-  "version": "1.5.1.2",
+  "version": "1.5.2.0",
   "release_date": "2026-12-07",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.1.2/EcoBuroSystem-Setup-1.5.1.2.exe",
-  "sha256": "72baf93c65bb5605627d552c0d0b4812fd663c190b5ba5964e7251c842bc16aa",
-  "notes": "- Убран переключатель «КП | Договор» внутри окна документа: при переключении форма пропадала и оставался пустой экран. Теперь КП и Договор открываются отдельными окнами из хаба, как и раньше, — каждая форма строится заново и целиком.",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.0/EcoBuroSystem-Setup-1.5.2.0.exe",
+  "sha256": "549645e65bb449c979d03f36e30ec84f8a7160014baae6d7c71ea8d9b348b3a4",
+  "notes": "- **Хаб больше не обрезается и по вертикали**: после первого показа размер окна сверяется целиком, высота карточек пересчитывается под фактическое окно, шапка при нехватке места аккуратно сжимается, ряд служебных иконок всегда внутри окна. Проверено на 985×691 и 900×600.\n- **КП и Договор открываются крупными окнами** (до 1440×900, минимум 1100×720, в пределах экрана): правая колонка документов стала шире (38 %), превью экспертов — крупные плитки в 3 колонки, поля формы выше, «Объект» и «Вопросы» многострочные, нижняя панель с «ИТОГО» всегда видна.\n- **Исправлено исчезновение переписки в AI** после переключения чатов, сворачивания «Пульта», ресайза и смены режима: область прокрутки ленты теперь пересчитывается явно, пузыри не схлопываются в 1 px, а если лента всё-таки пуста при наличии сообщений — перестраивается из истории.",
   "plugins": [],
   "patch": {
-    "from_version": "1.5.1.1",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.1.2/patch-1.5.1.1-to-1.5.1.2.zip",
-    "sha256": "acf65790fd7ee5c038b55a8085faa52733e4db405493e59908a6c4d166fa1396",
-    "size": 9401709
+    "from_version": "1.5.1.2",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.0/patch-1.5.1.2-to-1.5.2.0.zip",
+    "sha256": "508d80ef1685a26882cf2be171eb82cd04334a3088f5e8a8b8b306427dfbbc83",
+    "size": 9413142
   },
-  "signature": "hA/og4U59QdEUGMn6BAEzpO08O9JijblcXethxlau9XmH69JvBcRWODclj1FGLU7k95KSxcfi77cZJ+oi5GDDQ=="
+  "signature": "i8wufo3IpMJxufOhHSuDfv5kmRCmD30uxnmtTVRRibtOUh+sV1iffjd0AQpoB898srxcPtl4GegCQQovnROVAw=="
 }

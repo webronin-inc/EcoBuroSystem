@@ -1,16 +1,16 @@
 {
-  "version": "1.5.0.0",
-  "release_date": "2026-12-06",
+  "version": "1.5.1.0",
+  "release_date": "2026-12-07",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.0.0/EcoBuroSystem-Setup-1.5.0.0.exe",
-  "sha256": "f23479d4a42e3f262fcac7fc84b747222fc3f8b112daca2e274754c6c067bb5b",
-  "notes": "- **Фоторедактор в HUD-стиле**: шапка с вордмарком, левая панель инструментов (сегменты «Сетка / Подписи / Экспорт», раскладка, fit/fill, зум, размер и рамка ячейки), центральная сетка с плавной прокруткой, правая панель предпросмотра и статус-строка.\n- Перетаскивание фото прямо в сетку с магентовой подсветкой и баннером «Отпустите, чтобы добавить фото»; приём папок; номера ячеек и плейсхолдеры в пустых.\n- Зум сетки кнопками «−/+» (112–240 px, запоминается), индикатор экспорта с процентами и временем, «Открыть папку» после завершения, чипы «выделено N из M» и «готово / не хватает N».\n- **Модуль Word в HUD**: пошаговый сценарий «Проверка → Установка → Проверка после установки» с цветными индикаторами и таймерами шагов, прогресс загрузки (МБ, скорость, ETA) и установки, подсказки («Word уже установлен», «Нужны права администратора», «Нет интернета»), кнопки «Проверить / Установить / Открыть Word / Назад» с причинами неактивности, ошибки строкой в панели и кнопка «Открыть журнал».",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.1.0/EcoBuroSystem-Setup-1.5.1.0.exe",
+  "sha256": "98aef7db18ea581c7659b856126e514637d72c5aee6c83dbce64e04f67496e0f",
+  "notes": "- Исходники переехали в приватный репозиторий, а публичный теперь содержит только релизы и подписанный манифест — автообновление у пользователей продолжает работать по прежнему адресу.\n- Сборка и публикация релизов выполняются из приватного репозитория; в публичный попадают только установщик, патч и `files.json`.",
   "plugins": [],
   "patch": {
-    "from_version": "1.4.2.0",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.0.0/patch-1.4.2.0-to-1.5.0.0.zip",
-    "sha256": "6ea754d73dbf69fe9bad43abb42319a0372a214eb6079d123079cd630e4b78df",
-    "size": 9483964
+    "from_version": "1.5.0.0",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.1.0/patch-1.5.0.0-to-1.5.1.0.zip",
+    "sha256": "1c885007c223cc7bcea600215aa1d8cdbe897c329216d87a5b47b9ec63ed5d96",
+    "size": 9496084
   },
-  "signature": "KoNxz7sGRgd2oarVC5JOc1KPuahCo2ichBheyMMof68LVBH4t2IHsfPg9SHvl71wHm09Ww/1jBBM1p2vjZ/FBQ=="
+  "signature": "9s3GKn6K2MCs/DGjNFH9CV62gopfzl0iMSqMLf7oCH9ftgwNT0TFq8Uk8PoKNbdMpyYyAvHR3SBJ5f9tRBCjDw=="
 }

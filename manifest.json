@@ -1,16 +1,16 @@
 {
-  "version": "1.5.1.0",
+  "version": "1.5.1.1",
   "release_date": "2026-12-07",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.1.0/EcoBuroSystem-Setup-1.5.1.0.exe",
-  "sha256": "98aef7db18ea581c7659b856126e514637d72c5aee6c83dbce64e04f67496e0f",
-  "notes": "- Исходники переехали в приватный репозиторий, а публичный теперь содержит только релизы и подписанный манифест — автообновление у пользователей продолжает работать по прежнему адресу.\n- Сборка и публикация релизов выполняются из приватного репозитория; в публичный попадают только установщик, патч и `files.json`.",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.1.1/EcoBuroSystem-Setup-1.5.1.1.exe",
+  "sha256": "8ad351e079e7a72e382a7504838a2a8ad66fa5663af49fa092f31c36732359df",
+  "notes": "- Исправлен обрезанный хаб на небольших экранах и при высоком масштабе: окно больше не выходит за рабочую область, а после первого показа размер проверяется ещё раз — если Windows ужал окно, карточки пересчитываются и помещаются целиком (проверено на 900×600 и 960×620).\n- Убрано «уезжание» правого столбца и служебных иконок за край окна.",
   "plugins": [],
   "patch": {
-    "from_version": "1.5.0.0",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.1.0/patch-1.5.0.0-to-1.5.1.0.zip",
-    "sha256": "1c885007c223cc7bcea600215aa1d8cdbe897c329216d87a5b47b9ec63ed5d96",
-    "size": 9496084
+    "from_version": "1.5.1.0",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.1.1/patch-1.5.1.0-to-1.5.1.1.zip",
+    "sha256": "8bf7ed9aa76d88f19f2f5fe347db88f4f4d446b8b067fc7da18ce618a24a22a7",
+    "size": 11598723
   },
-  "signature": "9s3GKn6K2MCs/DGjNFH9CV62gopfzl0iMSqMLf7oCH9ftgwNT0TFq8Uk8PoKNbdMpyYyAvHR3SBJ5f9tRBCjDw=="
+  "signature": "nrQRHJt13Hen1kXo8U2GkrfJQKFDo1ry/3+LCJ4kbrci8F3qMQ4JdIkTFqx9Smp1oEMC8N7LeBhSyZYU6MhwAw=="
 }

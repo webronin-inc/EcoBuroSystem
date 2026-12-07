@@ -1,16 +1,16 @@
 {
-  "version": "1.5.2.2",
+  "version": "1.5.2.3",
   "release_date": "2026-12-07",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.2/EcoBuroSystem-Setup-1.5.2.2.exe",
-  "sha256": "d360ce280b35a98bf8ecfe302c953f6143282dcdc45f25f5b9acf60fdb1582ec",
-  "notes": "- **Карточки хаба больше не налезают друг на друга**: высота карточки всегда не меньше содержимого, кнопка «Открыть» внутри подложки с отступом, ряды разделены промежутком. На маленьком окне сначала сжимаются отступы и промежутки, а не текст.\n- **Хаб использует рабочую область экрана**: на 1920×1080 открывается 1188×802 вместо 960×662, карточки не сжаты; на 971×659 всё помещается без наложений.\n- **Шапка крупнее**: логотип 46 px, название 18 pt, подпись 10,5 pt, строка лицензии 10,5 pt, «Выйти» 39 px, «Что запустим?» 30 pt.",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.3/EcoBuroSystem-Setup-1.5.2.3.exe",
+  "sha256": "1fac5ef62c83f904e9d6f0e726d2b263d52ed27ff69bb926146c9b9444da1569",
+  "notes": "- **Хаб снова аккуратный, без прокрутки и обрезаний**: белый скроллбар убран полностью, высота карточки считается по реальному содержимому, окно подбирается ровно под сетку (1188×802 на рабочей области 1920×1040), между рядами отступ 8–28 px, кнопки внутри карточек.\n- **Сервер: агент больше не получает «Неизвестный путь /v1»** — запрос на базовый адрес /v1 (и /v1/, /v1/messages/) теперь считается тем же Messages-запросом. Это чинит случай, когда обычный чат отвечает, а агент падает. Требуется git pull + Reload на сервере.",
   "plugins": [],
   "patch": {
-    "from_version": "1.5.2.1",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.2/patch-1.5.2.1-to-1.5.2.2.zip",
-    "sha256": "7824283b0bd24b2f8e3d2f043570ccfc03e56204524db6cb9604d60d7a69b635",
-    "size": 9431344
+    "from_version": "1.5.2.2",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.3/patch-1.5.2.2-to-1.5.2.3.zip",
+    "sha256": "1a303db2e44aa284756199e2f4c62d6fce854d10e9a5357dbe214acea2074a72",
+    "size": 9429195
   },
-  "signature": "/gRYaMa54Xq930X2lLaoDIWVqWUqZN6CuBimANCgFDDSFdc1c+eQK8+DJL1FSQshATyq6yazvxKQDmsbPlupCA=="
+  "signature": "4jL9EB99b8U5WdxTxMQsEqyBlkB+uKHquaKPmdBfZh9UqyViTfZj/e1gQAczhGdmEHecIVveGD8iDeF6s9TWDg=="
 }

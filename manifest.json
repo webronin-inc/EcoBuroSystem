@@ -1,16 +1,16 @@
 {
-  "version": "1.5.2.6",
+  "version": "1.5.2.7",
   "release_date": "2026-12-07",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.6/EcoBuroSystem-Setup-1.5.2.6.exe",
-  "sha256": "4933a210e30575d9638e31816d75438d1b93071fee1fc7c33171857fd6732643",
-  "notes": "- В \u001bngine.log добавлена трассировка первых уведомлений рантайма ([trace] notif ...): видно, доходит ли движок до событий хода, когда агент зависает и запрос не уходит на сервер.",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.7/EcoBuroSystem-Setup-1.5.2.7.exe",
+  "sha256": "c470308e841302bfd04cde95e538a4cc599b79ee39a51f919aee8822fcbd5ed8",
+  "notes": "- **Исправлен агент через PythonAnywhere**: хостинг обрывает запросы с телом больше ~31 КБ, а агентский запрос DSH весил 53 КБ — поэтому он не доходил до сервера и падал с «транспортной ошибкой». Профиль агента облегчён (отключены тяжёлые инструменты: bash/pwsh, субагенты, workflow, скиллы, web, office, сжатие результатов, поиск по файлам) — тело запроса теперь ~28 КБ, агент отвечает. Чат не затронут.\n- Полный набор инструментов вернётся после переезда сервера на VPS — там лимита на размер тела нет.",
   "plugins": [],
   "patch": {
-    "from_version": "1.5.2.5",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.6/patch-1.5.2.5-to-1.5.2.6.zip",
-    "sha256": "717ce4edb914cc30a6972481a2826631392902580eba60d1ef759f3b686e1551",
-    "size": 9431454
+    "from_version": "1.5.2.6",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.7/patch-1.5.2.6-to-1.5.2.7.zip",
+    "sha256": "4da818e4dc8176ea50d06af9ce547cbd4ab9d87d51203b7afca9a7ecb750e5dd",
+    "size": 9433769
   },
-  "signature": "vGdBvaCMkDflXSvhM7hUeln21kaWumsDe56p7yKb5TdXoMmgzLNFSAI6AVaE+wVMXplwYHgF/rjdsz9iIqJHCQ=="
+  "signature": "7ngIOMmQE1X6I2JirjxLwGBqPAdKMjpQQmQ/v2J0eDxnnDRyczvrYXHseHCLcMY9dNK/9U1kyAgO0LtQri/OCA=="
 }

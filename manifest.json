@@ -1,16 +1,16 @@
 {
-  "version": "1.5.2.7",
+  "version": "1.5.2.8",
   "release_date": "2026-12-07",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.7/EcoBuroSystem-Setup-1.5.2.7.exe",
-  "sha256": "c470308e841302bfd04cde95e538a4cc599b79ee39a51f919aee8822fcbd5ed8",
-  "notes": "- **Исправлен агент через PythonAnywhere**: хостинг обрывает запросы с телом больше ~31 КБ, а агентский запрос DSH весил 53 КБ — поэтому он не доходил до сервера и падал с «транспортной ошибкой». Профиль агента облегчён (отключены тяжёлые инструменты: bash/pwsh, субагенты, workflow, скиллы, web, office, сжатие результатов, поиск по файлам) — тело запроса теперь ~28 КБ, агент отвечает. Чат не затронут.\n- Полный набор инструментов вернётся после переезда сервера на VPS — там лимита на размер тела нет.",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.8/EcoBuroSystem-Setup-1.5.2.8.exe",
+  "sha256": "1d4774db2da7fad834dbdca91391652909a088ae579380548816b1815fc2ef62",
+  "notes": "- Агент: из инструментов убраны внутренние (cordis_inspect, plugin_manager, планировщик) — они сбивали с толку и занимали место в запросе. Остались чтение/запись/редактирование файлов, просмотр изображений, вопрос пользователю и показ файлов.\n- Тело агентского запроса уменьшилось до ~19,8 КБ (с 53 КБ): через PythonAnywhere агент стабильно отвечает с запасом по лимиту.",
   "plugins": [],
   "patch": {
-    "from_version": "1.5.2.6",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.7/patch-1.5.2.6-to-1.5.2.7.zip",
-    "sha256": "4da818e4dc8176ea50d06af9ce547cbd4ab9d87d51203b7afca9a7ecb750e5dd",
-    "size": 9433769
+    "from_version": "1.5.2.7",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.8/patch-1.5.2.7-to-1.5.2.8.zip",
+    "sha256": "8f23f28a7cd2a2b2ee9c49530449d1bb98bf03efac8e6e3c840e612bf59caeaf",
+    "size": 9433794
   },
-  "signature": "7ngIOMmQE1X6I2JirjxLwGBqPAdKMjpQQmQ/v2J0eDxnnDRyczvrYXHseHCLcMY9dNK/9U1kyAgO0LtQri/OCA=="
+  "signature": "l03dmyB9Bc5fzEZpoGoC5MLMTsoo87xhd0YnemHX18NR+72s7h2ltVMcK52x18hdnu4W/qSZ8g3ftDOR9DyDCw=="
 }

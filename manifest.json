@@ -1,16 +1,16 @@
 {
-  "version": "1.5.2.5",
+  "version": "1.5.2.6",
   "release_date": "2026-12-07",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.5/EcoBuroSystem-Setup-1.5.2.5.exe",
-  "sha256": "6b663ea33b9205c9f630f9f8f82cf96f25bef06d4a9b10431acced5906e79452",
-  "notes": "- В журнал движка добавлена проверка **самого агентского эндпоинта**: перед стартом агента клиент шлёт POST {base}/messages с неполным телом и пишет результат в \u001bngine.log строкой probe messages: .... Так сразу видно, что мешает: сервер старый (404), токен (401) или тело запроса (400) — без вызова модели и без списания токенов.",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.6/EcoBuroSystem-Setup-1.5.2.6.exe",
+  "sha256": "4933a210e30575d9638e31816d75438d1b93071fee1fc7c33171857fd6732643",
+  "notes": "- В \u001bngine.log добавлена трассировка первых уведомлений рантайма ([trace] notif ...): видно, доходит ли движок до событий хода, когда агент зависает и запрос не уходит на сервер.",
   "plugins": [],
   "patch": {
-    "from_version": "1.5.2.4",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.5/patch-1.5.2.4-to-1.5.2.5.zip",
-    "sha256": "35d7a040dd43a111a5fc80b721f1e36251d0a7afc4681215a49f07d6ce018819",
-    "size": 9430697
+    "from_version": "1.5.2.5",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.6/patch-1.5.2.5-to-1.5.2.6.zip",
+    "sha256": "717ce4edb914cc30a6972481a2826631392902580eba60d1ef759f3b686e1551",
+    "size": 9431454
   },
-  "signature": "Ico3WwbEeagB6W99q8+6r2BT77ZsXMEiQUDoPmc9FU/gwrXRHB0gMdy7L+fUEyXlpEq9TCCayUY1/gWfTVt0Dw=="
+  "signature": "vGdBvaCMkDflXSvhM7hUeln21kaWumsDe56p7yKb5TdXoMmgzLNFSAI6AVaE+wVMXplwYHgF/rjdsz9iIqJHCQ=="
 }

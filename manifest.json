@@ -1,16 +1,16 @@
 {
-  "version": "1.7.7.0",
+  "version": "1.7.7.1",
   "release_date": "2026-12-08",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.7.0/EcoBuroSystem-Setup-1.7.7.0.exe",
-  "sha256": "05a18848d9754599bcf2252dec97778ec00abe8b14861f8a6bdecab8f97f5940",
-  "notes": "- **Кнопка темы вернулась в хаб**: «Тема · Светлая» справа сверху, циклически переключает Тёмную → Светлую → Полночь → Контраст, выбор синхронизирован с Настройки → Оформление.\n- **Тема теперь везде**: HUD-страницы (Сервис, Аккаунт, О программе, Настройки) и экран входа получают палитру активной темы, а не остаются тёмными. Жёсткий белый текст на акценте заменён на accent_text во всех окнах.\n- **Новая фоновая анимация хаба** — спокойное дыхание ореолов вместо пиксельных частиц, у каждой темы своя: фиолетово-циановая у Тёмной, пастельная у Светлой, космос со звёздами у Полночи, почти статичная у Контраста. 6–10 кадров Pillow, 120–200 мс, отключается anim_level.",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.7.1/EcoBuroSystem-Setup-1.7.7.1.exe",
+  "sha256": "500bfc5664ac299c1d95e605292b008f5395bece884a26f4c9de9c9205fd8da9",
+  "notes": "- Доведена тема на всех экранах: HUD-страницы перекрашиваются без пересоздания (restyle), настройки и вход синхронизированы с кнопкой темы в хабе.\n- Вложенный HUD-мост стал безопаснее: закрытие AI при открытой странице возвращает палитру страницы, а не исходную.\n- Уточнены анимации тем и перекраска смешанных оттенков.",
   "plugins": [],
   "patch": {
-    "from_version": "1.7.6.0",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.7.0/patch-1.7.6.0-to-1.7.7.0.zip",
-    "sha256": "d7452fe042f66ff3aa9939716b7c788a3f2928bdf3fbd911d9d1a24f8fbf425c",
-    "size": 9515171
+    "from_version": "1.7.7.0",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.7.1/patch-1.7.7.0-to-1.7.7.1.zip",
+    "sha256": "05472962e4a66a087db068fd1db9122df05ede783c0c95c528f142865d4e5cae",
+    "size": 9530022
   },
-  "signature": "rsGNa8iRlF6b0tQLxWfJ3tKXjbSj/ymo8p+ltxeXR/3woBoBPYqfTKN1vAECKofdGjQBqEejYBytlWhk3Es+Aw=="
+  "signature": "jNQY1pHmr5kd/01FhWhne5VsBZGvW9gbvuPuW6g5z74Z/sIB042ud00rivXwniCprm+I2wwWRwqm4+Rb9OLsAg=="
 }

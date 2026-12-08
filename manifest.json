@@ -1,16 +1,16 @@
 {
-  "version": "1.7.7.1",
+  "version": "1.7.7.2",
   "release_date": "2026-12-08",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.7.1/EcoBuroSystem-Setup-1.7.7.1.exe",
-  "sha256": "500bfc5664ac299c1d95e605292b008f5395bece884a26f4c9de9c9205fd8da9",
-  "notes": "- Доведена тема на всех экранах: HUD-страницы перекрашиваются без пересоздания (restyle), настройки и вход синхронизированы с кнопкой темы в хабе.\n- Вложенный HUD-мост стал безопаснее: закрытие AI при открытой странице возвращает палитру страницы, а не исходную.\n- Уточнены анимации тем и перекраска смешанных оттенков.",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.7.2/EcoBuroSystem-Setup-1.7.7.2.exe",
+  "sha256": "6d09213dc56d96aecdc50991d1860d48777d55c21b5667d719757d55461f47eb",
+  "notes": "- **Тема теперь применяется к окнам модулей**: КП, Договор, Word, Фото и Мероприятия получают палитру активной темы. Раньше эти окна оставались тёмными в светлой/контрастной теме, потому что рисовали часть элементов через HUD-константы — теперь перед открытием подставляется палитра темы и возвращается после закрытия.\n- Добавлен регрессионный тест: панель КП при светлой теме имеет светлый фон.",
   "plugins": [],
   "patch": {
-    "from_version": "1.7.7.0",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.7.1/patch-1.7.7.0-to-1.7.7.1.zip",
-    "sha256": "05472962e4a66a087db068fd1db9122df05ede783c0c95c528f142865d4e5cae",
-    "size": 9530022
+    "from_version": "1.7.7.1",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.7.2/patch-1.7.7.1-to-1.7.7.2.zip",
+    "sha256": "e236dcb71e88e34aa63abcea11693d3860576a6a0b26d3dd9ed0a54a44ad97f3",
+    "size": 9529857
   },
-  "signature": "jNQY1pHmr5kd/01FhWhne5VsBZGvW9gbvuPuW6g5z74Z/sIB042ud00rivXwniCprm+I2wwWRwqm4+Rb9OLsAg=="
+  "signature": "HHrIm2NKDQEveLLZIJfaISYFQEGCMv/+y4EYwXLVVWRxohzSsMA4yETenoyp3c1DFmnTno/u/aV8cUTNiiiiDw=="
 }

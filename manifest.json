@@ -1,16 +1,16 @@
 {
-  "version": "1.7.5.0",
+  "version": "1.7.5.1",
   "release_date": "2026-12-08",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.5.0/EcoBuroSystem-Setup-1.7.5.0.exe",
-  "sha256": "ed15a27129562f273e84ee64749616e45bc9860a140ee263e3217b511e90db34",
-  "notes": "- **Хаб с папками**: главный экран — «Программы» (Фото, Word), «Документы» (Договор, КП, База данных), «AI-ассистент», «Мероприятия». Внутри папки — плитки модулей, кнопка «Назад» и хлебные крошки ХАБ / ДОКУМЕНТЫ. «База данных» помечена как «Скоро».\n- **Скруглённые углы карточек и кнопок** (радиус 15 и 8 px), подложка рисуется на Canvas, содержимое поверх — без квадратных углов.\n- **Иконки больше не исчезают при наведении**: канва иконки увеличена до 70 px под свечение, элементы перерисовываются с тегами и поднимаются поверх подложки; фикс подтверждён тестом.\n- Категории вынесены в registry (Category + category у Module): новый модуль добавляется одной записью, без правки вёрстки.",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.5.1/EcoBuroSystem-Setup-1.7.5.1.exe",
+  "sha256": "f0bfdd24ee578d17f0ddae586766a03a0a299a8a97f315a4d4e1107373bcf4ec",
+  "notes": "- Убраны модальные окна Application Error из Tcl: proc bgerror заменён на запись в ui_errors.log и в приложении, и в хабе. Любая фоновая Tcl-ошибка больше не блокирует работу диалогом.\n- HudButton проверяет, что виджет ещё существует, перед перерисовкой: after/Configure после закрытия окна AI больше не роняет draw. Отрисовка обёрнута в защиту от TclError.\n- Добавлены тесты: bgerror уходит в журнал, перерисовка уничтоженной кнопки не бросает исключение.",
   "plugins": [],
   "patch": {
-    "from_version": "1.7.4.2",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.5.0/patch-1.7.4.2-to-1.7.5.0.zip",
-    "sha256": "05c6b0b57c33db7988723c9f883980999b648bd79241b777b0d1aeb593d45632",
-    "size": 9471965
+    "from_version": "1.7.5.0",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.5.1/patch-1.7.5.0-to-1.7.5.1.zip",
+    "sha256": "eb74ecec74128a309bba406fa074cec7eece65169339fa2452f5f3700b9df275",
+    "size": 9474209
   },
-  "signature": "NtiJpcoLEGGIL0MJDSTB+67rhYvrjnz+UBC6VV1/+k65CBhZRG5sk9IFHTpYv2oM9U2mphCHsMtmKsjCuDqGCA=="
+  "signature": "mvJgSQgwrQS9ccEk0RbVKCRB8jyQkTYk5f4QKB3N3zcTRAOOUGZYhrUhfEQT45+60JNFrbXwOWKl8ttMcC9ABQ=="
 }

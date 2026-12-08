@@ -1,16 +1,16 @@
 {
-  "version": "1.7.7.2",
+  "version": "1.7.7.3",
   "release_date": "2026-12-08",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.7.2/EcoBuroSystem-Setup-1.7.7.2.exe",
-  "sha256": "6d09213dc56d96aecdc50991d1860d48777d55c21b5667d719757d55461f47eb",
-  "notes": "- **Тема теперь применяется к окнам модулей**: КП, Договор, Word, Фото и Мероприятия получают палитру активной темы. Раньше эти окна оставались тёмными в светлой/контрастной теме, потому что рисовали часть элементов через HUD-константы — теперь перед открытием подставляется палитра темы и возвращается после закрытия.\n- Добавлен регрессионный тест: панель КП при светлой теме имеет светлый фон.",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.7.3/EcoBuroSystem-Setup-1.7.7.3.exe",
+  "sha256": "9d973ad2204e083bcc8a1648d29213c412e8ea1e86bd36f4142fc77f900c4761",
+  "notes": "- Скроллбары стали тематическими: цвета подтягиваются из текущей палитры при каждой отрисовке, поэтому в светлой и контрастной темах больше нет тёмных полос.\n- Окно обновления берёт палитру активной темы (фон, панели, текст, акцент) — раньше оставалось тёмным.",
   "plugins": [],
   "patch": {
-    "from_version": "1.7.7.1",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.7.2/patch-1.7.7.1-to-1.7.7.2.zip",
-    "sha256": "e236dcb71e88e34aa63abcea11693d3860576a6a0b26d3dd9ed0a54a44ad97f3",
-    "size": 9529857
+    "from_version": "1.7.7.2",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.7.3/patch-1.7.7.2-to-1.7.7.3.zip",
+    "sha256": "6398c661a1eb941de305c7c4fe0cb53e1fa713e6177b64dd65fa8e87211aebbe",
+    "size": 9530811
   },
-  "signature": "HHrIm2NKDQEveLLZIJfaISYFQEGCMv/+y4EYwXLVVWRxohzSsMA4yETenoyp3c1DFmnTno/u/aV8cUTNiiiiDw=="
+  "signature": "7N0lwWrsuwVbY0VfNhVuVjuMGWlCSr6kaeUDwEUY1J/18NaJSr1M7pXyJJj9TSmZ4O3iOedQf7zpdFX5fEvrBw=="
 }

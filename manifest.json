@@ -1,16 +1,16 @@
 {
-  "version": "1.7.3.0",
+  "version": "1.7.4.0",
   "release_date": "2026-12-08",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.3.0/EcoBuroSystem-Setup-1.7.3.0.exe",
-  "sha256": "4226acf8b1d055b9314d7b0b15d6713ef949856b75c54353a75564143bce91c9",
-  "notes": "- Программа переключена на собственный домен: **https://api.ecosystemburo.ru** (TLS Let's Encrypt, автопродление). Бесплатный адрес 31-129-108-117.sslip.io остаётся резервным.\n- Данные, ключи и лицензии — на том же VPS, переезд не требуется: изменился только адрес.",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.4.0/EcoBuroSystem-Setup-1.7.4.0.exe",
+  "sha256": "6f105226d2539e2ab0255903f82a01f05e7b8b815fd364f9965f71b4fee927f8",
+  "notes": "- **Хаб переписан на виджеты**: шапка, сетка 3x2 и подвал собраны в grid, карточки — обычные Frame с иконкой, заголовком и подзаголовком с автопереносом. Ручная отрисовка на Canvas и подгонка масштаба удалены, поэтому обрезка шапки, вылезание нижнего ряда и «лишние буквы» больше невозможны.\n- Окно получает minsize по фактическому размеру вёрстки (902x639): Windows больше не может ужать его до обрезки. При этом окно по-прежнему открывается 1100x760 и расширяется.\n- Кнопки «Открыть» внутри карточек, иконки 56 px, заголовки 18-20 pt, подзаголовки переносятся по ширине карточки.",
   "plugins": [],
   "patch": {
-    "from_version": "1.7.2.0",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.3.0/patch-1.7.2.0-to-1.7.3.0.zip",
-    "sha256": "2cb941377eef63e63926d331fc64eaedf7325e532b725c81affc503b661dd933",
-    "size": 9464185
+    "from_version": "1.7.3.0",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.4.0/patch-1.7.3.0-to-1.7.4.0.zip",
+    "sha256": "f4aeb2d7d4d7b2fc318ef0f167f77095f3eccbc78c0135cfac7e6ff33f2bc95a",
+    "size": 9456633
   },
-  "signature": "og9BRJl/X4C5g/R7D5Crz7YDzYtz71/po6HUzk5kRywH7oZ2hjQLtOwLkXZ+WKoOYqdxCkjqS5mlT76G8AQxCA=="
+  "signature": "/F03fei0cDxRnvWkB6svvlS6RGN389O0sUb0ryU+UhdhoX02TPy+0s4/2TPIp1y1xpEf3WberB7luCvZEuAhAg=="
 }

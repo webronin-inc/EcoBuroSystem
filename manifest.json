@@ -1,16 +1,16 @@
 {
-  "version": "1.7.4.1",
+  "version": "1.7.4.2",
   "release_date": "2026-12-08",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.4.1/EcoBuroSystem-Setup-1.7.4.1.exe",
-  "sha256": "85d7c383ee4158ac7a5d6b585368c4c4f3e64560b18246b929b58ebe85a79d63",
-  "notes": "- Исправлена настоящая причина модального Application Error: у бокового меню HUD-страниц отсутствовал метод подсветки _set_hover, и наведение или уход курсора роняли колбэк Tk. Теперь подсветка работает, ошибка ушла.\n- В хабе обработчик ошибок Tk поставлен и на классы Tk и Toplevel: ошибки в дочерних окнах больше не показывают системный диалог, а пишутся в ui_errors.log.",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.4.2/EcoBuroSystem-Setup-1.7.4.2.exe",
+  "sha256": "dd6339895b0c83a900fbdd973bc9fa1de47b3ed03b08113fd48c0f3b2fa2b1af",
+  "notes": "- Устранён RecursionError в ленте AI: повторный вход в пересчёт геометрии (Configure, поднятый изменением высоты полотна) больше не запускает цепочку заново. Ошибка проявлялась окном Unhandled exception in script при открытии чата.\n- Обработчик ошибок хаба стал устойчивым: если format_exception сам падает, в журнал пишется хотя бы тип и текст ошибки, без модального диалога.",
   "plugins": [],
   "patch": {
-    "from_version": "1.7.4.0",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.4.1/patch-1.7.4.0-to-1.7.4.1.zip",
-    "sha256": "a4ec8e8f180bd58040c595db82b57af5eaafa67b854582416df044c740bbe73b",
-    "size": 9456173
+    "from_version": "1.7.4.1",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.4.2/patch-1.7.4.1-to-1.7.4.2.zip",
+    "sha256": "5296d5ee1b52b81c602594762be2d31f8c7a84fbc3661c71d05f3e9e64f0977d",
+    "size": 9458325
   },
-  "signature": "9KcH4edxHC74rxkjhAlMTx+gC+PMfCUNO7Vaq/diWCviYvwyS8ecU6G1OU/Io88St8TV5POyVf6/2piKuQofCg=="
+  "signature": "u8DTCrNmP5QiJoisw6qa/nq0KtMriZ6E2NzGmEHXxUAXfF20M/neD2PqWJnuHvrJABBM9gqNrULIEMPvfCcyBw=="
 }

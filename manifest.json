@@ -1,16 +1,16 @@
 {
-  "version": "1.7.4.2",
+  "version": "1.7.5.0",
   "release_date": "2026-12-08",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.4.2/EcoBuroSystem-Setup-1.7.4.2.exe",
-  "sha256": "dd6339895b0c83a900fbdd973bc9fa1de47b3ed03b08113fd48c0f3b2fa2b1af",
-  "notes": "- Устранён RecursionError в ленте AI: повторный вход в пересчёт геометрии (Configure, поднятый изменением высоты полотна) больше не запускает цепочку заново. Ошибка проявлялась окном Unhandled exception in script при открытии чата.\n- Обработчик ошибок хаба стал устойчивым: если format_exception сам падает, в журнал пишется хотя бы тип и текст ошибки, без модального диалога.",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.5.0/EcoBuroSystem-Setup-1.7.5.0.exe",
+  "sha256": "ed15a27129562f273e84ee64749616e45bc9860a140ee263e3217b511e90db34",
+  "notes": "- **Хаб с папками**: главный экран — «Программы» (Фото, Word), «Документы» (Договор, КП, База данных), «AI-ассистент», «Мероприятия». Внутри папки — плитки модулей, кнопка «Назад» и хлебные крошки ХАБ / ДОКУМЕНТЫ. «База данных» помечена как «Скоро».\n- **Скруглённые углы карточек и кнопок** (радиус 15 и 8 px), подложка рисуется на Canvas, содержимое поверх — без квадратных углов.\n- **Иконки больше не исчезают при наведении**: канва иконки увеличена до 70 px под свечение, элементы перерисовываются с тегами и поднимаются поверх подложки; фикс подтверждён тестом.\n- Категории вынесены в registry (Category + category у Module): новый модуль добавляется одной записью, без правки вёрстки.",
   "plugins": [],
   "patch": {
-    "from_version": "1.7.4.1",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.4.2/patch-1.7.4.1-to-1.7.4.2.zip",
-    "sha256": "5296d5ee1b52b81c602594762be2d31f8c7a84fbc3661c71d05f3e9e64f0977d",
-    "size": 9458325
+    "from_version": "1.7.4.2",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.5.0/patch-1.7.4.2-to-1.7.5.0.zip",
+    "sha256": "05c6b0b57c33db7988723c9f883980999b648bd79241b777b0d1aeb593d45632",
+    "size": 9471965
   },
-  "signature": "u8DTCrNmP5QiJoisw6qa/nq0KtMriZ6E2NzGmEHXxUAXfF20M/neD2PqWJnuHvrJABBM9gqNrULIEMPvfCcyBw=="
+  "signature": "NtiJpcoLEGGIL0MJDSTB+67rhYvrjnz+UBC6VV1/+k65CBhZRG5sk9IFHTpYv2oM9U2mphCHsMtmKsjCuDqGCA=="
 }

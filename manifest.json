@@ -1,16 +1,16 @@
 {
-  "version": "1.6.0.0",
+  "version": "1.7.0.0",
   "release_date": "2026-12-08",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.6.0.0/EcoBuroSystem-Setup-1.6.0.0.exe",
-  "sha256": "d0367e4d02bc109b0e62939816a7d0c9ff8081547af92f7552dc022f41bc5c93",
-  "notes": "- **Сервер переехал с PythonAnywhere на собственный VPS** (https://31-129-108-117.sslip.io): лимита на размер запроса больше нет, агент работает с полным набором инструментов, база и лицензии перенесены без потерь.\n- HTTPS с автопродлением (Let's Encrypt), ежедневный бэкап базы, ротация журналов, swap 2 ГБ.",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.0.0/EcoBuroSystem-Setup-1.7.0.0.exe",
+  "sha256": "56bb0ea5b13e375349a27344cfc981ffbf0ddd3ced4f0fbf287dcd3cbdd005e1",
+  "notes": "- **Регистрация по почте**: страница /register на сервере, подтверждение адреса письмом, согласие на обработку персональных данных.\n- **Ключ приходит письмом**: когда администратор выдаёт ключ, сервер сам отправляет письмо со ссылкой \u001bcoburo://activate?key=... и ключом текстом; есть переотправка из админки.\n- **Активация в один клик**: установщик регистрирует протокол \u001bcoburo://, приложение открывается по ссылке, само подставляет ключ и активирует его; повторный запуск передаёт ключ уже открытому окну, второе окно не появляется.\n- Одноразовые токены (24 ч), лимиты регистраций и писем, SMTP настраивается переменными окружения (без них письма просто не уходят).",
   "plugins": [],
   "patch": {
-    "from_version": "1.5.2.8",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.6.0.0/patch-1.5.2.8-to-1.6.0.0.zip",
-    "sha256": "58fe22cdfacfc3ab2366012011ac49c9942226b90994ff1729d6aba384bd2505",
-    "size": 9431733
+    "from_version": "1.6.0.0",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.0.0/patch-1.6.0.0-to-1.7.0.0.zip",
+    "sha256": "2953af02db7c1d79b802d0d3bbee92d73909573ff31d374cd3f7521560f30f29",
+    "size": 9452694
   },
-  "signature": "oD5CuOcQD4tugssXH0GxMulVHIrzcK7nwpEc/kqz1KAyPDfPN34txP3Jcfw/EjzkBf/ww1or1hZCLyCZZorMBg=="
+  "signature": "ogCYWEZRpThJTd0hihRBoaLm5p4EYcda+l/wSR2cNYNcGJ9f7Xcs+M18F1/DZakVHWK55EwSHjRCCV4FMBVTBg=="
 }

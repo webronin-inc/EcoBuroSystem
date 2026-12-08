@@ -1,16 +1,16 @@
 {
-  "version": "1.7.4.0",
+  "version": "1.7.4.1",
   "release_date": "2026-12-08",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.4.0/EcoBuroSystem-Setup-1.7.4.0.exe",
-  "sha256": "6f105226d2539e2ab0255903f82a01f05e7b8b815fd364f9965f71b4fee927f8",
-  "notes": "- **Хаб переписан на виджеты**: шапка, сетка 3x2 и подвал собраны в grid, карточки — обычные Frame с иконкой, заголовком и подзаголовком с автопереносом. Ручная отрисовка на Canvas и подгонка масштаба удалены, поэтому обрезка шапки, вылезание нижнего ряда и «лишние буквы» больше невозможны.\n- Окно получает minsize по фактическому размеру вёрстки (902x639): Windows больше не может ужать его до обрезки. При этом окно по-прежнему открывается 1100x760 и расширяется.\n- Кнопки «Открыть» внутри карточек, иконки 56 px, заголовки 18-20 pt, подзаголовки переносятся по ширине карточки.",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.4.1/EcoBuroSystem-Setup-1.7.4.1.exe",
+  "sha256": "85d7c383ee4158ac7a5d6b585368c4c4f3e64560b18246b929b58ebe85a79d63",
+  "notes": "- Исправлена настоящая причина модального Application Error: у бокового меню HUD-страниц отсутствовал метод подсветки _set_hover, и наведение или уход курсора роняли колбэк Tk. Теперь подсветка работает, ошибка ушла.\n- В хабе обработчик ошибок Tk поставлен и на классы Tk и Toplevel: ошибки в дочерних окнах больше не показывают системный диалог, а пишутся в ui_errors.log.",
   "plugins": [],
   "patch": {
-    "from_version": "1.7.3.0",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.4.0/patch-1.7.3.0-to-1.7.4.0.zip",
-    "sha256": "f4aeb2d7d4d7b2fc318ef0f167f77095f3eccbc78c0135cfac7e6ff33f2bc95a",
-    "size": 9456633
+    "from_version": "1.7.4.0",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.4.1/patch-1.7.4.0-to-1.7.4.1.zip",
+    "sha256": "a4ec8e8f180bd58040c595db82b57af5eaafa67b854582416df044c740bbe73b",
+    "size": 9456173
   },
-  "signature": "/F03fei0cDxRnvWkB6svvlS6RGN389O0sUb0ryU+UhdhoX02TPy+0s4/2TPIp1y1xpEf3WberB7luCvZEuAhAg=="
+  "signature": "9KcH4edxHC74rxkjhAlMTx+gC+PMfCUNO7Vaq/diWCviYvwyS8ecU6G1OU/Io88St8TV5POyVf6/2piKuQofCg=="
 }

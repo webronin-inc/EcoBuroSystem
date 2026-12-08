@@ -1,16 +1,16 @@
 {
-  "version": "1.7.5.1",
+  "version": "1.7.6.0",
   "release_date": "2026-12-08",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.5.1/EcoBuroSystem-Setup-1.7.5.1.exe",
-  "sha256": "f0bfdd24ee578d17f0ddae586766a03a0a299a8a97f315a4d4e1107373bcf4ec",
-  "notes": "- Убраны модальные окна Application Error из Tcl: proc bgerror заменён на запись в ui_errors.log и в приложении, и в хабе. Любая фоновая Tcl-ошибка больше не блокирует работу диалогом.\n- HudButton проверяет, что виджет ещё существует, перед перерисовкой: after/Configure после закрытия окна AI больше не роняет draw. Отрисовка обёрнута в защиту от TclError.\n- Добавлены тесты: bgerror уходит в журнал, перерисовка уничтоженной кнопки не бросает исключение.",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.6.0/EcoBuroSystem-Setup-1.7.6.0.exe",
+  "sha256": "a1e63f2a84bb770a945a155e96f1f19fcc02e7eef9577c7d781b635be3cddc9e",
+  "notes": "- **Четыре темы**: Тёмная, Светлая, Полночь, Контраст — одинаковый набор цветов, контраст текста проверен автотестом. Выбор в Настройки → Оформление, применяется сразу и сохраняется; дублирующая кнопка темы в шапке хаба убрана.\n- **Хаб**: версия — аккуратный чип слева снизу; фоновая анимация заменена на плавные градиентные кадры (Pillow, 6 кадров, 6,7 fps) вместо пиксельных частиц; поддержка anim_level.\n- **КП и Договор: тумблеры «Печать» и «Подпись»** — можно отключить вставку; выбор запоминается. Печать без подписи теперь вставляется по центру линии.\n- **Качество печати и подписи**: подготовка картинок под 300 dpi, обрезка полей, удаление бумажного фона, вставка в мм; PDF после Word заменяет сжатые картинки на исходные 300 dpi. Резкость выросла на 16–23 %, размеры 4,2 см печать и 3,6 см подпись у договора.\n- Светлая тема распространена на AI-ассистента через мост HUD-палитры; ttk-виджеты перекрашиваются полностью.",
   "plugins": [],
   "patch": {
-    "from_version": "1.7.5.0",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.5.1/patch-1.7.5.0-to-1.7.5.1.zip",
-    "sha256": "eb74ecec74128a309bba406fa074cec7eece65169339fa2452f5f3700b9df275",
-    "size": 9474209
+    "from_version": "1.7.5.1",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.6.0/patch-1.7.5.1-to-1.7.6.0.zip",
+    "sha256": "c49b0b2a862598dc38f0056d69c7e7d963b710d1514d23dec524b5cc2cc41b08",
+    "size": 9513500
   },
-  "signature": "mvJgSQgwrQS9ccEk0RbVKCRB8jyQkTYk5f4QKB3N3zcTRAOOUGZYhrUhfEQT45+60JNFrbXwOWKl8ttMcC9ABQ=="
+  "signature": "tJcqTInGhdwd2XALmhs57bg+CDBROR8yGaM36P7yfMXV6G9hV6jHItY9jW5NXIm7fguDxgqD14rXAZcBIkZuBA=="
 }

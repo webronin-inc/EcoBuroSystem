@@ -1,16 +1,16 @@
 {
-  "version": "1.5.2.8",
-  "release_date": "2026-12-07",
+  "version": "1.6.0.0",
+  "release_date": "2026-12-08",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.8/EcoBuroSystem-Setup-1.5.2.8.exe",
-  "sha256": "1d4774db2da7fad834dbdca91391652909a088ae579380548816b1815fc2ef62",
-  "notes": "- Агент: из инструментов убраны внутренние (cordis_inspect, plugin_manager, планировщик) — они сбивали с толку и занимали место в запросе. Остались чтение/запись/редактирование файлов, просмотр изображений, вопрос пользователю и показ файлов.\n- Тело агентского запроса уменьшилось до ~19,8 КБ (с 53 КБ): через PythonAnywhere агент стабильно отвечает с запасом по лимиту.",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.6.0.0/EcoBuroSystem-Setup-1.6.0.0.exe",
+  "sha256": "d0367e4d02bc109b0e62939816a7d0c9ff8081547af92f7552dc022f41bc5c93",
+  "notes": "- **Сервер переехал с PythonAnywhere на собственный VPS** (https://31-129-108-117.sslip.io): лимита на размер запроса больше нет, агент работает с полным набором инструментов, база и лицензии перенесены без потерь.\n- HTTPS с автопродлением (Let's Encrypt), ежедневный бэкап базы, ротация журналов, swap 2 ГБ.",
   "plugins": [],
   "patch": {
-    "from_version": "1.5.2.7",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.5.2.8/patch-1.5.2.7-to-1.5.2.8.zip",
-    "sha256": "8f23f28a7cd2a2b2ee9c49530449d1bb98bf03efac8e6e3c840e612bf59caeaf",
-    "size": 9433794
+    "from_version": "1.5.2.8",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.6.0.0/patch-1.5.2.8-to-1.6.0.0.zip",
+    "sha256": "58fe22cdfacfc3ab2366012011ac49c9942226b90994ff1729d6aba384bd2505",
+    "size": 9431733
   },
-  "signature": "l03dmyB9Bc5fzEZpoGoC5MLMTsoo87xhd0YnemHX18NR+72s7h2ltVMcK52x18hdnu4W/qSZ8g3ftDOR9DyDCw=="
+  "signature": "oD5CuOcQD4tugssXH0GxMulVHIrzcK7nwpEc/kqz1KAyPDfPN34txP3Jcfw/EjzkBf/ww1or1hZCLyCZZorMBg=="
 }

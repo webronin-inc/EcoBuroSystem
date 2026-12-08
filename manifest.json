@@ -1,16 +1,16 @@
 {
-  "version": "1.7.2.0",
+  "version": "1.7.3.0",
   "release_date": "2026-12-08",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.2.0/EcoBuroSystem-Setup-1.7.2.0.exe",
-  "sha256": "4920f579f85e62470f5f2062d3c4a6fc445e9c625b2ab18c40443c4b12f91278",
-  "notes": "- **Окно обновления переделано в HUD**: кнопки больше не накладываются (акцентная кнопка обновления на всю ширину, ниже «Позже» и «Полный установщик»), белый системный скроллбар заменён тёмным HUD-скроллбаром, прогресс тоже тёмный.\n- **Хаб: иконки и текст снова крупные** — содержимое карточек не сжимается ниже 0,95, минимумы абсолютные (иконка 44 px, заголовок 18 pt), при нехватке места сначала сжимаются отступы и шапка, окно может расти до рабочей области. На 948x653 иконки 54 px вместо 28-32.\n- **AI: сообщения больше не дёргаются при открытии** — лента показывается один раз в финальной позиции, без пустого кадра и без пяти отложенных прокруток.\n- Ошибки Tk в хабе больше не показывают модальный Application Error, а пишутся в ui_errors.log.\n- Добавлены планы: docs/PLAN-HUB-FIX.md, docs/PLAN-AI-UI-FIX.md.",
+  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.3.0/EcoBuroSystem-Setup-1.7.3.0.exe",
+  "sha256": "4226acf8b1d055b9314d7b0b15d6713ef949856b75c54353a75564143bce91c9",
+  "notes": "- Программа переключена на собственный домен: **https://api.ecosystemburo.ru** (TLS Let's Encrypt, автопродление). Бесплатный адрес 31-129-108-117.sslip.io остаётся резервным.\n- Данные, ключи и лицензии — на том же VPS, переезд не требуется: изменился только адрес.",
   "plugins": [],
   "patch": {
-    "from_version": "1.7.1.0",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.2.0/patch-1.7.1.0-to-1.7.2.0.zip",
-    "sha256": "45f8fb6a7d7cf9f555a641a63a31fd8ada7ce7276f142b5d65da86fc48cd2c45",
-    "size": 9464869
+    "from_version": "1.7.2.0",
+    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.3.0/patch-1.7.2.0-to-1.7.3.0.zip",
+    "sha256": "2cb941377eef63e63926d331fc64eaedf7325e532b725c81affc503b661dd933",
+    "size": 9464185
   },
-  "signature": "GILvXPvI0yXwfckXiOzb6Fl3ZzVuUlfIzYxuyUJuCTHJFzUy6+h63+JI6Kes3u3FQPs6DYzZNWyMqEu5WviEDw=="
+  "signature": "og9BRJl/X4C5g/R7D5Crz7YDzYtz71/po6HUzk5kRywH7oZ2hjQLtOwLkXZ+WKoOYqdxCkjqS5mlT76G8AQxCA=="
 }

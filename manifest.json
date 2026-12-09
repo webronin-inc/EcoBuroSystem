@@ -1,16 +1,16 @@
 {
-  "version": "1.8.6.0",
+  "version": "1.8.7.0",
   "release_date": "2026-12-09",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.6.0/EcoBuroSystem-Setup-1.8.6.0.exe",
-  "sha256": "ebaf2fa21e56af0010b9b2f848f8e8089fd3a143cf5de10cead7b1d0abf87323",
-  "notes": "- Распознавание «обещаний без действия» расширено: теперь ловится не только «теперь соберу…», но и «Соберу документ напрямую…», «Далее сформирую…» — в начале фразы или после точки. Авто-продолжение до 3 раз, чтобы агент реально собрал документ, а не остановился на плане.\n- Word COM, который завис у агента, останавливается его же командой; после этого клиент просит собрать документ напрямую (OOXML), не дожидаясь Word.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.7.0/EcoBuroSystem-Setup-1.8.7.0.exe",
+  "sha256": "1b43f699a5406f331e67bef70758842c63d867b5d893ac3e90128ba486ddf27c",
+  "notes": "- **КП ООО: подпись и печать больше не уезжают на вторую страницу** — шрифт уменьшен с 13,5 до 12,5 pt, верхнее поле 1,2 см, нижнее 1,0 см. КП с двумя экспертами, двумя вопросами и приложениями теперь укладывается на одну страницу вместе с подписью и штампом.\n- **Убран второй телефон «505-100» из шапки ООО** — в реквизитах остаётся только +7 952 114 72 34.",
   "plugins": [],
   "patch": {
-    "from_version": "1.8.5.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.6.0/patch-1.8.5.0-to-1.8.6.0.zip",
-    "sha256": "02bdf051c693c809cdb0b707f075b15cdb426c2d3c0bc8feda5b1b1bcfcb2cbb",
-    "size": 9534760
+    "from_version": "1.8.6.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.7.0/patch-1.8.6.0-to-1.8.7.0.zip",
+    "sha256": "df137d084a8faf2371f7e1c1451aa189db8992ac7eff68179cbfef309559ce94",
+    "size": 9539860
   },
-  "signature": "8oBagwDASen7YPy/EnxsKkIrk8ceWSr5VBVX93MJ5HzSniAfd0eBOwLf79z0W5xknew6403g77CzjDYZ240QAA=="
+  "signature": "N4RG5ulmclgA+uA1tcy9qCUSLhsyUgM2FwCTxJ1xMZMFpqW6Wg7i5hG9v2aLFyrF242MA6QWqNJwpdgeZvSPBA=="
 }

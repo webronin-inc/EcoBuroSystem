@@ -1,16 +1,16 @@
 {
-  "version": "1.8.5.0",
+  "version": "1.8.6.0",
   "release_date": "2026-12-09",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.5.0/EcoBuroSystem-Setup-1.8.5.0.exe",
-  "sha256": "6c66d7d7b816ab5fab05af0ae7992ecf1fb9ca6570d8830fff0e1af7fdda5b08",
-  "notes": "- **Агент больше не «обещает и замолкает»**: если он пишет «теперь соберу заключение» и заканчивает ход, не вызвав инструмент, клиент сам просит выполнить действие (до 2 раз). Это была частая причина «сделал один инструмент и остановился».\n- В персону добавлено правило: не заканчивать ход обещанием, а сразу вызывать инструмент.\n- Пояснение по токенам: «максимум токенов в ответе» ограничивает только длину одного ответа модели, а не размер запроса; при обрезке теперь работает авто-продолжение.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.6.0/EcoBuroSystem-Setup-1.8.6.0.exe",
+  "sha256": "ebaf2fa21e56af0010b9b2f848f8e8089fd3a143cf5de10cead7b1d0abf87323",
+  "notes": "- Распознавание «обещаний без действия» расширено: теперь ловится не только «теперь соберу…», но и «Соберу документ напрямую…», «Далее сформирую…» — в начале фразы или после точки. Авто-продолжение до 3 раз, чтобы агент реально собрал документ, а не остановился на плане.\n- Word COM, который завис у агента, останавливается его же командой; после этого клиент просит собрать документ напрямую (OOXML), не дожидаясь Word.",
   "plugins": [],
   "patch": {
-    "from_version": "1.8.4.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.5.0/patch-1.8.4.0-to-1.8.5.0.zip",
-    "sha256": "07ce691e971e6ded1a06e95bbc44608caa9a1bcefe51d152b169bbb922c85a6d",
-    "size": 9538509
+    "from_version": "1.8.5.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.6.0/patch-1.8.5.0-to-1.8.6.0.zip",
+    "sha256": "02bdf051c693c809cdb0b707f075b15cdb426c2d3c0bc8feda5b1b1bcfcb2cbb",
+    "size": 9534760
   },
-  "signature": "AfCIOhr7IFTjcgeTaGBReUFeT6xYJjgFgcEzOzZfEfdIqz/NucKPKfKry8dA3zR5O99l7aVXMd/FSe0dtAZgDQ=="
+  "signature": "8oBagwDASen7YPy/EnxsKkIrk8ceWSr5VBVX93MJ5HzSniAfd0eBOwLf79z0W5xknew6403g77CzjDYZ240QAA=="
 }

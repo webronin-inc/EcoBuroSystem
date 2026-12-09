@@ -1,16 +1,16 @@
 {
-  "version": "1.7.7.3",
-  "release_date": "2026-12-08",
+  "version": "1.8.0.0",
+  "release_date": "2026-12-09",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.7.3/EcoBuroSystem-Setup-1.7.7.3.exe",
-  "sha256": "9d973ad2204e083bcc8a1648d29213c412e8ea1e86bd36f4142fc77f900c4761",
-  "notes": "- Скроллбары стали тематическими: цвета подтягиваются из текущей палитры при каждой отрисовке, поэтому в светлой и контрастной темах больше нет тёмных полос.\n- Окно обновления берёт палитру активной темы (фон, панели, текст, акцент) — раньше оставалось тёмным.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.0.0/EcoBuroSystem-Setup-1.8.0.0.exe",
+  "sha256": "e9b4cba85521fec2b2d7a706c4094786e30619c97b09770745e8a507b8dd46d7",
+  "notes": "- **Репозитории переименованы**: PhotoEnjoyer → EcoBuroSystem (публичный) и EcoBuroSystem-src (приватный). Старые ссылки GitHub и адрес манифеста продолжают работать через редирект, клиент обновлён на новый URL.\n- **Сайт ecosystemburo.ru**: добавлены разделы «Новости» и «Дорожная карта», контакты поддержки без несуществующей почты (artemmunko@mail.ru, Telegram редактируется).\n- **Внешняя админка** /site-admin: вход по логину/паролю, сессии с HMAC, CSRF, CRUD новостей и дорожной карты, редактирование контактов и заголовков разделов.",
   "plugins": [],
   "patch": {
-    "from_version": "1.7.7.2",
-    "url": "https://github.com/webronin-inc/PhotoEnjoyer/releases/download/v1.7.7.3/patch-1.7.7.2-to-1.7.7.3.zip",
-    "sha256": "6398c661a1eb941de305c7c4fe0cb53e1fa713e6177b64dd65fa8e87211aebbe",
-    "size": 9530811
+    "from_version": "1.7.7.3",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.0.0/patch-1.7.7.3-to-1.8.0.0.zip",
+    "sha256": "d4c1265a5e05fc5793a4502e7d482b509cf657b463121374651d0fb98b121d75",
+    "size": 9530860
   },
-  "signature": "7N0lwWrsuwVbY0VfNhVuVjuMGWlCSr6kaeUDwEUY1J/18NaJSr1M7pXyJJj9TSmZ4O3iOedQf7zpdFX5fEvrBw=="
+  "signature": "2IPYcABRUw0vk7SH32mARKHfBkN/S0Y8TvuWfqvyqVx2zkApzPEPDtyUr96F+RxepoHqd9/Psfz5czaKoPwBCA=="
 }

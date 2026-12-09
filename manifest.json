@@ -1,16 +1,16 @@
 {
-  "version": "1.8.4.0",
+  "version": "1.8.5.0",
   "release_date": "2026-12-09",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.4.0/EcoBuroSystem-Setup-1.8.4.0.exe",
-  "sha256": "0f94aed3ef2362573ef8f70bc2dea1c114564fef4122e83e46c903f4f4ca2d8a",
-  "notes": "- Агент запрашивает до **16 384 токенов** на ответ вместо 8 192 — документы и заключения реже обрываются, авто-продолжение нужно реже. Серверный лимит \u0007i_agent_max_tokens поднят до 16384, лимит чата приведён к 4096.\n- Модель deepseek-flash поддерживает до 384 000 токенов вывода, так что 16k — безопасное значение с запасом по скорости и стоимости.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.5.0/EcoBuroSystem-Setup-1.8.5.0.exe",
+  "sha256": "6c66d7d7b816ab5fab05af0ae7992ecf1fb9ca6570d8830fff0e1af7fdda5b08",
+  "notes": "- **Агент больше не «обещает и замолкает»**: если он пишет «теперь соберу заключение» и заканчивает ход, не вызвав инструмент, клиент сам просит выполнить действие (до 2 раз). Это была частая причина «сделал один инструмент и остановился».\n- В персону добавлено правило: не заканчивать ход обещанием, а сразу вызывать инструмент.\n- Пояснение по токенам: «максимум токенов в ответе» ограничивает только длину одного ответа модели, а не размер запроса; при обрезке теперь работает авто-продолжение.",
   "plugins": [],
   "patch": {
-    "from_version": "1.8.3.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.4.0/patch-1.8.3.0-to-1.8.4.0.zip",
-    "sha256": "ff39a9ded20423ab8ac6a02466a4bab3e2b4f11069c116c9be23929ca167d30a",
-    "size": 9534383
+    "from_version": "1.8.4.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.5.0/patch-1.8.4.0-to-1.8.5.0.zip",
+    "sha256": "07ce691e971e6ded1a06e95bbc44608caa9a1bcefe51d152b169bbb922c85a6d",
+    "size": 9538509
   },
-  "signature": "0Wddw7wZUXZf5A3UN84LHuTnY+0zq6y3+oqK8seC/rnT89Wckgntq9dVCINf8deN7OgC7TASgs2m05WaJLiuBw=="
+  "signature": "AfCIOhr7IFTjcgeTaGBReUFeT6xYJjgFgcEzOzZfEfdIqz/NucKPKfKry8dA3zR5O99l7aVXMd/FSe0dtAZgDQ=="
 }

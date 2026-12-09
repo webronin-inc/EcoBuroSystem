@@ -1,16 +1,16 @@
 {
-  "version": "1.8.2.0",
+  "version": "1.8.3.0",
   "release_date": "2026-12-09",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.2.0/EcoBuroSystem-Setup-1.8.2.0.exe",
-  "sha256": "61f13a63141859c74a718fce5339d01a8e06e5e476a6a50324727e66a25eff73",
-  "notes": "- **Агент сам продолжает обрезанный ответ**: если модель упирается в max_tokens (8192), клиент автоматически отправляет «продолжи» до 4 раз, вместо того чтобы молча остановиться после одного инструмента. Счётчик сбрасывается при новом запросе пользователя.\n- Персона: длинный документ писать частями и сохранять в файл, а не пытаться выдать целиком за один ответ — это и вызывало обрезку.\n- Сервер: служебные tool_use/tool_result больше не считаются «сообщениями» в лимите (1000 человеческих реплик против прежних 100 любых).",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.3.0/EcoBuroSystem-Setup-1.8.3.0.exe",
+  "sha256": "c2e05c85c78c424a22c8e1553b3c443fe9eab9bec00fd2402f959f4c7569b485",
+  "notes": "- **Фото перед отправкой уменьшается до 1600 px / JPEG 85** (одинаково для чата и агента): запрос стал в разы легче, дешевле и быстрее. Оригинал не меняется — он остаётся для просмотра и документов.\n- Агент просит не перечитывать изображение на каждом шаге.\n- Авто-продолжение при обрезке ответа (из 1.8.2.0) работает вместе с этим.",
   "plugins": [],
   "patch": {
-    "from_version": "1.8.1.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.2.0/patch-1.8.1.0-to-1.8.2.0.zip",
-    "sha256": "393fb86eb6c2c606d6a2b023c86e2d1353917907b4e388ced0a14870911ae66d",
-    "size": 9536066
+    "from_version": "1.8.2.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.3.0/patch-1.8.2.0-to-1.8.3.0.zip",
+    "sha256": "51ada6806a560d7c177304941fc18aaf72ce70bef3b1eb40f37e41b30ca22de3",
+    "size": 9537406
   },
-  "signature": "cM7+q8ST6tUa8y8qn1doVMGOKMiMssI3gJvEsfSw47NjbWabPXlHKrbZp4gub/wNSrW8ME34uksilBMNI0VADA=="
+  "signature": "WSMDECYC/Kg5pDWV2XpI9x5i512EIw/CQp4iSzRSuFTv2S34s66XrocsoKW5SsPWJ8452woN1k9+BInItDYGDQ=="
 }

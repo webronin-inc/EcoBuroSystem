@@ -1,16 +1,16 @@
 {
-  "version": "1.8.3.0",
+  "version": "1.8.4.0",
   "release_date": "2026-12-09",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.3.0/EcoBuroSystem-Setup-1.8.3.0.exe",
-  "sha256": "c2e05c85c78c424a22c8e1553b3c443fe9eab9bec00fd2402f959f4c7569b485",
-  "notes": "- **Фото перед отправкой уменьшается до 1600 px / JPEG 85** (одинаково для чата и агента): запрос стал в разы легче, дешевле и быстрее. Оригинал не меняется — он остаётся для просмотра и документов.\n- Агент просит не перечитывать изображение на каждом шаге.\n- Авто-продолжение при обрезке ответа (из 1.8.2.0) работает вместе с этим.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.4.0/EcoBuroSystem-Setup-1.8.4.0.exe",
+  "sha256": "0f94aed3ef2362573ef8f70bc2dea1c114564fef4122e83e46c903f4f4ca2d8a",
+  "notes": "- Агент запрашивает до **16 384 токенов** на ответ вместо 8 192 — документы и заключения реже обрываются, авто-продолжение нужно реже. Серверный лимит \u0007i_agent_max_tokens поднят до 16384, лимит чата приведён к 4096.\n- Модель deepseek-flash поддерживает до 384 000 токенов вывода, так что 16k — безопасное значение с запасом по скорости и стоимости.",
   "plugins": [],
   "patch": {
-    "from_version": "1.8.2.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.3.0/patch-1.8.2.0-to-1.8.3.0.zip",
-    "sha256": "51ada6806a560d7c177304941fc18aaf72ce70bef3b1eb40f37e41b30ca22de3",
-    "size": 9537406
+    "from_version": "1.8.3.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.4.0/patch-1.8.3.0-to-1.8.4.0.zip",
+    "sha256": "ff39a9ded20423ab8ac6a02466a4bab3e2b4f11069c116c9be23929ca167d30a",
+    "size": 9534383
   },
-  "signature": "WSMDECYC/Kg5pDWV2XpI9x5i512EIw/CQp4iSzRSuFTv2S34s66XrocsoKW5SsPWJ8452woN1k9+BInItDYGDQ=="
+  "signature": "0Wddw7wZUXZf5A3UN84LHuTnY+0zq6y3+oqK8seC/rnT89Wckgntq9dVCINf8deN7OgC7TASgs2m05WaJLiuBw=="
 }

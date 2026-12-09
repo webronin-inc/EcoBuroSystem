@@ -1,16 +1,16 @@
 {
-  "version": "1.8.1.0",
+  "version": "1.8.2.0",
   "release_date": "2026-12-09",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.1.0/EcoBuroSystem-Setup-1.8.1.0.exe",
-  "sha256": "7b239bdbe8d20f68f9646ebcf5784670c155973bfe51d9495c6b24d2e56ae89f",
-  "notes": "- **Агент больше не обрывается на середине**: лимит шагов поднят с 30 до 100 (старые сохранённые 20/30/60 мигрируют автоматически), предупреждение «шагов больше 20» — теперь после 60. Лимит сообщений в запросе поднят с 100 до 1000, символов — до 200 000.\n- **Word снова создаёт PDF**: перед запуском Word проверяется и при необходимости чинится TEMP/TMP (частая причина ошибки «Проверьте переменную среды TEMP»); если папка недоступна, подставляется рабочий каталог.\n- **Персона агента**: если read вернул «binary file» для .docx/.xlsx/.pdf, агент извлекает текст через pwsh/python или открывает картинку через read_image, а не повторяет read; длинные задачи доводит до конца.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.2.0/EcoBuroSystem-Setup-1.8.2.0.exe",
+  "sha256": "61f13a63141859c74a718fce5339d01a8e06e5e476a6a50324727e66a25eff73",
+  "notes": "- **Агент сам продолжает обрезанный ответ**: если модель упирается в max_tokens (8192), клиент автоматически отправляет «продолжи» до 4 раз, вместо того чтобы молча остановиться после одного инструмента. Счётчик сбрасывается при новом запросе пользователя.\n- Персона: длинный документ писать частями и сохранять в файл, а не пытаться выдать целиком за один ответ — это и вызывало обрезку.\n- Сервер: служебные tool_use/tool_result больше не считаются «сообщениями» в лимите (1000 человеческих реплик против прежних 100 любых).",
   "plugins": [],
   "patch": {
-    "from_version": "1.8.0.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.1.0/patch-1.8.0.0-to-1.8.1.0.zip",
-    "sha256": "02b41ff6bdc288f2e3886178bb090c6e7a40d9f0096d8b06581ae5bedc825e65",
-    "size": 9534866
+    "from_version": "1.8.1.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.2.0/patch-1.8.1.0-to-1.8.2.0.zip",
+    "sha256": "393fb86eb6c2c606d6a2b023c86e2d1353917907b4e388ced0a14870911ae66d",
+    "size": 9536066
   },
-  "signature": "wXIT0pl6XypsmWp5XLPqh3EM5F3iAsD5vlOO2PE10skA328PTRUNWUR8gk6XoIoDOMfhvCdcwIUYriFiIlqoBQ=="
+  "signature": "cM7+q8ST6tUa8y8qn1doVMGOKMiMssI3gJvEsfSw47NjbWabPXlHKrbZp4gub/wNSrW8ME34uksilBMNI0VADA=="
 }

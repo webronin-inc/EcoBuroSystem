@@ -1,16 +1,16 @@
 {
-  "version": "1.9.1.0",
+  "version": "1.9.2.0",
   "release_date": "2026-12-10",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.1.0/EcoBuroSystem-Setup-1.9.1.0.exe",
-  "sha256": "d140f0256458a151848f12ec2a16a7ac4f16a9b976a1b507342f97bedd77d046",
-  "notes": "- **Стасюк — Евгения Сергеевна**: исправлено ФИО и падежи («имеющей высшее образование», «Стасюк Евгенией Сергеевной»).\n- **Мабенджиева и Кожухов удалены** из списка экспертов и из приложений; их превью документов удалены из сборки (10 файлов).\n- В данных осталось 11 экспертов и 60 актуальных документов.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.2.0/EcoBuroSystem-Setup-1.9.2.0.exe",
+  "sha256": "75799c1b5b6d0ceecb1f0b658c75f1bbab07fe99440814737b277568796172c3",
+  "notes": "- **У каждого документа теперь есть описание направления**: сертификаты — «по направлению 18.1 «Исследование транспортных средств в целях определения их стоимости и стоимости восстановительного ремонта»», дипломы — специальность/программа, реестр/СРО/полис — предмет.\n- Проверено по всем 60 документам: сертификатов без описания не осталось.\n- Вёрстка КП уплотнена (шрифт 12 pt, интерлиньяж 1,0), чтобы подпись и печать оставались на первой странице даже с подробными документами и тремя вопросами.",
   "plugins": [],
   "patch": {
-    "from_version": "1.9.0.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.1.0/patch-1.9.0.0-to-1.9.1.0.zip",
-    "sha256": "af1e910e0b14ab96c257c9e1e320856876a3624a743ce44e9cf4c44b08b0a364",
-    "size": 9564166
+    "from_version": "1.9.1.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.2.0/patch-1.9.1.0-to-1.9.2.0.zip",
+    "sha256": "5c5ceb38c37a8647f891b7705b076b0cf6467fca33328824cd9a845b4c7ce0ee",
+    "size": 9564212
   },
-  "signature": "PK1D+wDPWRCEyGem093OelpcELS8UFwd5ylwp6/nnF0Qz/2odKEhOZUpqMsciHtMzrig0BMTbvwQIoDaBRUbDw=="
+  "signature": "HPFk5vbQG25H5ClS0MlYrVgnhYlDaKy3HWRibO5T3asSkBAcHOoUSa8o8NiToiCazP4Hxu6P2c5isjAd9lDxBw=="
 }

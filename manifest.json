@@ -1,16 +1,16 @@
 {
-  "version": "1.9.7.0",
+  "version": "1.9.8.0",
   "release_date": "2026-12-10",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.7.0/EcoBuroSystem-Setup-1.9.7.0.exe",
-  "sha256": "1040c6cd34f5f959376ca1abdda16014148b98784408e8f8391126e8fa9539c1",
-  "notes": "- Пока окно модуля собирается, вместо пустого экрана показывается аккуратная заглушка: тёмный фон, логотип, название модуля «Коммерческое предложение», вращающееся кольцо, бегущая полоса и точки. После сборки она сменяется готовым интерфейсом.\n- Исправлена утечка HUD-палитры: после закрытия модуля палитра возвращается, поэтому следующие окна и AI-ассистент больше не получают чужие цвета.\n- Заголовки changelog снова содержат номер версии — блок «Что нового» в «О программе» показывает последние версии.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.8.0/EcoBuroSystem-Setup-1.9.8.0.exe",
+  "sha256": "34a17b82e55b9334ee1e5d14c5b2662f5621e39002456611af1f8eaa953aed08",
+  "notes": "- Заглушка загрузки показывается дольше (минимум 0,75 с), поэтому окно успевает полностью собраться и прогреться — пользователь сразу видит готовый интерфейс.\n- Заглушка добавлена фоторедактору: вместо пустого окна при запуске «Фото» теперь экран загрузки с названием программы.\n- Минимальное время показа работает для всех программ: КП, договор, Word, мероприятия, база данных, сервисные страницы, настройки, аккаунт, «О программе».",
   "plugins": [],
   "patch": {
-    "from_version": "1.9.6.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.7.0/patch-1.9.6.0-to-1.9.7.0.zip",
-    "sha256": "231b20eaac416643c650c88a34c29db9e68951f7e3d2ba938386e692b72a3b6f",
-    "size": 9550940
+    "from_version": "1.9.7.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.8.0/patch-1.9.7.0-to-1.9.8.0.zip",
+    "sha256": "1e139e6b6a679ad14c4f6d1938951f4d5d2768909aab820f70fed412ab942072",
+    "size": 9551746
   },
-  "signature": "Y0rhIrZlkbbcb5N/yWLhWaRPCYDv3qEwqXS8cKvR6CHjMHDnA8WSNo/CojC8AgbV0cUUQftoIKIMknfjUhj5Cw=="
+  "signature": "sNRi3T6gHbsQGJPF2msAi7CP8O0yJzyafWC+6rgzwe5OeWMa7SRSpY9W1fypyOySt+V01ic8k5zWb+MVX/uMAg=="
 }

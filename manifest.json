@@ -1,16 +1,16 @@
 {
-  "version": "1.8.9.0",
+  "version": "1.9.0.0",
   "release_date": "2026-12-10",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.9.0/EcoBuroSystem-Setup-1.8.9.0.exe",
-  "sha256": "00bc47b1d0eeeba3c102c720d25d8fa45f6be56da3ce3a29ba62fa2aa233af3a",
-  "notes": "- **Лечение ошибки Word «Файл повреждён» при экспорте в PDF**: документ открывается с OpenAndRepair, при неудаче пересохраняется через python-docx и открывается снова. Проблемная копия DOCX сохраняется в %APPDATA%\\PhotoEnjoyer\\logs для разбора, а в панели вместо raw com_error показывается понятное сообщение.\n- Если Word всё равно не смог — документ формируется повторно, без потери данных.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.0.0/EcoBuroSystem-Setup-1.9.0.0.exe",
+  "sha256": "864227f328136da975a9ea01b23928a25aef465385cce88689cdbdc14c7db7ab",
+  "notes": "- **Все документы 13 экспертов перепроверены по сканам**: у каждого диплома и сертификата распознаны тип, серия/номер, дата выдачи, направление/специальность, организация и срок действия.\n- **Просроченные сертификаты удалены**: «Пожар» Щавелева (№ 230301.91, до 25.01.2026) и «Продтовары» Щавелевой (до 19.07.2026). Действующие замены остались.\n- В абзаце об эксперте теперь подробно: «сертификат соответствия № 250353.91 от 01.09.2025 по направлению 16.2, действителен до 31.08.2028», «диплом бакалавра № 103935 0000753 от 09.07.2021 «Экономика»».\n- Исправлены расхождения с бланками: № 240346.91 (было 260346.91), № 250356.91 (было 250358.91), срок до 05.03.2029 и др.\n- **Склонение объекта экспертизы**: «в отношении автомобиль» → «в отношении автомобиля»; работает для квартиры, дома, участка, ценных бумаг и др.\n- Вёрстка КП: подпись и печать остаются на первой странице даже с подробными документами (интерлиньяж 1,05, нижнее поле 0,8 см).",
   "plugins": [],
   "patch": {
-    "from_version": "1.8.8.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.9.0/patch-1.8.8.0-to-1.8.9.0.zip",
-    "sha256": "ed2514ce53069d2d886e6e233cffd8bfff09e6457bb82aa3f329cf6f22ec4787",
-    "size": 9539421
+    "from_version": "1.8.9.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.0.0/patch-1.8.9.0-to-1.9.0.0.zip",
+    "sha256": "4f68335f4cd267995e0890cd23ff615efb48cdb9de6e5da69accf5d3a5741484",
+    "size": 9566174
   },
-  "signature": "TLPqyQIuHXr040FOJFK5Uh4ItUmZ+cLOLSTVAMKkEqnbd6g3qimrp1k9YJq3o2rIqOk7I8z3RRfrwPAxRPDXCQ=="
+  "signature": "HZqEbtmPAsuqaM6KSubrJQHMMKg6zmntciYM8sOc/NpQL3BSJqlqCBbiPoYG+vsUPqF/MU8ghfJN2N5fmEbIAg=="
 }

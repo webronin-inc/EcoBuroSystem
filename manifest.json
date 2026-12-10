@@ -1,16 +1,16 @@
 {
-  "version": "1.9.3.0",
+  "version": "1.9.4.0",
   "release_date": "2026-12-10",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.3.0/EcoBuroSystem-Setup-1.9.3.0.exe",
-  "sha256": "40ea1ab1fcd740aa75d9e99757dd3589ea416a4cc93004832f8fe12a8683d4be",
-  "notes": "- Описание направления у сертификатов теперь полное (до 120 символов): «по направлению 18.1 «Исследование транспортных средств в целях определения их стоимости и стоимости восстановительного ремонта»» — без обрыва на середине.\n- Вёрстка выдерживает полные описания: КП с 2 экспертами и 3 вопросами остаётся на одной странице, подпись и печать — на первой.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.4.0/EcoBuroSystem-Setup-1.9.4.0.exe",
+  "sha256": "a7ecdeed783936b5b9c4e82e29e689bf200cefd4599b238e22c39d2bd2d2431c",
+  "notes": "Обновление",
   "plugins": [],
   "patch": {
-    "from_version": "1.9.2.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.3.0/patch-1.9.2.0-to-1.9.3.0.zip",
-    "sha256": "5f2189db96e78468af858bea535934919201bb9592a39eec4ccf4125f70efc0b",
-    "size": 9564329
+    "from_version": "1.9.3.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.4.0/patch-1.9.3.0-to-1.9.4.0.zip",
+    "sha256": "2ce7f730126c20dd4e791ec5e5c041c99476ff6c5948e22f6b83ecfd08a37c98",
+    "size": 9543320
   },
-  "signature": "7RtmIO5vDtXr2Mpa3eKjBka7L0eO7ZsuJZ3Z52a+FS2GizPPhtcWbvNTlqD8BPVmJpq1qdMx8TY4EyS/mi4zCg=="
+  "signature": "bIRo+jsjgBUkDcwsHTrd1UjPit4aI2uWILiOiRgSPKAHox901hX0MnFaFlb4MqEujVPhrT5bEe3oaiO4KblVBg=="
 }

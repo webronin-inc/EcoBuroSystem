@@ -1,16 +1,16 @@
 {
-  "version": "1.8.8.0",
+  "version": "1.8.9.0",
   "release_date": "2026-12-10",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.8.0/EcoBuroSystem-Setup-1.8.8.0.exe",
-  "sha256": "59229b405faa9d8300f664205b696ff8905872a0228c70f5da8b792895de668f",
-  "notes": "- **Почта ano39@mail.ru заменена**: по умолчанию в шапке КП и договора теперь kaliningrad@buro-sud.ru.\n- **Выбор города в панели документов**: Санкт-Петербург, Челябинск, Севастополь, Калининград — подставляют spb@, chelybinsk@, sevastopol@, kaliningrad@buro-sud.ru соответственно. Выбор запоминается и применяется и к КП, и к договору.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.9.0/EcoBuroSystem-Setup-1.8.9.0.exe",
+  "sha256": "00bc47b1d0eeeba3c102c720d25d8fa45f6be56da3ce3a29ba62fa2aa233af3a",
+  "notes": "- **Лечение ошибки Word «Файл повреждён» при экспорте в PDF**: документ открывается с OpenAndRepair, при неудаче пересохраняется через python-docx и открывается снова. Проблемная копия DOCX сохраняется в %APPDATA%\\PhotoEnjoyer\\logs для разбора, а в панели вместо raw com_error показывается понятное сообщение.\n- Если Word всё равно не смог — документ формируется повторно, без потери данных.",
   "plugins": [],
   "patch": {
-    "from_version": "1.8.7.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.8.0/patch-1.8.7.0-to-1.8.8.0.zip",
-    "sha256": "27a1232d993acca4a06748263dd899e491ab2131d7ecc9c291637096189484e2",
-    "size": 9542347
+    "from_version": "1.8.8.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.9.0/patch-1.8.8.0-to-1.8.9.0.zip",
+    "sha256": "ed2514ce53069d2d886e6e233cffd8bfff09e6457bb82aa3f329cf6f22ec4787",
+    "size": 9539421
   },
-  "signature": "U3h9gxLO2k9C96ZMRfO3c6t90Sll2iDhglGeV4dxwnhaK7B6mtSGU26RndaONCQDkc0oBvcrGn3xTVSkgDptBQ=="
+  "signature": "TLPqyQIuHXr040FOJFK5Uh4ItUmZ+cLOLSTVAMKkEqnbd6g3qimrp1k9YJq3o2rIqOk7I8z3RRfrwPAxRPDXCQ=="
 }

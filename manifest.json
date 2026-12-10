@@ -1,16 +1,16 @@
 {
-  "version": "1.8.7.0",
-  "release_date": "2026-12-09",
+  "version": "1.8.8.0",
+  "release_date": "2026-12-10",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.7.0/EcoBuroSystem-Setup-1.8.7.0.exe",
-  "sha256": "1b43f699a5406f331e67bef70758842c63d867b5d893ac3e90128ba486ddf27c",
-  "notes": "- **КП ООО: подпись и печать больше не уезжают на вторую страницу** — шрифт уменьшен с 13,5 до 12,5 pt, верхнее поле 1,2 см, нижнее 1,0 см. КП с двумя экспертами, двумя вопросами и приложениями теперь укладывается на одну страницу вместе с подписью и штампом.\n- **Убран второй телефон «505-100» из шапки ООО** — в реквизитах остаётся только +7 952 114 72 34.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.8.0/EcoBuroSystem-Setup-1.8.8.0.exe",
+  "sha256": "59229b405faa9d8300f664205b696ff8905872a0228c70f5da8b792895de668f",
+  "notes": "- **Почта ano39@mail.ru заменена**: по умолчанию в шапке КП и договора теперь kaliningrad@buro-sud.ru.\n- **Выбор города в панели документов**: Санкт-Петербург, Челябинск, Севастополь, Калининград — подставляют spb@, chelybinsk@, sevastopol@, kaliningrad@buro-sud.ru соответственно. Выбор запоминается и применяется и к КП, и к договору.",
   "plugins": [],
   "patch": {
-    "from_version": "1.8.6.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.7.0/patch-1.8.6.0-to-1.8.7.0.zip",
-    "sha256": "df137d084a8faf2371f7e1c1451aa189db8992ac7eff68179cbfef309559ce94",
-    "size": 9539860
+    "from_version": "1.8.7.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.8.8.0/patch-1.8.7.0-to-1.8.8.0.zip",
+    "sha256": "27a1232d993acca4a06748263dd899e491ab2131d7ecc9c291637096189484e2",
+    "size": 9542347
   },
-  "signature": "N4RG5ulmclgA+uA1tcy9qCUSLhsyUgM2FwCTxJ1xMZMFpqW6Wg7i5hG9v2aLFyrF242MA6QWqNJwpdgeZvSPBA=="
+  "signature": "U3h9gxLO2k9C96ZMRfO3c6t90Sll2iDhglGeV4dxwnhaK7B6mtSGU26RndaONCQDkc0oBvcrGn3xTVSkgDptBQ=="
 }

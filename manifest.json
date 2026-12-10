@@ -1,16 +1,16 @@
 {
-  "version": "1.9.6.0",
+  "version": "1.9.7.0",
   "release_date": "2026-12-10",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.6.0/EcoBuroSystem-Setup-1.9.6.0.exe",
-  "sha256": "410e86e4ca7a97f1708ca36af97d6b7fad981d8245375551fc054266da9e5509",
-  "notes": "Обновление",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.7.0/EcoBuroSystem-Setup-1.9.7.0.exe",
+  "sha256": "1040c6cd34f5f959376ca1abdda16014148b98784408e8f8391126e8fa9539c1",
+  "notes": "- Пока окно модуля собирается, вместо пустого экрана показывается аккуратная заглушка: тёмный фон, логотип, название модуля «Коммерческое предложение», вращающееся кольцо, бегущая полоса и точки. После сборки она сменяется готовым интерфейсом.\n- Исправлена утечка HUD-палитры: после закрытия модуля палитра возвращается, поэтому следующие окна и AI-ассистент больше не получают чужие цвета.\n- Заголовки changelog снова содержат номер версии — блок «Что нового» в «О программе» показывает последние версии.",
   "plugins": [],
   "patch": {
-    "from_version": "1.9.5.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.6.0/patch-1.9.5.0-to-1.9.6.0.zip",
-    "sha256": "5e6bd150ee315400114f18366f5e403d69daae066098dcc5869730d68a784e44",
-    "size": 9544704
+    "from_version": "1.9.6.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.7.0/patch-1.9.6.0-to-1.9.7.0.zip",
+    "sha256": "231b20eaac416643c650c88a34c29db9e68951f7e3d2ba938386e692b72a3b6f",
+    "size": 9550940
   },
-  "signature": "9CI8QkEah7YyteeuNvAPTa4KtKMjffrUXmiCq6hL3M/KuVKm+qGb8W2b8An3ArIkgHxC+iyKqdR+QXDfY8OGCQ=="
+  "signature": "Y0rhIrZlkbbcb5N/yWLhWaRPCYDv3qEwqXS8cKvR6CHjMHDnA8WSNo/CojC8AgbV0cUUQftoIKIMknfjUhj5Cw=="
 }

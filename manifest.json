@@ -1,16 +1,16 @@
 {
-  "version": "1.9.4.0",
+  "version": "1.9.5.0",
   "release_date": "2026-12-10",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.4.0/EcoBuroSystem-Setup-1.9.4.0.exe",
-  "sha256": "a7ecdeed783936b5b9c4e82e29e689bf200cefd4599b238e22c39d2bd2d2431c",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.5.0/EcoBuroSystem-Setup-1.9.5.0.exe",
+  "sha256": "cda01854294122e606b04056ec60a1fb7cb3de2c4423280915ed08ed01756ca6",
   "notes": "Обновление",
   "plugins": [],
   "patch": {
-    "from_version": "1.9.3.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.4.0/patch-1.9.3.0-to-1.9.4.0.zip",
-    "sha256": "2ce7f730126c20dd4e791ec5e5c041c99476ff6c5948e22f6b83ecfd08a37c98",
-    "size": 9543320
+    "from_version": "1.9.4.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.5.0/patch-1.9.4.0-to-1.9.5.0.zip",
+    "sha256": "378087ea32d15d27f9986e86af77fcc8f11eeccbde38a97c6c64105d58851200",
+    "size": 9545280
   },
-  "signature": "bIRo+jsjgBUkDcwsHTrd1UjPit4aI2uWILiOiRgSPKAHox901hX0MnFaFlb4MqEujVPhrT5bEe3oaiO4KblVBg=="
+  "signature": "MFbgdr1q8eMqNntpEJEEjazMajtdbW8CAAzTm4hbDwKggiEQHS7cWQMBzczBxouF63QNkMbgwPzTPq7EnojEDg=="
 }

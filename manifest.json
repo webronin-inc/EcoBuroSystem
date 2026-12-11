@@ -1,16 +1,16 @@
 {
-  "version": "2.0.0.0",
+  "version": "2.0.0.1",
   "release_date": "2026-12-11",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.0/EcoBuroSystem-Setup-2.0.0.0.exe",
-  "sha256": "7031b58ef60ce7847d8fe4769834347966821ff987d1891fe043a43055116a19",
-  "notes": "- **AI-ассистент теперь только агент**: режим «Чат», переключатель «ЧАТ/АГЕНТ» и две кнопки создания убраны. Одна кнопка «Новая сессия».\n- **Новая панель сессий**: «Плагины», «Задачи автоматизации», «Ещё», рабочая область по умолчанию, список сессий с относительным временем («сейчас», «3ч», «1d»), «Показать больше сеансов».\n- **Свёрнутая трасса действий**: один блок на ход — «N действий · время · готово»; карточки инструментов внутри, раскрытие по клику, автораскрытие ошибок. Лента больше не состоит из служебных сообщений.\n- Старые чаты автоматически становятся агентскими сессиями без потери истории.\n- Подробности и дальнейшие этапы — docs/PLAN-AI-TRACE.md.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.1/EcoBuroSystem-Setup-2.0.0.1.exe",
+  "sha256": "150aa36ce8a15291acfc10a0d19354002801e6dac603b2a9e3ff81fed0c93e90",
+  "notes": "- **Файлы с кириллицей в имени снова отправляются в поддержку**: имя передавалось в заголовке как есть, urllib пытался закодировать его latin-1 и падал с «'latin-1' codec can't encode…». Теперь имя уходит в percent-encoding, сервер декодирует обратно.\n- Добавлен тест: «смета объекта.pdf» загружается и сохраняет исходное имя.",
   "plugins": [],
   "patch": {
-    "from_version": "1.9.15.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.0/patch-1.9.15.0-to-2.0.0.0.zip",
-    "sha256": "ccb9f01332eac651ff310e8bfed24b3247ebd7f9e1decbe9a02c7f97e2c98bff",
-    "size": 9573019
+    "from_version": "2.0.0.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.1/patch-2.0.0.0-to-2.0.0.1.zip",
+    "sha256": "310b2ba78d0ff46c56405d576222932edcdddb8d9f1dc0e1c193bc596291f9a7",
+    "size": 9573150
   },
-  "signature": "fvFEgnQSA6yXhUZJslQ4WW+3uS/mYbtLoJsMNcmVf769RY0G047bo+U7D1XOLZvfzlEPS2/UOfvJjtS6FordBw=="
+  "signature": "n2q1JcDJexEPCqJkzf4kEn/+OEl1DjsPsYzF4SSsGRZ+J6JFKmPgE4u7PTIlw/UqroWKRnqLHnKYCqy8Bp1/Bw=="
 }

@@ -1,16 +1,16 @@
 {
-  "version": "2.0.0.2",
+  "version": "2.0.0.3",
   "release_date": "2026-12-11",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.2/EcoBuroSystem-Setup-2.0.0.2.exe",
-  "sha256": "ec5fd65878103961f109e141845fd2157de884cd0ecc4d84635c89a5a9c3423a",
-  "notes": "- **Плашка загрузки больше не исчезает раньше окна**: она закрывается только после того, как окно полностью отрисовано под ней. Пустого промежутка между плашкой и готовым окном больше нет.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.3/EcoBuroSystem-Setup-2.0.0.3.exe",
+  "sha256": "221affac2bb2adbae6e7a3c424e96c0018597cf18d640195296ef259c2635157",
+  "notes": "- **Плашка загрузки теперь у фоторедактора**: при запуске «Фото» показывается заглушка «Фоторедактор · Загружаем изображения и панели» и держится до полной отрисовки окна.\n- Добавлен общий механизм loading_plate в window_chrome — его обязаны использовать все будущие программы. Описание и пример — в docs/PLAN-WINDOWS-INSTANT.md (§9).",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.0.1",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.2/patch-2.0.0.1-to-2.0.0.2.zip",
-    "sha256": "10d1de30101e066e5cb3c46dfef75a83a329a19b7b3b18647f79f33e2669eac5",
-    "size": 9573484
+    "from_version": "2.0.0.2",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.3/patch-2.0.0.2-to-2.0.0.3.zip",
+    "sha256": "ef9557d6a9cdec2122421edd53a303a30e21674d58f81d10848b67c8b6450a8d",
+    "size": 32559832
   },
-  "signature": "FQTC9kcfow7q3jKrEKWkjxookPz+iJfM0wNX+9lS+2ElCgld735HY9Tr3wvlJEHOy3KRo8Sz0UxM+qg2NF7ZDg=="
+  "signature": "bsvpcc9D4dzsgaCQ3Ncx4mhIB6l3gj+AA9Uv4VN4EVplzkcg3NOrPnvfMxSnrW/UAD5V8XukHzTzj5J+3FGRBA=="
 }

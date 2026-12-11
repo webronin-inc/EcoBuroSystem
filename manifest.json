@@ -1,16 +1,16 @@
 {
-  "version": "2.0.0.8",
+  "version": "2.0.0.9",
   "release_date": "2026-12-11",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.8/EcoBuroSystem-Setup-2.0.0.8.exe",
-  "sha256": "587b02caadf64bf0c97c040740f029374805464d1b3403c74c7c254c05f6eac0",
-  "notes": "- Лимит вложений в AI-чате увеличен с 5 до **200 файлов** (и при перетаскивании папки — тоже до 200).\n- Ограничение по размеру осталось разумным: до 25 МБ на все вложения и до 200 КБ текста на файл, чтобы запрос не раздувался бесконечно.\n- Добавлены тесты: 201 файл в папке → берутся 200, лишний помечается пропущенным.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.9/EcoBuroSystem-Setup-2.0.0.9.exe",
+  "sha256": "1647d8d794a207707f9465000f947ad4690f7d5a68ccda935b48c8b60f2071c9",
+  "notes": "- В поле ключа лицензии **PE- больше не дописывается при каждом символе**. Префикс PE- теперь статичная подпись слева, а в поле вводятся только группы ключа.\n- Ручной ввод «1 2 3 4» даёт PE-1234, вставка полного ключа PE-AAAA-BBBB-CCCC принимается как есть.\n- Если начать вводить PE вручную, дубля не будет — префикс уже показан.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.0.7",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.8/patch-2.0.0.7-to-2.0.0.8.zip",
-    "sha256": "875726a256435463ea4848e64abde97a82db6bb4a2f3ffe5e0510e081ed9c864",
-    "size": 12671532
+    "from_version": "2.0.0.8",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.9/patch-2.0.0.8-to-2.0.0.9.zip",
+    "sha256": "789a111d482c084a4b7cfdfc1de778eced17e9e1d6b69db61b8552eb9d9495cb",
+    "size": 12673246
   },
-  "signature": "PrZy4RfDxek0FROwTBVuFRdWnw77tBpFXlC3w9HYV+FwWJmTXPS29Z2sBf72oYJ4kr+OoMzGi2Q/z60+hHQXCQ=="
+  "signature": "mLrDw/seGbBzkNPuGWXsxCuvErBMnztxlGBrmwHGlWhxG9CkTQLTJ6H4pyruEUqVqWW1RnpqkLwTZSguKvdpDQ=="
 }

@@ -1,16 +1,16 @@
 {
-  "version": "2.0.0.4",
+  "version": "2.0.0.5",
   "release_date": "2026-12-11",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.4/EcoBuroSystem-Setup-2.0.0.4.exe",
-  "sha256": "bf9211e477e6e67cd1dee6620e1a23113313fa1318232eb48753461f071406aa",
-  "notes": "- **«Word не смог открыть документ: Файл повреждён» на разных ПК**: экспорт стал устойчивее сразу по нескольким причинам:\n  - документ копируется в короткий ASCII-путь (%PROGRAMDATA%\\EcoBuroSystem\\tmp) — Word на части ПК не открывает путь с кириллицей;\n  - управляющие символы вычищаются из текста DOCX ещё при сборке;\n  - добавлен последний фолбэк: пустой документ + InsertFile (вставка содержимого без разбора файла);\n  - отключены диалоги/макросы/защищённый просмотр Word (AutomationSecurity, UpdateLinksAtOpen);\n  - если ExportAsFixedFormat недоступен, PDF сохраняется через SaveAs2(FileFormat=17).\n- При ошибке копия документа по-прежнему сохраняется в %APPDATA%\\PhotoEnjoyer\\logs для диагностики.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.5/EcoBuroSystem-Setup-2.0.0.5.exe",
+  "sha256": "29ad2b1de5b825302f9fdb9c9e00f841d11308c9df0580202917c697c72085bb",
+  "notes": "- Присланный с проблемного ПК документ показал: в таблицах DOCX нарушен порядок свойств (w:jc после w:tblLook, границы после w:jc). Часть версий Word это чинит молча, часть — отказывается открывать.\n- Добавлен нормализатор OOXML: перед сохранением все свойства (\tblPr, \tcPr, pPr, \nPr, sectPr) переставляются в порядке схемы Word.\n- Проверено на присланном файле: было 3 нарушения порядка — стало 0; PDF собирается.\n- Остальные меры 2.0.0.4 сохранены: ASCII-путь, InsertFile-фолбэк, очистка управляющих символов, флаги Word.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.0.3",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.4/patch-2.0.0.3-to-2.0.0.4.zip",
-    "sha256": "a94aa760555a8f4814fa6fc952f55b03fe1bcbfa24b916857b683aa4e5e8cb64",
-    "size": 12668481
+    "from_version": "2.0.0.4",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.5/patch-2.0.0.4-to-2.0.0.5.zip",
+    "sha256": "6e50ac046fa978a38f0b6c1229f75b6dc21a8b0a2cc24d48f801f1f678a9d680",
+    "size": 12671602
   },
-  "signature": "/PZd5QCol/c13VhBGqZotKUwc59a95l/nIw4dAZFxxNdPNi8h2F5qNMKlYR4m/UGe/zzpRUA05L+GHIt5YsSDQ=="
+  "signature": "FlE2nDNdIcUFEsUYINQ3Ha3immz3VHFQZDXQPHnnBaKDCczFUhhe3CL+dIAKHO1J3WNEU1fev6oQ/ejpxInQDg=="
 }

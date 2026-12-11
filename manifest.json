@@ -1,16 +1,16 @@
 {
-  "version": "1.9.15.0",
+  "version": "2.0.0.0",
   "release_date": "2026-12-11",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.15.0/EcoBuroSystem-Setup-1.9.15.0.exe",
-  "sha256": "f524c0deac6d83c6c067336dab2c2e50194b65f19e51aa2e17f2953c22dc4f27",
-  "notes": "- **Иконка поддержки больше не исчезает при наведении**: причина — имя оттенка передавалось в смешивание цветов, hover падал. Теперь оттенок сразу переводится в цвет; исправлены и остальные служебные иконки.\n- **Файлы в чат поддержки**: можно перетаскивать любые файлы (изображения, PDF, DOCX, ZIP, бинарные) — до 20 МБ каждый, до 10 за сообщение. Добавлена подсказка и проверка дублей.\n- **Админка поддержки переработана**: чат-бабблы, вкладки «Все / Открытые / В работе / Закрытые», статусы обращения, кнопки «Закрыть» и «Переоткрыть», аккуратная форма ответа.\n- Подробности — docs/PLAN-SUPPORT-CHAT.md.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.0/EcoBuroSystem-Setup-2.0.0.0.exe",
+  "sha256": "7031b58ef60ce7847d8fe4769834347966821ff987d1891fe043a43055116a19",
+  "notes": "- **AI-ассистент теперь только агент**: режим «Чат», переключатель «ЧАТ/АГЕНТ» и две кнопки создания убраны. Одна кнопка «Новая сессия».\n- **Новая панель сессий**: «Плагины», «Задачи автоматизации», «Ещё», рабочая область по умолчанию, список сессий с относительным временем («сейчас», «3ч», «1d»), «Показать больше сеансов».\n- **Свёрнутая трасса действий**: один блок на ход — «N действий · время · готово»; карточки инструментов внутри, раскрытие по клику, автораскрытие ошибок. Лента больше не состоит из служебных сообщений.\n- Старые чаты автоматически становятся агентскими сессиями без потери истории.\n- Подробности и дальнейшие этапы — docs/PLAN-AI-TRACE.md.",
   "plugins": [],
   "patch": {
-    "from_version": "1.9.14.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.15.0/patch-1.9.14.0-to-1.9.15.0.zip",
-    "sha256": "6b469ed269d842d9d09a02ab9aba4b1fb11da6f6d0af7f440f0f4f6450a339a7",
-    "size": 9567847
+    "from_version": "1.9.15.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.0/patch-1.9.15.0-to-2.0.0.0.zip",
+    "sha256": "ccb9f01332eac651ff310e8bfed24b3247ebd7f9e1decbe9a02c7f97e2c98bff",
+    "size": 9573019
   },
-  "signature": "KFpg3Ye7h6cUYlkL/8kEU3DSZFEdd7/8YNVKGtHCN5xXCccgkwQO1vOaGxy6jtI5bPzbDPPRlF0QIBerHQs3DQ=="
+  "signature": "fvFEgnQSA6yXhUZJslQ4WW+3uS/mYbtLoJsMNcmVf769RY0G047bo+U7D1XOLZvfzlEPS2/UOfvJjtS6FordBw=="
 }

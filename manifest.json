@@ -1,16 +1,16 @@
 {
-  "version": "2.0.0.1",
+  "version": "2.0.0.2",
   "release_date": "2026-12-11",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.1/EcoBuroSystem-Setup-2.0.0.1.exe",
-  "sha256": "150aa36ce8a15291acfc10a0d19354002801e6dac603b2a9e3ff81fed0c93e90",
-  "notes": "- **Файлы с кириллицей в имени снова отправляются в поддержку**: имя передавалось в заголовке как есть, urllib пытался закодировать его latin-1 и падал с «'latin-1' codec can't encode…». Теперь имя уходит в percent-encoding, сервер декодирует обратно.\n- Добавлен тест: «смета объекта.pdf» загружается и сохраняет исходное имя.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.2/EcoBuroSystem-Setup-2.0.0.2.exe",
+  "sha256": "ec5fd65878103961f109e141845fd2157de884cd0ecc4d84635c89a5a9c3423a",
+  "notes": "- **Плашка загрузки больше не исчезает раньше окна**: она закрывается только после того, как окно полностью отрисовано под ней. Пустого промежутка между плашкой и готовым окном больше нет.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.0.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.1/patch-2.0.0.0-to-2.0.0.1.zip",
-    "sha256": "310b2ba78d0ff46c56405d576222932edcdddb8d9f1dc0e1c193bc596291f9a7",
-    "size": 9573150
+    "from_version": "2.0.0.1",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.2/patch-2.0.0.1-to-2.0.0.2.zip",
+    "sha256": "10d1de30101e066e5cb3c46dfef75a83a329a19b7b3b18647f79f33e2669eac5",
+    "size": 9573484
   },
-  "signature": "n2q1JcDJexEPCqJkzf4kEn/+OEl1DjsPsYzF4SSsGRZ+J6JFKmPgE4u7PTIlw/UqroWKRnqLHnKYCqy8Bp1/Bw=="
+  "signature": "FQTC9kcfow7q3jKrEKWkjxookPz+iJfM0wNX+9lS+2ElCgld735HY9Tr3wvlJEHOy3KRo8Sz0UxM+qg2NF7ZDg=="
 }

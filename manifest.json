@@ -1,16 +1,16 @@
 {
-  "version": "2.0.0.5",
+  "version": "2.0.0.6",
   "release_date": "2026-12-11",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.5/EcoBuroSystem-Setup-2.0.0.5.exe",
-  "sha256": "29ad2b1de5b825302f9fdb9c9e00f841d11308c9df0580202917c697c72085bb",
-  "notes": "- Присланный с проблемного ПК документ показал: в таблицах DOCX нарушен порядок свойств (w:jc после w:tblLook, границы после w:jc). Часть версий Word это чинит молча, часть — отказывается открывать.\n- Добавлен нормализатор OOXML: перед сохранением все свойства (\tblPr, \tcPr, pPr, \nPr, sectPr) переставляются в порядке схемы Word.\n- Проверено на присланном файле: было 3 нарушения порядка — стало 0; PDF собирается.\n- Остальные меры 2.0.0.4 сохранены: ASCII-путь, InsertFile-фолбэк, очистка управляющих символов, флаги Word.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.6/EcoBuroSystem-Setup-2.0.0.6.exe",
+  "sha256": "44e13ea4fb5bd06c35a76f631fb044662606d3256dec74496f537c7664c3ac71",
+  "notes": "- В присланных документах после 2.0.0.5 осталась ещё одна ошибка: **повторяющиеся wp:docPr id** (1, 2, 2, 3). Word считает такой документ повреждённым, хотя python-docx и часть версий Word его открывают.\n- Нормализатор теперь перенумеровывает идентификаторы картинок (wp:docPr) в уникальные 1..N.\n- Проверено на новых файлах: id были 1,2,2,3, после сборки — 1,2,3,4. Добавлен тест.\n- Порядок свойств таблиц и остальные меры 2.0.0.4–2.0.0.5 сохранены.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.0.4",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.5/patch-2.0.0.4-to-2.0.0.5.zip",
-    "sha256": "6e50ac046fa978a38f0b6c1229f75b6dc21a8b0a2cc24d48f801f1f678a9d680",
-    "size": 12671602
+    "from_version": "2.0.0.5",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.6/patch-2.0.0.5-to-2.0.0.6.zip",
+    "sha256": "8c932042e52012f007def62b2204598d84f263a2f5a2f4f4ccde9f019375929d",
+    "size": 12671203
   },
-  "signature": "FlE2nDNdIcUFEsUYINQ3Ha3immz3VHFQZDXQPHnnBaKDCczFUhhe3CL+dIAKHO1J3WNEU1fev6oQ/ejpxInQDg=="
+  "signature": "s1SYreP8dsaCvajHXIaiTq0HBrKowvel35LTvaMk4gk0dcYMgjPiWshQOjcs8oNk30C9N+hAprm3FGbpYoMlAw=="
 }

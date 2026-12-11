@@ -1,16 +1,16 @@
 {
-  "version": "1.9.8.0",
-  "release_date": "2026-12-10",
+  "version": "1.9.9.0",
+  "release_date": "2026-12-11",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.8.0/EcoBuroSystem-Setup-1.9.8.0.exe",
-  "sha256": "34a17b82e55b9334ee1e5d14c5b2662f5621e39002456611af1f8eaa953aed08",
-  "notes": "- Заглушка загрузки показывается дольше (минимум 0,75 с), поэтому окно успевает полностью собраться и прогреться — пользователь сразу видит готовый интерфейс.\n- Заглушка добавлена фоторедактору: вместо пустого окна при запуске «Фото» теперь экран загрузки с названием программы.\n- Минимальное время показа работает для всех программ: КП, договор, Word, мероприятия, база данных, сервисные страницы, настройки, аккаунт, «О программе».",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.9.0/EcoBuroSystem-Setup-1.9.9.0.exe",
+  "sha256": "87b6b36df86241c45c9be63fb38903866bdbb660375701d02803a695d5a31a63",
+  "notes": "- Панели открываются моментально готовыми: окно создаётся прозрачным, панель собирается и прогревается за ним, затем окно показывается одним кадром — без заглушки, без проявления и без видимой сборки.\n- Заглушка загрузки убрана у всех программ и у фоторедактора: вместо неё окно появляется уже готовым.\n- Входные анимации панелей на время открытия отключаются, поэтому первый кадр — сразу финальный.\n- Возврат в хаб и повторное открытие модуля тоже без фейдов.",
   "plugins": [],
   "patch": {
-    "from_version": "1.9.7.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.8.0/patch-1.9.7.0-to-1.9.8.0.zip",
-    "sha256": "1e139e6b6a679ad14c4f6d1938951f4d5d2768909aab820f70fed412ab942072",
-    "size": 9551746
+    "from_version": "1.9.8.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.9.0/patch-1.9.8.0-to-1.9.9.0.zip",
+    "sha256": "749254d5fd1461880efc5bb6896f1ebd3abcd419181a9ac48933e00abdc81de7",
+    "size": 9551018
   },
-  "signature": "sNRi3T6gHbsQGJPF2msAi7CP8O0yJzyafWC+6rgzwe5OeWMa7SRSpY9W1fypyOySt+V01ic8k5zWb+MVX/uMAg=="
+  "signature": "cORB7jAEuYiNvjDZf4+4oxvd5wLOYDlioeXg6pJV8iE7kPBSE6coUsRKs83dh2OZh62QsmgiNGQGuWeBIaIvAQ=="
 }

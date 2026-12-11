@@ -1,16 +1,16 @@
 {
-  "version": "2.0.0.9",
+  "version": "2.0.1.0",
   "release_date": "2026-12-11",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.9/EcoBuroSystem-Setup-2.0.0.9.exe",
-  "sha256": "1647d8d794a207707f9465000f947ad4690f7d5a68ccda935b48c8b60f2071c9",
-  "notes": "- В поле ключа лицензии **PE- больше не дописывается при каждом символе**. Префикс PE- теперь статичная подпись слева, а в поле вводятся только группы ключа.\n- Ручной ввод «1 2 3 4» даёт PE-1234, вставка полного ключа PE-AAAA-BBBB-CCCC принимается как есть.\n- Если начать вводить PE вручную, дубля не будет — префикс уже показан.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.1.0/EcoBuroSystem-Setup-2.0.1.0.exe",
+  "sha256": "343c5e36645f9565c16a0510be1acd5091e05d43983fdf2f0ab6f8f048a36143",
+  "notes": "- **Причина ошибки**: 200 файлов по 200 КБ давали ~40 МБ промпта, сервер отвечал «Слишком большой запрос».\n- Промпт агента теперь имеет общий бюджет **300 000 символов**: файлы сверх него сокращаются, рядом остаётся путь — агент дочитывает полный файл инструментом.\n- Серверный лимит тела запроса поднят с 12 до **32 МБ**, лимит текста агентского сообщения — с 200 000 до **500 000** символов.\n- Nginx на VPS принимает до 40 МБ.\n- Добавлен тест: 200 файлов по 200 КБ → промпт меньше 340 000 символов, все 200 файлов учтены.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.0.8",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.9/patch-2.0.0.8-to-2.0.0.9.zip",
-    "sha256": "789a111d482c084a4b7cfdfc1de778eced17e9e1d6b69db61b8552eb9d9495cb",
-    "size": 12673246
+    "from_version": "2.0.0.9",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.1.0/patch-2.0.0.9-to-2.0.1.0.zip",
+    "sha256": "3d67b7d154adec7be42ab08b1cf1cbc95bcde3afbd68a65fde86fd9f5b9449c6",
+    "size": 12673993
   },
-  "signature": "mLrDw/seGbBzkNPuGWXsxCuvErBMnztxlGBrmwHGlWhxG9CkTQLTJ6H4pyruEUqVqWW1RnpqkLwTZSguKvdpDQ=="
+  "signature": "Kt0xdvE7GD2iVKsna2nY5DiRj+8HAT5U9F0HkP086a8nLf/Na346HV1A8TQijn46pe4PLrb2TijiKN/lpRVDBQ=="
 }

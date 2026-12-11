@@ -1,16 +1,16 @@
 {
-  "version": "2.0.0.6",
+  "version": "2.0.0.7",
   "release_date": "2026-12-11",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.6/EcoBuroSystem-Setup-2.0.0.6.exe",
-  "sha256": "44e13ea4fb5bd06c35a76f631fb044662606d3256dec74496f537c7664c3ac71",
-  "notes": "- В присланных документах после 2.0.0.5 осталась ещё одна ошибка: **повторяющиеся wp:docPr id** (1, 2, 2, 3). Word считает такой документ повреждённым, хотя python-docx и часть версий Word его открывают.\n- Нормализатор теперь перенумеровывает идентификаторы картинок (wp:docPr) в уникальные 1..N.\n- Проверено на новых файлах: id были 1,2,2,3, после сборки — 1,2,3,4. Добавлен тест.\n- Порядок свойств таблиц и остальные меры 2.0.0.4–2.0.0.5 сохранены.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.7/EcoBuroSystem-Setup-2.0.0.7.exe",
+  "sha256": "d704a8369908b2fc09ff2a97d430e836a28ca0386702ac916f22727be52ca219",
+  "notes": "- Перед открытием в Word документ теперь **всегда пересобирается**: python-docx перечитывает файл, нормализатор заново расставляет элементы и делает уникальными id картинок. Это чинит даже файл, собранный старой версией.\n- В свойства документа добавлена версия программы (dc:description: Eco Buro System 2.0.0.7) — по следующему «повреждённому» файлу сразу видно, какая версия его создала.\n- Если ошибка повторится на 2.0.0.7, в присланном файле будет именно эта метка — значит, дело не в старом DOCX, и можно искать дальше по версии Word.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.0.5",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.6/patch-2.0.0.5-to-2.0.0.6.zip",
-    "sha256": "8c932042e52012f007def62b2204598d84f263a2f5a2f4f4ccde9f019375929d",
-    "size": 12671203
+    "from_version": "2.0.0.6",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.7/patch-2.0.0.6-to-2.0.0.7.zip",
+    "sha256": "40e163806f07da33dd9c5d0ac75c1f24263af736b98cbc7106c697df88078c76",
+    "size": 12672856
   },
-  "signature": "s1SYreP8dsaCvajHXIaiTq0HBrKowvel35LTvaMk4gk0dcYMgjPiWshQOjcs8oNk30C9N+hAprm3FGbpYoMlAw=="
+  "signature": "Zz20/cJxLjoobovsKNdwiIMYmQEQu9URdjuGNm2rf9oSU/s1njEJxtSpTBLczd8Y9V1sAUJhABysRpyVQhWWAg=="
 }

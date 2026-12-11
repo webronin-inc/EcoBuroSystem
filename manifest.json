@@ -1,16 +1,16 @@
 {
-  "version": "2.0.0.3",
+  "version": "2.0.0.4",
   "release_date": "2026-12-11",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.3/EcoBuroSystem-Setup-2.0.0.3.exe",
-  "sha256": "221affac2bb2adbae6e7a3c424e96c0018597cf18d640195296ef259c2635157",
-  "notes": "- **Плашка загрузки теперь у фоторедактора**: при запуске «Фото» показывается заглушка «Фоторедактор · Загружаем изображения и панели» и держится до полной отрисовки окна.\n- Добавлен общий механизм loading_plate в window_chrome — его обязаны использовать все будущие программы. Описание и пример — в docs/PLAN-WINDOWS-INSTANT.md (§9).",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.4/EcoBuroSystem-Setup-2.0.0.4.exe",
+  "sha256": "bf9211e477e6e67cd1dee6620e1a23113313fa1318232eb48753461f071406aa",
+  "notes": "- **«Word не смог открыть документ: Файл повреждён» на разных ПК**: экспорт стал устойчивее сразу по нескольким причинам:\n  - документ копируется в короткий ASCII-путь (%PROGRAMDATA%\\EcoBuroSystem\\tmp) — Word на части ПК не открывает путь с кириллицей;\n  - управляющие символы вычищаются из текста DOCX ещё при сборке;\n  - добавлен последний фолбэк: пустой документ + InsertFile (вставка содержимого без разбора файла);\n  - отключены диалоги/макросы/защищённый просмотр Word (AutomationSecurity, UpdateLinksAtOpen);\n  - если ExportAsFixedFormat недоступен, PDF сохраняется через SaveAs2(FileFormat=17).\n- При ошибке копия документа по-прежнему сохраняется в %APPDATA%\\PhotoEnjoyer\\logs для диагностики.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.0.2",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.3/patch-2.0.0.2-to-2.0.0.3.zip",
-    "sha256": "ef9557d6a9cdec2122421edd53a303a30e21674d58f81d10848b67c8b6450a8d",
-    "size": 32559832
+    "from_version": "2.0.0.3",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.4/patch-2.0.0.3-to-2.0.0.4.zip",
+    "sha256": "a94aa760555a8f4814fa6fc952f55b03fe1bcbfa24b916857b683aa4e5e8cb64",
+    "size": 12668481
   },
-  "signature": "bsvpcc9D4dzsgaCQ3Ncx4mhIB6l3gj+AA9Uv4VN4EVplzkcg3NOrPnvfMxSnrW/UAD5V8XukHzTzj5J+3FGRBA=="
+  "signature": "/PZd5QCol/c13VhBGqZotKUwc59a95l/nIw4dAZFxxNdPNi8h2F5qNMKlYR4m/UGe/zzpRUA05L+GHIt5YsSDQ=="
 }

@@ -1,16 +1,16 @@
 {
-  "version": "2.0.0.7",
+  "version": "2.0.0.8",
   "release_date": "2026-12-11",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.7/EcoBuroSystem-Setup-2.0.0.7.exe",
-  "sha256": "d704a8369908b2fc09ff2a97d430e836a28ca0386702ac916f22727be52ca219",
-  "notes": "- Перед открытием в Word документ теперь **всегда пересобирается**: python-docx перечитывает файл, нормализатор заново расставляет элементы и делает уникальными id картинок. Это чинит даже файл, собранный старой версией.\n- В свойства документа добавлена версия программы (dc:description: Eco Buro System 2.0.0.7) — по следующему «повреждённому» файлу сразу видно, какая версия его создала.\n- Если ошибка повторится на 2.0.0.7, в присланном файле будет именно эта метка — значит, дело не в старом DOCX, и можно искать дальше по версии Word.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.8/EcoBuroSystem-Setup-2.0.0.8.exe",
+  "sha256": "587b02caadf64bf0c97c040740f029374805464d1b3403c74c7c254c05f6eac0",
+  "notes": "- Лимит вложений в AI-чате увеличен с 5 до **200 файлов** (и при перетаскивании папки — тоже до 200).\n- Ограничение по размеру осталось разумным: до 25 МБ на все вложения и до 200 КБ текста на файл, чтобы запрос не раздувался бесконечно.\n- Добавлены тесты: 201 файл в папке → берутся 200, лишний помечается пропущенным.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.0.6",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.7/patch-2.0.0.6-to-2.0.0.7.zip",
-    "sha256": "40e163806f07da33dd9c5d0ac75c1f24263af736b98cbc7106c697df88078c76",
-    "size": 12672856
+    "from_version": "2.0.0.7",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.0.8/patch-2.0.0.7-to-2.0.0.8.zip",
+    "sha256": "875726a256435463ea4848e64abde97a82db6bb4a2f3ffe5e0510e081ed9c864",
+    "size": 12671532
   },
-  "signature": "Zz20/cJxLjoobovsKNdwiIMYmQEQu9URdjuGNm2rf9oSU/s1njEJxtSpTBLczd8Y9V1sAUJhABysRpyVQhWWAg=="
+  "signature": "PrZy4RfDxek0FROwTBVuFRdWnw77tBpFXlC3w9HYV+FwWJmTXPS29Z2sBf72oYJ4kr+OoMzGi2Q/z60+hHQXCQ=="
 }

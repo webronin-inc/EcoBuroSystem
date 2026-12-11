@@ -1,16 +1,16 @@
 {
-  "version": "1.9.12.0",
+  "version": "1.9.13.0",
   "release_date": "2026-12-11",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.12.0/EcoBuroSystem-Setup-1.9.12.0.exe",
-  "sha256": "e610cf1cb321fcb6b87c0d924c0b7d60ecd6403fbe2554afa2f8151c262f9b7b",
-  "notes": "- Окна КП, договора и мероприятий теперь отрисовываются заранее **за экраном** (прозрачные, отключённые, вне панели задач). По клику окно переносится на место: 0,08–0,24 с вместо видимой сборки.\n- После закрытия окно снова готовится в фоне.\n- Добавлен разбор и план дальнейших улучшений: docs/PLAN-WINDOWS-INSTANT.md (замеры, причины, варианты, критерии приёмки).",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.13.0/EcoBuroSystem-Setup-1.9.13.0.exe",
+  "sha256": "634c0767bb1687f95ada1923aa1aedb7723006018456d30ff270d69ec509b252",
+  "notes": "- **Чат техподдержки** в «Сервис → Поддержка»: можно писать текст, прикладывать файлы до 20 МБ и получать ответы. Ответы приходят от админа и саппортов в админке сайта /site-admin/support.\n- В админке появился раздел «Поддержка»: список обращений, переписка, ответы, скачивание вложений. Для саппортов — отдельные аккаунты через PE_SUPPORT_USERS (доступ только к поддержке).\n- Пока окно не прогрето (например, сразу после запуска), показывается аккуратная плашка загрузки с названием модуля — пустого экрана больше нет. Прогретые окна по-прежнему открываются мгновенно.",
   "plugins": [],
   "patch": {
-    "from_version": "1.9.11.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.12.0/patch-1.9.11.0-to-1.9.12.0.zip",
-    "sha256": "3f3fcdeb9ccb73dddb124a6825d6878b656045ddf712b15233232efc4e9c9618",
-    "size": 9552737
+    "from_version": "1.9.12.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.13.0/patch-1.9.12.0-to-1.9.13.0.zip",
+    "sha256": "f6e98291957b05412f320df07611d9e84013a384edb9a7a2f44649519d2b6b37",
+    "size": 9565053
   },
-  "signature": "PdYGerJNUl4/tRbT5ijqdyV70zu9oGf1hXVeNlaivRFjnbVrKhP8NZFVvvNtpzfIozZubnllgVSuE/tHu11OBA=="
+  "signature": "5eFbjGy+fjSkZIt9MIPw05o0aEkpKT3tNnNZBKT2gUQe7Tt2f/M8GdQhDM6F6eov9nZc9saWDjeb9T9ffmSsBw=="
 }

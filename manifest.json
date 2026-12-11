@@ -1,16 +1,16 @@
 {
-  "version": "1.9.10.0",
+  "version": "1.9.11.0",
   "release_date": "2026-12-11",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.10.0/EcoBuroSystem-Setup-1.9.10.0.exe",
-  "sha256": "c529f09a8c18cbddc5152e428b844d994ad53ccdf10775b4af6ff0281707a1ef",
-  "notes": "- Исправлено медленное открытие окон (было до 5–7 секунд): окно больше не отображается до сборки панели — именно это вызывало многократную перерисовку и задержку. Теперь панель собирается скрыто и показывается одним кадром.\n- Миниатюры документов кэшируются между открытиями: повторное открытие КП быстрее, без повторного декодирования 30+ JPEG.\n- Убраны промежуточные перерисовки списка документов при инициализации — остаётся одна финальная.\n- Итог: КП открывается за ~0,5–0,8 с, договор ~0,4 с, мероприятия ~0,3 с, сервисные страницы ~0,25 с.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.11.0/EcoBuroSystem-Setup-1.9.11.0.exe",
+  "sha256": "92c9177b8bec4687e4dc992feae3a80163b7d9d72777e9314891ca1b994a920c",
+  "notes": "- Окна КП, договора и мероприятий теперь собираются заранее, пока вы находитесь в хабе. По клику окно показывается моментально — замер ~0,08 с, без сборки и перерисовки.\n- После закрытия окно снова готовится в фоне, поэтому повторные открытия такие же мгновенные.\n- Если нажать в первые доли секунды после запуска хаба (прогрев ещё не завершён), окно откроется обычным способом.",
   "plugins": [],
   "patch": {
-    "from_version": "1.9.9.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.10.0/patch-1.9.9.0-to-1.9.10.0.zip",
-    "sha256": "628880a8432e5853f6ecaa402823d930f88fcd961f108fa21711aa9c7f14bd82",
-    "size": 9551520
+    "from_version": "1.9.10.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.11.0/patch-1.9.10.0-to-1.9.11.0.zip",
+    "sha256": "ba29a0c2c25394dd501772d2321ea9698c52b4df2cca4f24d019710c83a08ed7",
+    "size": 9553047
   },
-  "signature": "udkaszjAuEPp2McB3p99y4DZFjhF7jhAsmdqACcyU1KAMBSW8VGU/sy/VBXGNpMEn0qqOHkdYZkAdJF4o9bZDQ=="
+  "signature": "+C7cwLQIXOsoNWkOkG0STV/BzviYHFG7iIzoEtA1IZIqZ5+SBDTQWRmkMAz7lObR1KNLh+k1jypzXPswj5IdBw=="
 }

@@ -1,16 +1,16 @@
 {
-  "version": "1.9.14.0",
+  "version": "1.9.15.0",
   "release_date": "2026-12-11",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.14.0/EcoBuroSystem-Setup-1.9.14.0.exe",
-  "sha256": "2bbe1b4679f8629e9d5e23ce22d87760c422b77bc6ca702e3f9b4813ae47da03",
-  "notes": "- **Исправлено открытие поддержки**: нажатие на плитку «Поддержка» в «Сервисе» падало с ошибкой и окно не открывалось. Теперь чат открывается штатно, «Назад» возвращает в «Сервис».\n- **Иконка поддержки в хабе**: неоновое облачко с сердцем в шапке. При наведении — подсказка «Поддержка онлайн! Напишите в техподдержку», по клику открывается чат.\n- Плашка загрузки показывается, пока окно не готово; прогретые окна по-прежнему открываются мгновенно.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.15.0/EcoBuroSystem-Setup-1.9.15.0.exe",
+  "sha256": "f524c0deac6d83c6c067336dab2c2e50194b65f19e51aa2e17f2953c22dc4f27",
+  "notes": "- **Иконка поддержки больше не исчезает при наведении**: причина — имя оттенка передавалось в смешивание цветов, hover падал. Теперь оттенок сразу переводится в цвет; исправлены и остальные служебные иконки.\n- **Файлы в чат поддержки**: можно перетаскивать любые файлы (изображения, PDF, DOCX, ZIP, бинарные) — до 20 МБ каждый, до 10 за сообщение. Добавлена подсказка и проверка дублей.\n- **Админка поддержки переработана**: чат-бабблы, вкладки «Все / Открытые / В работе / Закрытые», статусы обращения, кнопки «Закрыть» и «Переоткрыть», аккуратная форма ответа.\n- Подробности — docs/PLAN-SUPPORT-CHAT.md.",
   "plugins": [],
   "patch": {
-    "from_version": "1.9.13.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.14.0/patch-1.9.13.0-to-1.9.14.0.zip",
-    "sha256": "bb713514b06225b9e8306bd2dd0d0283cec26d60acea7f0b5079793b038d5dff",
-    "size": 9565083
+    "from_version": "1.9.14.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.15.0/patch-1.9.14.0-to-1.9.15.0.zip",
+    "sha256": "6b469ed269d842d9d09a02ab9aba4b1fb11da6f6d0af7f440f0f4f6450a339a7",
+    "size": 9567847
   },
-  "signature": "2dfgiBtWF1B5di6lf2T/AupUvLsfQ8/ZTYHYy5jtG/2D64iqVe8N/DMERRJbRbilwxyMAc6xDEmjffgkC3QHCw=="
+  "signature": "KFpg3Ye7h6cUYlkL/8kEU3DSZFEdd7/8YNVKGtHCN5xXCccgkwQO1vOaGxy6jtI5bPzbDPPRlF0QIBerHQs3DQ=="
 }

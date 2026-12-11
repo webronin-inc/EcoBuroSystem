@@ -1,16 +1,16 @@
 {
-  "version": "1.9.9.0",
+  "version": "1.9.10.0",
   "release_date": "2026-12-11",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.9.0/EcoBuroSystem-Setup-1.9.9.0.exe",
-  "sha256": "87b6b36df86241c45c9be63fb38903866bdbb660375701d02803a695d5a31a63",
-  "notes": "- Панели открываются моментально готовыми: окно создаётся прозрачным, панель собирается и прогревается за ним, затем окно показывается одним кадром — без заглушки, без проявления и без видимой сборки.\n- Заглушка загрузки убрана у всех программ и у фоторедактора: вместо неё окно появляется уже готовым.\n- Входные анимации панелей на время открытия отключаются, поэтому первый кадр — сразу финальный.\n- Возврат в хаб и повторное открытие модуля тоже без фейдов.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.10.0/EcoBuroSystem-Setup-1.9.10.0.exe",
+  "sha256": "c529f09a8c18cbddc5152e428b844d994ad53ccdf10775b4af6ff0281707a1ef",
+  "notes": "- Исправлено медленное открытие окон (было до 5–7 секунд): окно больше не отображается до сборки панели — именно это вызывало многократную перерисовку и задержку. Теперь панель собирается скрыто и показывается одним кадром.\n- Миниатюры документов кэшируются между открытиями: повторное открытие КП быстрее, без повторного декодирования 30+ JPEG.\n- Убраны промежуточные перерисовки списка документов при инициализации — остаётся одна финальная.\n- Итог: КП открывается за ~0,5–0,8 с, договор ~0,4 с, мероприятия ~0,3 с, сервисные страницы ~0,25 с.",
   "plugins": [],
   "patch": {
-    "from_version": "1.9.8.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.9.0/patch-1.9.8.0-to-1.9.9.0.zip",
-    "sha256": "749254d5fd1461880efc5bb6896f1ebd3abcd419181a9ac48933e00abdc81de7",
-    "size": 9551018
+    "from_version": "1.9.9.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.10.0/patch-1.9.9.0-to-1.9.10.0.zip",
+    "sha256": "628880a8432e5853f6ecaa402823d930f88fcd961f108fa21711aa9c7f14bd82",
+    "size": 9551520
   },
-  "signature": "cORB7jAEuYiNvjDZf4+4oxvd5wLOYDlioeXg6pJV8iE7kPBSE6coUsRKs83dh2OZh62QsmgiNGQGuWeBIaIvAQ=="
+  "signature": "udkaszjAuEPp2McB3p99y4DZFjhF7jhAsmdqACcyU1KAMBSW8VGU/sy/VBXGNpMEn0qqOHkdYZkAdJF4o9bZDQ=="
 }

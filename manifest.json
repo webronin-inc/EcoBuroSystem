@@ -1,16 +1,16 @@
 {
-  "version": "1.9.11.0",
+  "version": "1.9.12.0",
   "release_date": "2026-12-11",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.11.0/EcoBuroSystem-Setup-1.9.11.0.exe",
-  "sha256": "92c9177b8bec4687e4dc992feae3a80163b7d9d72777e9314891ca1b994a920c",
-  "notes": "- Окна КП, договора и мероприятий теперь собираются заранее, пока вы находитесь в хабе. По клику окно показывается моментально — замер ~0,08 с, без сборки и перерисовки.\n- После закрытия окно снова готовится в фоне, поэтому повторные открытия такие же мгновенные.\n- Если нажать в первые доли секунды после запуска хаба (прогрев ещё не завершён), окно откроется обычным способом.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.12.0/EcoBuroSystem-Setup-1.9.12.0.exe",
+  "sha256": "e610cf1cb321fcb6b87c0d924c0b7d60ecd6403fbe2554afa2f8151c262f9b7b",
+  "notes": "- Окна КП, договора и мероприятий теперь отрисовываются заранее **за экраном** (прозрачные, отключённые, вне панели задач). По клику окно переносится на место: 0,08–0,24 с вместо видимой сборки.\n- После закрытия окно снова готовится в фоне.\n- Добавлен разбор и план дальнейших улучшений: docs/PLAN-WINDOWS-INSTANT.md (замеры, причины, варианты, критерии приёмки).",
   "plugins": [],
   "patch": {
-    "from_version": "1.9.10.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.11.0/patch-1.9.10.0-to-1.9.11.0.zip",
-    "sha256": "ba29a0c2c25394dd501772d2321ea9698c52b4df2cca4f24d019710c83a08ed7",
-    "size": 9553047
+    "from_version": "1.9.11.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v1.9.12.0/patch-1.9.11.0-to-1.9.12.0.zip",
+    "sha256": "3f3fcdeb9ccb73dddb124a6825d6878b656045ddf712b15233232efc4e9c9618",
+    "size": 9552737
   },
-  "signature": "+C7cwLQIXOsoNWkOkG0STV/BzviYHFG7iIzoEtA1IZIqZ5+SBDTQWRmkMAz7lObR1KNLh+k1jypzXPswj5IdBw=="
+  "signature": "PdYGerJNUl4/tRbT5ijqdyV70zu9oGf1hXVeNlaivRFjnbVrKhP8NZFVvvNtpzfIozZubnllgVSuE/tHu11OBA=="
 }

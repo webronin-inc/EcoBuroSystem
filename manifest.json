@@ -1,16 +1,16 @@
 {
-  "version": "2.0.5.0",
+  "version": "2.0.6.0",
   "release_date": "2026-12-14",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.5.0/EcoBuroSystem-Setup-2.0.5.0.exe",
-  "sha256": "eaad045f9f8adb23fef4a7a236268045da01f2b33a400bf2a278cc1c2a0dda05",
-  "notes": "- **Новый вид договора «Оценка»** в панели (селектор «Вид договора»): свой заголовок «ДОГОВОР НА ПРОВЕДЕНИЕ ОЦЕНКИ», разделы про ФСО, оценщика, отчет об оценке, Задание на оценку, сроки и приёмку. Шаблон «Договор на проведение оценки» с ценой и сроком.\n- **Подпись заказчика-организации**: в реквизитах теперь «Директор ООО …», линия подписи, ФИО подписанта и «М.П.» — как в примере. Работает и в обычном договоре.\n- В панели договора добавлены поля «Должность подписанта» и «ФИО подписанта» (для организаций).\n- Добавлены тесты на договор оценки и подпись организации в обоих типах договора.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.6.0/EcoBuroSystem-Setup-2.0.6.0.exe",
+  "sha256": "8d0c7175eaf95de6160b51b506cd48967e91a63772995bd602c664091527469d",
+  "notes": "- **Договор оценки дополнен по образцу**: преамбула со ссылкой на 135-ФЗ, полные реквизиты оценщика и страхования (полис TPL-2500310-97-019, договор 25670В4000040), все семь ФСО, обязанности и права сторон, сроки и сдача-приёмка (предварительный отчёт, 1/2/3/5 рабочих дней), оплата, ответственность по ст. 24.6, конфиденциальность, споры (20 дней), расторжение, форс-мажор, передача документации, прочие условия.\n- **Подпись и печать не остаются одни на листе**: последние абзацы привязаны к блоку подписи (keep-with-next), строки таблиц подписи/реквизитов запрещено разрывать. Это работает в КП и во всех договорах.\n- Исправлено склонение должности в преамбуле оценки («в лице директора …»).",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.4.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.5.0/patch-2.0.4.0-to-2.0.5.0.zip",
-    "sha256": "23e2d3830deb71b493363df8a3421fe5ac508e559fbf831ba6f16725479b1a8a",
-    "size": 14146826
+    "from_version": "2.0.5.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.6.0/patch-2.0.5.0-to-2.0.6.0.zip",
+    "sha256": "4f0df7a944a6be72314cd9e6890b62556032cba10e8f1defd4ea7af13d607adc",
+    "size": 14152531
   },
-  "signature": "b4dE0BMPt3DW3H8znZFQKS4lbm7daGFGkZaPHHUNTq//TsW75WWx/cdSJuDVBQA9cniN5t2cxO+mw8+g70MQCQ=="
+  "signature": "W6lMMNXtaC3UvvH2PgRIJOxjflPAx2jHGjMkQizsKMdsZajGv5jnpuYjIrYuvVQhyXS8om+kcYWczj2KuOHFDA=="
 }

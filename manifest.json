@@ -1,16 +1,16 @@
 {
-  "version": "2.0.4.0",
+  "version": "2.0.5.0",
   "release_date": "2026-12-14",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.4.0/EcoBuroSystem-Setup-2.0.4.0.exe",
-  "sha256": "3f61a8d48a5708cbb829d4410e5b53645244dc39f5b5cf424904a52b67b32b25",
-  "notes": "- **OCR сканов**: если в PDF нет текстового слоя, страницы рендерятся и распознаются встроенным OCR Windows (до 15 страниц, с ограничением объёма).\n- **Старые .doc и .xls**: конвертируются через Word/Excel и читаются как обычные документы.\n- Форматы ИИ: txt, md, json, csv, py, log, rtf, docx, doc, pdf, xlsx, xls, pptx, изображения.\n- Добавлен PyMuPDF в зависимости для рендера страниц.\n- План остальных инструментов (веб-поиск, почта, графики, речь, планировщик) — docs/PLAN-AI-TOOLS.md.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.5.0/EcoBuroSystem-Setup-2.0.5.0.exe",
+  "sha256": "eaad045f9f8adb23fef4a7a236268045da01f2b33a400bf2a278cc1c2a0dda05",
+  "notes": "- **Новый вид договора «Оценка»** в панели (селектор «Вид договора»): свой заголовок «ДОГОВОР НА ПРОВЕДЕНИЕ ОЦЕНКИ», разделы про ФСО, оценщика, отчет об оценке, Задание на оценку, сроки и приёмку. Шаблон «Договор на проведение оценки» с ценой и сроком.\n- **Подпись заказчика-организации**: в реквизитах теперь «Директор ООО …», линия подписи, ФИО подписанта и «М.П.» — как в примере. Работает и в обычном договоре.\n- В панели договора добавлены поля «Должность подписанта» и «ФИО подписанта» (для организаций).\n- Добавлены тесты на договор оценки и подпись организации в обоих типах договора.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.3.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.4.0/patch-2.0.3.0-to-2.0.4.0.zip",
-    "sha256": "8957171eb649763c2e7d8b315698083426aae760a5706306fe55d22b88e457a4",
-    "size": 32319929
+    "from_version": "2.0.4.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.5.0/patch-2.0.4.0-to-2.0.5.0.zip",
+    "sha256": "23e2d3830deb71b493363df8a3421fe5ac508e559fbf831ba6f16725479b1a8a",
+    "size": 14146826
   },
-  "signature": "iTrJljIsBTcep6Ks4iNUoxb1PGSajzT5M7SfdXO/8fFHidGcw51gzkAkqjxoWetB3ZxC5Zxui33epqTrQJqCDg=="
+  "signature": "b4dE0BMPt3DW3H8znZFQKS4lbm7daGFGkZaPHHUNTq//TsW75WWx/cdSJuDVBQA9cniN5t2cxO+mw8+g70MQCQ=="
 }

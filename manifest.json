@@ -1,16 +1,16 @@
 {
-  "version": "2.0.3.0",
+  "version": "2.0.4.0",
   "release_date": "2026-12-14",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.3.0/EcoBuroSystem-Setup-2.0.3.0.exe",
-  "sha256": "008c73ba605da9c90f7ff2191b5b00742996e6a8da13067fa1e301dfac4fdbc5",
-  "notes": "- **ИИ теперь читает XLSX и PPTX**: таблицы (листы, ячейки, общие строки) и презентации (слайды, текст фигур) извлекаются без установленного Excel/PowerPoint.\n- Форматы вложений: txt, md, json, csv, py, log, rtf, docx, pdf, **xlsx**, **pptx**, png, jpg, jpeg, webp.\n- Чтение RTF вынесено в отдельный модуль и починено: кириллица, абзацы, пропуск служебных таблиц.\n- Добавлены тесты на оба формата: лист «Смета» с ячейками и презентация с двумя слайдами.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.4.0/EcoBuroSystem-Setup-2.0.4.0.exe",
+  "sha256": "3f61a8d48a5708cbb829d4410e5b53645244dc39f5b5cf424904a52b67b32b25",
+  "notes": "- **OCR сканов**: если в PDF нет текстового слоя, страницы рендерятся и распознаются встроенным OCR Windows (до 15 страниц, с ограничением объёма).\n- **Старые .doc и .xls**: конвертируются через Word/Excel и читаются как обычные документы.\n- Форматы ИИ: txt, md, json, csv, py, log, rtf, docx, doc, pdf, xlsx, xls, pptx, изображения.\n- Добавлен PyMuPDF в зависимости для рендера страниц.\n- План остальных инструментов (веб-поиск, почта, графики, речь, планировщик) — docs/PLAN-AI-TOOLS.md.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.2.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.3.0/patch-2.0.2.0-to-2.0.3.0.zip",
-    "sha256": "665939b9691aee6a45cd031e9d22914e2f8b29c464ec93ee7cae890b2627f438",
-    "size": 12685890
+    "from_version": "2.0.3.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.4.0/patch-2.0.3.0-to-2.0.4.0.zip",
+    "sha256": "8957171eb649763c2e7d8b315698083426aae760a5706306fe55d22b88e457a4",
+    "size": 32319929
   },
-  "signature": "5RJbReUDAQ07VoUSB6XD6wfjkbpW2U0HHkUg9uhH5Jlj7ObSbARXY1DIrHFrHlwZR/Y/HTYUn8EQIOzfrPeGCw=="
+  "signature": "iTrJljIsBTcep6Ks4iNUoxb1PGSajzT5M7SfdXO/8fFHidGcw51gzkAkqjxoWetB3ZxC5Zxui33epqTrQJqCDg=="
 }

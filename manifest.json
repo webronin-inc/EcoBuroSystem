@@ -1,16 +1,16 @@
 {
-  "version": "2.0.2.0",
+  "version": "2.0.3.0",
   "release_date": "2026-12-14",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.2.0/EcoBuroSystem-Setup-2.0.2.0.exe",
-  "sha256": "99c63a300f074a151da62effa87ac444ae7e97d90e1cc44f69b7ff7d000774fd",
-  "notes": "- **Починка TEMP навсегда**: при старте приложения и перед каждым запуском Word проверяются %TEMP%/%TMP%. Если папка удалена, недоступна или слишком длинная — создаётся рабочая EcoBuroSystem\\Temp, прописывается в окружение процесса и в пользовательские переменные (HKCU), старые файлы Word ~WRD*.tmp удаляются.\n- Понятное сообщение вместо системного диалога Word: «Word не смог создать рабочий файл… приложение уже починило TEMP — закройте Word и попробуйте снова».\n- **Проверка PDF**: после экспорта проверяется, что файл существует, начинается с %PDF- и не пустой; иначе — понятная ошибка вместо битого файла.\n- **AI читает RTF**: заключения и документы в RTF теперь распознаются и извлекаются в текст (кириллица, абзацы), а не считаются бинарным файлом.\n- Исправлен парсер RTF, добавлены тесты на кириллицу и пропуск служебных таблиц.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.3.0/EcoBuroSystem-Setup-2.0.3.0.exe",
+  "sha256": "008c73ba605da9c90f7ff2191b5b00742996e6a8da13067fa1e301dfac4fdbc5",
+  "notes": "- **ИИ теперь читает XLSX и PPTX**: таблицы (листы, ячейки, общие строки) и презентации (слайды, текст фигур) извлекаются без установленного Excel/PowerPoint.\n- Форматы вложений: txt, md, json, csv, py, log, rtf, docx, pdf, **xlsx**, **pptx**, png, jpg, jpeg, webp.\n- Чтение RTF вынесено в отдельный модуль и починено: кириллица, абзацы, пропуск служебных таблиц.\n- Добавлены тесты на оба формата: лист «Смета» с ячейками и презентация с двумя слайдами.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.1.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.2.0/patch-2.0.1.0-to-2.0.2.0.zip",
-    "sha256": "dcc3e2dccf3f187158e7de945a0d2052a95d8d3b9bbc6b8a37d04b23fae5783a",
-    "size": 12682052
+    "from_version": "2.0.2.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.3.0/patch-2.0.2.0-to-2.0.3.0.zip",
+    "sha256": "665939b9691aee6a45cd031e9d22914e2f8b29c464ec93ee7cae890b2627f438",
+    "size": 12685890
   },
-  "signature": "PRZzaMwbWWdJiY2ZclDOv1MISVytMkST1QwYWuoUKgXSCqoYuxo4Kz1qhZ7Ht6nlt92DdC9P7pZJE2bR9/3KCw=="
+  "signature": "5RJbReUDAQ07VoUSB6XD6wfjkbpW2U0HHkUg9uhH5Jlj7ObSbARXY1DIrHFrHlwZR/Y/HTYUn8EQIOzfrPeGCw=="
 }

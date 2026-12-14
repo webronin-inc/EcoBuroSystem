@@ -1,16 +1,16 @@
 {
-  "version": "2.0.1.0",
-  "release_date": "2026-12-11",
+  "version": "2.0.2.0",
+  "release_date": "2026-12-14",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.1.0/EcoBuroSystem-Setup-2.0.1.0.exe",
-  "sha256": "343c5e36645f9565c16a0510be1acd5091e05d43983fdf2f0ab6f8f048a36143",
-  "notes": "- **Причина ошибки**: 200 файлов по 200 КБ давали ~40 МБ промпта, сервер отвечал «Слишком большой запрос».\n- Промпт агента теперь имеет общий бюджет **300 000 символов**: файлы сверх него сокращаются, рядом остаётся путь — агент дочитывает полный файл инструментом.\n- Серверный лимит тела запроса поднят с 12 до **32 МБ**, лимит текста агентского сообщения — с 200 000 до **500 000** символов.\n- Nginx на VPS принимает до 40 МБ.\n- Добавлен тест: 200 файлов по 200 КБ → промпт меньше 340 000 символов, все 200 файлов учтены.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.2.0/EcoBuroSystem-Setup-2.0.2.0.exe",
+  "sha256": "99c63a300f074a151da62effa87ac444ae7e97d90e1cc44f69b7ff7d000774fd",
+  "notes": "- **Починка TEMP навсегда**: при старте приложения и перед каждым запуском Word проверяются %TEMP%/%TMP%. Если папка удалена, недоступна или слишком длинная — создаётся рабочая EcoBuroSystem\\Temp, прописывается в окружение процесса и в пользовательские переменные (HKCU), старые файлы Word ~WRD*.tmp удаляются.\n- Понятное сообщение вместо системного диалога Word: «Word не смог создать рабочий файл… приложение уже починило TEMP — закройте Word и попробуйте снова».\n- **Проверка PDF**: после экспорта проверяется, что файл существует, начинается с %PDF- и не пустой; иначе — понятная ошибка вместо битого файла.\n- **AI читает RTF**: заключения и документы в RTF теперь распознаются и извлекаются в текст (кириллица, абзацы), а не считаются бинарным файлом.\n- Исправлен парсер RTF, добавлены тесты на кириллицу и пропуск служебных таблиц.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.0.9",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.1.0/patch-2.0.0.9-to-2.0.1.0.zip",
-    "sha256": "3d67b7d154adec7be42ab08b1cf1cbc95bcde3afbd68a65fde86fd9f5b9449c6",
-    "size": 12673993
+    "from_version": "2.0.1.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.2.0/patch-2.0.1.0-to-2.0.2.0.zip",
+    "sha256": "dcc3e2dccf3f187158e7de945a0d2052a95d8d3b9bbc6b8a37d04b23fae5783a",
+    "size": 12682052
   },
-  "signature": "Kt0xdvE7GD2iVKsna2nY5DiRj+8HAT5U9F0HkP086a8nLf/Na346HV1A8TQijn46pe4PLrb2TijiKN/lpRVDBQ=="
+  "signature": "PRZzaMwbWWdJiY2ZclDOv1MISVytMkST1QwYWuoUKgXSCqoYuxo4Kz1qhZ7Ht6nlt92DdC9P7pZJE2bR9/3KCw=="
 }

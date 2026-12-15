@@ -1,16 +1,16 @@
 {
-  "version": "2.0.6.0",
-  "release_date": "2026-12-14",
+  "version": "2.0.7.0",
+  "release_date": "2026-12-15",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.6.0/EcoBuroSystem-Setup-2.0.6.0.exe",
-  "sha256": "8d0c7175eaf95de6160b51b506cd48967e91a63772995bd602c664091527469d",
-  "notes": "- **Договор оценки дополнен по образцу**: преамбула со ссылкой на 135-ФЗ, полные реквизиты оценщика и страхования (полис TPL-2500310-97-019, договор 25670В4000040), все семь ФСО, обязанности и права сторон, сроки и сдача-приёмка (предварительный отчёт, 1/2/3/5 рабочих дней), оплата, ответственность по ст. 24.6, конфиденциальность, споры (20 дней), расторжение, форс-мажор, передача документации, прочие условия.\n- **Подпись и печать не остаются одни на листе**: последние абзацы привязаны к блоку подписи (keep-with-next), строки таблиц подписи/реквизитов запрещено разрывать. Это работает в КП и во всех договорах.\n- Исправлено склонение должности в преамбуле оценки («в лице директора …»).",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.7.0/EcoBuroSystem-Setup-2.0.7.0.exe",
+  "sha256": "1e1650807116b65750167ce905982541a0c93ad865766812c82ecf9632e5378f",
+  "notes": "- Найден ещё один источник ошибок Word: повреждённый шаблон **Normal.dotm** в %APPDATA%\\Microsoft\\Templates. Word пишет «не удалось открыть существующий файл …Normal.dotm» и не может создать рабочий файл.\n- Приложение при старте и перед каждым экспортом проверяет Normal.dotm: если файл пустой/не открывается как DOCX — переименовывает его в Normal.dotm.bak-<дата> (резервная копия), и Word создаёт новый шаблон. Зависшие ~WRD*.tmp удаляются.\n- Вместе с починкой TEMP это закрывает оба сообщения с вашего скриншота.\n- Добавлены тесты: испорченный Normal.dotm переносится, валидный — не трогается.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.5.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.6.0/patch-2.0.5.0-to-2.0.6.0.zip",
-    "sha256": "4f0df7a944a6be72314cd9e6890b62556032cba10e8f1defd4ea7af13d607adc",
-    "size": 14152531
+    "from_version": "2.0.6.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.7.0/patch-2.0.6.0-to-2.0.7.0.zip",
+    "sha256": "1416937a7ebdd064e0a82ea20618a4d5e526a088b609e17081ef61e9315a5f3e",
+    "size": 14153985
   },
-  "signature": "W6lMMNXtaC3UvvH2PgRIJOxjflPAx2jHGjMkQizsKMdsZajGv5jnpuYjIrYuvVQhyXS8om+kcYWczj2KuOHFDA=="
+  "signature": "dEdpsYA7xrYi4yJ+zSYFLrXWDoBnII1zvBuWPWN57OuNKVpi7gWIYuZ60cWSZyUYc7BseisGKodzYNOyNF9PCQ=="
 }

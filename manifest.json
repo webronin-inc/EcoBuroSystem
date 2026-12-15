@@ -1,16 +1,16 @@
 {
-  "version": "2.0.7.0",
+  "version": "2.0.8.0",
   "release_date": "2026-12-15",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.7.0/EcoBuroSystem-Setup-2.0.7.0.exe",
-  "sha256": "1e1650807116b65750167ce905982541a0c93ad865766812c82ecf9632e5378f",
-  "notes": "- Найден ещё один источник ошибок Word: повреждённый шаблон **Normal.dotm** в %APPDATA%\\Microsoft\\Templates. Word пишет «не удалось открыть существующий файл …Normal.dotm» и не может создать рабочий файл.\n- Приложение при старте и перед каждым экспортом проверяет Normal.dotm: если файл пустой/не открывается как DOCX — переименовывает его в Normal.dotm.bak-<дата> (резервная копия), и Word создаёт новый шаблон. Зависшие ~WRD*.tmp удаляются.\n- Вместе с починкой TEMP это закрывает оба сообщения с вашего скриншота.\n- Добавлены тесты: испорченный Normal.dotm переносится, валидный — не трогается.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.8.0/EcoBuroSystem-Setup-2.0.8.0.exe",
+  "sha256": "8a8980d93b24ac719593d62046dc7a0715094730e17fa1550136337ec45aab51",
+  "notes": "- **Word не конфликтует с открытым окном**: если Word уже запущен, приложение работает в его экземпляре и не пытается переименовать используемый Normal.dotm; второй процесс не создаётся, окно пользователя не закрывается.\n- **Пауза**: рядом с «Стоп» появилась кнопка «ПАУЗА». Ход останавливается, но сессия сохраняется — напишите «Продолжи», и агент вернётся к работе с того же места.\n- **Статистика токенов**: добавлен серверный GET /api/v1/ai/usage; после каждого хода «Пульт» сам подтягивает вход/выход токенов и обновляет сумму за сессию.\n- **Выбор версии модели**: в /ai/state отдаётся список моделей (по умолчанию deepseek-flash, deepseek-chat, deepseek-reasoner), а прокси больше не подменяет выбранную модель на одну фиксированную.\n- Пункты «Плагины», «Задачи автоматизации» и «Ещё» теперь открывают информацию, а не заглушку «появится позже»; инструмент планировщика включён для агента.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.6.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.7.0/patch-2.0.6.0-to-2.0.7.0.zip",
-    "sha256": "1416937a7ebdd064e0a82ea20618a4d5e526a088b609e17081ef61e9315a5f3e",
-    "size": 14153985
+    "from_version": "2.0.7.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.8.0/patch-2.0.7.0-to-2.0.8.0.zip",
+    "sha256": "34857b15af3a0390584a9d3a07b5369ca0f1f84d7d5a05ebe99923822218f02e",
+    "size": 14158714
   },
-  "signature": "dEdpsYA7xrYi4yJ+zSYFLrXWDoBnII1zvBuWPWN57OuNKVpi7gWIYuZ60cWSZyUYc7BseisGKodzYNOyNF9PCQ=="
+  "signature": "TnWlWMdn7IEirrApvgNFbNXGPLlLrtxx6G3W8qbJ+aK27th8kFSEQmtwUqqo/0hcikDuofecUTbcPrJArKhnBQ=="
 }

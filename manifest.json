@@ -1,16 +1,16 @@
 {
-  "version": "2.0.8.0",
-  "release_date": "2026-12-15",
+  "version": "2.0.8.1",
+  "release_date": "2026-12-17",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.8.0/EcoBuroSystem-Setup-2.0.8.0.exe",
-  "sha256": "8a8980d93b24ac719593d62046dc7a0715094730e17fa1550136337ec45aab51",
-  "notes": "- **Word не конфликтует с открытым окном**: если Word уже запущен, приложение работает в его экземпляре и не пытается переименовать используемый Normal.dotm; второй процесс не создаётся, окно пользователя не закрывается.\n- **Пауза**: рядом с «Стоп» появилась кнопка «ПАУЗА». Ход останавливается, но сессия сохраняется — напишите «Продолжи», и агент вернётся к работе с того же места.\n- **Статистика токенов**: добавлен серверный GET /api/v1/ai/usage; после каждого хода «Пульт» сам подтягивает вход/выход токенов и обновляет сумму за сессию.\n- **Выбор версии модели**: в /ai/state отдаётся список моделей (по умолчанию deepseek-flash, deepseek-chat, deepseek-reasoner), а прокси больше не подменяет выбранную модель на одну фиксированную.\n- Пункты «Плагины», «Задачи автоматизации» и «Ещё» теперь открывают информацию, а не заглушку «появится позже»; инструмент планировщика включён для агента.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.8.1/EcoBuroSystem-Setup-2.0.8.1.exe",
+  "sha256": "98d9f5d76aa84fa7f779847322e5792d904e1d4ca007b6627e5153cd75bb3d75",
+  "notes": "- Клиент при проверке HTTPS теперь пробует и системное хранилище сертификатов, и актуальный набор certifi — на ПК с устаревшими корневыми сертификатами или после обновления Windows соединение восстанавливается без отключения проверки.\n- Если проверка всё же не прошла, показывается понятная причина: проверить дату/время, VPN/антивирус с подменой HTTPS, корпоративный прокси.\n- Серверные запросы к DeepSeek получили такой же запасной набор сертификатов.\n- certifi добавлен в зависимости.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.7.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.8.0/patch-2.0.7.0-to-2.0.8.0.zip",
-    "sha256": "34857b15af3a0390584a9d3a07b5369ca0f1f84d7d5a05ebe99923822218f02e",
-    "size": 14158714
+    "from_version": "2.0.8.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.8.1/patch-2.0.8.0-to-2.0.8.1.zip",
+    "sha256": "d6903ac78b4526f3558dc509737aea65e079c390649cc3335390c130c2df6c03",
+    "size": 14317051
   },
-  "signature": "TnWlWMdn7IEirrApvgNFbNXGPLlLrtxx6G3W8qbJ+aK27th8kFSEQmtwUqqo/0hcikDuofecUTbcPrJArKhnBQ=="
+  "signature": "9oGGdh+Y+qAd3VaMwgsc0sy4IE0lhdTevUReiVUogQogBPOrHcP05cX705ZGqVv1gx77+N64Bk5+iyXKrhOGDA=="
 }

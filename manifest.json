@@ -1,16 +1,16 @@
 {
-  "version": "2.0.9.0",
+  "version": "2.0.9.1",
   "release_date": "2026-12-17",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.0/EcoBuroSystem-Setup-2.0.9.0.exe",
-  "sha256": "618d9af48050140931d4ea009c9bcea996330d06e0c674a88d6e1b47a45b5df5",
-  "notes": "- В «Документах» появился модуль **«Реестр»**: читает вашу Google Таблицу и показывает сроки.\n- Сводка: просрочено, срок ≤ 7 дней, сдано за месяц, всего дел; разбивка «сдано по месяцам» за текущий год.\n- Фильтры: Все / Просрочено / Скоро / Сдано в этом месяце / Готово; поиск по делу, заказчику и виду.\n- Таблица: № дела, заказчик, вид, срок сдачи, осталось/просрочка, статус; двойной клик открывает Google Таблицу.\n- Данные кэшируются на диск — при отсутствии сети показывается последняя версия.\n- Заглушка «База данных» убрана, чтобы сетка хаба осталась компактной.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.1/EcoBuroSystem-Setup-2.0.9.1.exe",
+  "sha256": "d912b2deaac934c3f046806a6a21cb582b394b93b596ceb5732bda5fbf74edf3",
+  "notes": "- Причина: хаб после создания панели вызывает `start()`, а у «Реестра» этого метода не было — окно не создавалось, в журнале оставалось `AttributeError: 'RegistryPanel' object has no attribute 'start'`.\n- Добавлены `start()` и корректное завершение фонового опроса при закрытии окна (без Tcl-ошибок после закрытия).\n- Добавлен тест: «Реестр» открывается из папки «Документы» и создаёт окно с RegistryPanel.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.8.1",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.0/patch-2.0.8.1-to-2.0.9.0.zip",
-    "sha256": "b7a381ed1ed698c4e3fc17168643d97c5b8aaf9162d4fb249cbc191ddcab95f3",
-    "size": 14174719
+    "from_version": "2.0.9.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.1/patch-2.0.9.0-to-2.0.9.1.zip",
+    "sha256": "f0c5935ff5beaa7b34961afaef7ec696f330569149e00e70e5f3204c14d24087",
+    "size": 14174896
   },
-  "signature": "b7E4OqPipMDdSfAOtBMrw/W93Gbpmj3k76koPno6t2V0H+ohFs4xXnnMs3wC5Yv/G9KEFItpGusy4tuG+i1YDw=="
+  "signature": "vL1R4wyKUae0KMRE2TNgjLeszGAo2Zzs6sDCt0MyaqyS1eFb1L8LtyU3UK0w1ifVGGmrwrkZfjNiO6uzYeW9Bw=="
 }

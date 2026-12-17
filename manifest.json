@@ -1,16 +1,16 @@
 {
-  "version": "2.0.8.1",
+  "version": "2.0.9.0",
   "release_date": "2026-12-17",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.8.1/EcoBuroSystem-Setup-2.0.8.1.exe",
-  "sha256": "98d9f5d76aa84fa7f779847322e5792d904e1d4ca007b6627e5153cd75bb3d75",
-  "notes": "- Клиент при проверке HTTPS теперь пробует и системное хранилище сертификатов, и актуальный набор certifi — на ПК с устаревшими корневыми сертификатами или после обновления Windows соединение восстанавливается без отключения проверки.\n- Если проверка всё же не прошла, показывается понятная причина: проверить дату/время, VPN/антивирус с подменой HTTPS, корпоративный прокси.\n- Серверные запросы к DeepSeek получили такой же запасной набор сертификатов.\n- certifi добавлен в зависимости.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.0/EcoBuroSystem-Setup-2.0.9.0.exe",
+  "sha256": "618d9af48050140931d4ea009c9bcea996330d06e0c674a88d6e1b47a45b5df5",
+  "notes": "- В «Документах» появился модуль **«Реестр»**: читает вашу Google Таблицу и показывает сроки.\n- Сводка: просрочено, срок ≤ 7 дней, сдано за месяц, всего дел; разбивка «сдано по месяцам» за текущий год.\n- Фильтры: Все / Просрочено / Скоро / Сдано в этом месяце / Готово; поиск по делу, заказчику и виду.\n- Таблица: № дела, заказчик, вид, срок сдачи, осталось/просрочка, статус; двойной клик открывает Google Таблицу.\n- Данные кэшируются на диск — при отсутствии сети показывается последняя версия.\n- Заглушка «База данных» убрана, чтобы сетка хаба осталась компактной.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.8.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.8.1/patch-2.0.8.0-to-2.0.8.1.zip",
-    "sha256": "d6903ac78b4526f3558dc509737aea65e079c390649cc3335390c130c2df6c03",
-    "size": 14317051
+    "from_version": "2.0.8.1",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.0/patch-2.0.8.1-to-2.0.9.0.zip",
+    "sha256": "b7a381ed1ed698c4e3fc17168643d97c5b8aaf9162d4fb249cbc191ddcab95f3",
+    "size": 14174719
   },
-  "signature": "9oGGdh+Y+qAd3VaMwgsc0sy4IE0lhdTevUReiVUogQogBPOrHcP05cX705ZGqVv1gx77+N64Bk5+iyXKrhOGDA=="
+  "signature": "b7E4OqPipMDdSfAOtBMrw/W93Gbpmj3k76koPno6t2V0H+ohFs4xXnnMs3wC5Yv/G9KEFItpGusy4tuG+i1YDw=="
 }

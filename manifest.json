@@ -1,16 +1,16 @@
 {
-  "version": "2.0.9.4",
+  "version": "2.0.9.5",
   "release_date": "2026-12-18",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.4/EcoBuroSystem-Setup-2.0.9.4.exe",
-  "sha256": "50017c457aa260bf5d22d26ca74d02b0afd3971b79aa05f00a7621089c18eed8",
-  "notes": "- В поиск Word добавлены пути **Office 2013 Click-to-Run**: `Microsoft Office 15\\root\\office15\\WINWORD.EXE` (Program Files и Program Files (x86)) — Word 2013 теперь находится даже без записи в реестре.\n- Под формой подсказка уточняет: «PDF» — создать PDF, «СФОРМИРОВАТЬ» — сохранить Word. Кнопка PDF формирует PDF через Word; Acrobat не нужен.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.5/EcoBuroSystem-Setup-2.0.9.5.exe",
+  "sha256": "6eb329fbf3d30105c2bfd00ac6bfaf1ece9fd52a1c829be7c96bf3c1ad132621",
+  "notes": "- **Причина**: полный установщик требует прав администратора (`PrivilegesRequired=admin`), а обновление запускало его без UAC — тихая установка не начиналась, версия оставалась старой.\n- Теперь установщик обновления запускается через **UAC (runas)**; после установки приложение автоматически открывается заново (`[Run]` без `skipifsilent`, `runasoriginaluser`).\n- Быстрое обновление (патч) по-прежнему перезапускает программу само.\n- Важно: чтобы получить 2.0.9.5, один раз установите её вручную — старый updater ещё не умеет запрашивать UAC.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.9.3",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.4/patch-2.0.9.3-to-2.0.9.4.zip",
-    "sha256": "fb2129613661a811ae0e2a13c4341f2344133cfd221bc5f18da6d5362d3e6ecd",
-    "size": 14177492
+    "from_version": "2.0.9.4",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.5/patch-2.0.9.4-to-2.0.9.5.zip",
+    "sha256": "a27efd308a18a1fefcd6e55ec39ccbd765e2b934f8b00d163471f7e23f2850b2",
+    "size": 14178578
   },
-  "signature": "lgg2/PechSHaCqRNs75p6hvM4j3SPZ+HytQ7Y0taVr0F6kmh0Q3tcPAHbLl5q6A4XzFyN+aVrL/a790fhlAmDA=="
+  "signature": "B1dEkJXX4aqW+a0TjFtOf2l0i/dI4iZzmF40AEHWbo9cAzXaWLhRLTi1tiq1EZSTDWKssPiuebIcNLJsxpxQAw=="
 }

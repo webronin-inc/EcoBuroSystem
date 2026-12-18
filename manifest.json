@@ -1,16 +1,16 @@
 {
-  "version": "2.0.9.3",
+  "version": "2.0.9.4",
   "release_date": "2026-12-18",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.3/EcoBuroSystem-Setup-2.0.9.3.exe",
-  "sha256": "dbc0739dbb275f3b5a7def7dbd1bfd822d9bc4b514912a770cacb4f4116455d5",
-  "notes": "- **Причина**: ход завершался после инструментов с пустым итоговым текстом, и пользователю приходилось вручную писать «Продолжи». Теперь при таком завершении программа сама просит агента выдать результат (до 3 автопродолжений).\n- **Токены**: исправлен путь серверного эндпоинта — был /api/v1/admin/ai/usage, клиент же запрашивал /api/v1/ai/usage и получал 404, поэтому вход/выход оставались нулями. Теперь «Пульт» показывает реальные токены хода.\n- Добавлен тест на /api/v1/ai/usage.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.4/EcoBuroSystem-Setup-2.0.9.4.exe",
+  "sha256": "50017c457aa260bf5d22d26ca74d02b0afd3971b79aa05f00a7621089c18eed8",
+  "notes": "- В поиск Word добавлены пути **Office 2013 Click-to-Run**: `Microsoft Office 15\\root\\office15\\WINWORD.EXE` (Program Files и Program Files (x86)) — Word 2013 теперь находится даже без записи в реестре.\n- Под формой подсказка уточняет: «PDF» — создать PDF, «СФОРМИРОВАТЬ» — сохранить Word. Кнопка PDF формирует PDF через Word; Acrobat не нужен.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.9.2",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.3/patch-2.0.9.2-to-2.0.9.3.zip",
-    "sha256": "18ad813d029c4f831844fff40d96be922fedfe2e5a86ee479767c6842b311c26",
-    "size": 14177379
+    "from_version": "2.0.9.3",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.4/patch-2.0.9.3-to-2.0.9.4.zip",
+    "sha256": "fb2129613661a811ae0e2a13c4341f2344133cfd221bc5f18da6d5362d3e6ecd",
+    "size": 14177492
   },
-  "signature": "nAn2OC5QRajJBIyDU8VklOrwNsYHaLNt+FjIdAiHTUpty/lOC8SQUf8axFdo2QkzV88OEbDZa3xznH4Q/Xv5Aw=="
+  "signature": "lgg2/PechSHaCqRNs75p6hvM4j3SPZ+HytQ7Y0taVr0F6kmh0Q3tcPAHbLl5q6A4XzFyN+aVrL/a790fhlAmDA=="
 }

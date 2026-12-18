@@ -1,16 +1,16 @@
 {
-  "version": "2.0.9.1",
-  "release_date": "2026-12-17",
+  "version": "2.0.9.2",
+  "release_date": "2026-12-18",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.1/EcoBuroSystem-Setup-2.0.9.1.exe",
-  "sha256": "d912b2deaac934c3f046806a6a21cb582b394b93b596ceb5732bda5fbf74edf3",
-  "notes": "- Причина: хаб после создания панели вызывает `start()`, а у «Реестра» этого метода не было — окно не создавалось, в журнале оставалось `AttributeError: 'RegistryPanel' object has no attribute 'start'`.\n- Добавлены `start()` и корректное завершение фонового опроса при закрытии окна (без Tcl-ошибок после закрытия).\n- Добавлен тест: «Реестр» открывается из папки «Документы» и создаёт окно с RegistryPanel.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.2/EcoBuroSystem-Setup-2.0.9.2.exe",
+  "sha256": "65e9c0982fef9569844fb02f0a06f7174a8ed7435c75d82264cbb2f521880095",
+  "notes": "- **Причина обрыва**: пока инструмент (web_fetch, pwsh, чтение файла) выполнялся дольше 20 минут, движок считал это «сервер молчит» и останавливал ход.\n- Теперь работающий инструмент считается активностью: ход не прерывается, пока инструмент не зависнет дольше 60 минут. UI-страховка поднята с 21 до 120 минут.\n- **Статистика токенов**: исправлено, что запрос `/ai/usage` после хода вообще не вызывался — теперь «Пульт» обновляет вход/выход и сумму за сессию сразу после каждого хода.\n- Убран ложный обрыв сессии при длинных исследованиях через веб.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.9.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.1/patch-2.0.9.0-to-2.0.9.1.zip",
-    "sha256": "f0c5935ff5beaa7b34961afaef7ec696f330569149e00e70e5f3204c14d24087",
-    "size": 14174896
+    "from_version": "2.0.9.1",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.2/patch-2.0.9.1-to-2.0.9.2.zip",
+    "sha256": "82fd2c53a6550df562576c7dd519fb7de3d0392429967be08ac3ceddaf13e148",
+    "size": 14176780
   },
-  "signature": "vL1R4wyKUae0KMRE2TNgjLeszGAo2Zzs6sDCt0MyaqyS1eFb1L8LtyU3UK0w1ifVGGmrwrkZfjNiO6uzYeW9Bw=="
+  "signature": "wC53uMLmCouqVAixucLRkL2qEqkL3Kuj379lVI/1aK3RZkuwx5xfgN+RZZ4kovM5vweJ3GpvVJP/v6RqUUQ0Ag=="
 }

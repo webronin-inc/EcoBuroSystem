@@ -1,16 +1,16 @@
 {
-  "version": "2.0.9.2",
+  "version": "2.0.9.3",
   "release_date": "2026-12-18",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.2/EcoBuroSystem-Setup-2.0.9.2.exe",
-  "sha256": "65e9c0982fef9569844fb02f0a06f7174a8ed7435c75d82264cbb2f521880095",
-  "notes": "- **Причина обрыва**: пока инструмент (web_fetch, pwsh, чтение файла) выполнялся дольше 20 минут, движок считал это «сервер молчит» и останавливал ход.\n- Теперь работающий инструмент считается активностью: ход не прерывается, пока инструмент не зависнет дольше 60 минут. UI-страховка поднята с 21 до 120 минут.\n- **Статистика токенов**: исправлено, что запрос `/ai/usage` после хода вообще не вызывался — теперь «Пульт» обновляет вход/выход и сумму за сессию сразу после каждого хода.\n- Убран ложный обрыв сессии при длинных исследованиях через веб.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.3/EcoBuroSystem-Setup-2.0.9.3.exe",
+  "sha256": "dbc0739dbb275f3b5a7def7dbd1bfd822d9bc4b514912a770cacb4f4116455d5",
+  "notes": "- **Причина**: ход завершался после инструментов с пустым итоговым текстом, и пользователю приходилось вручную писать «Продолжи». Теперь при таком завершении программа сама просит агента выдать результат (до 3 автопродолжений).\n- **Токены**: исправлен путь серверного эндпоинта — был /api/v1/admin/ai/usage, клиент же запрашивал /api/v1/ai/usage и получал 404, поэтому вход/выход оставались нулями. Теперь «Пульт» показывает реальные токены хода.\n- Добавлен тест на /api/v1/ai/usage.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.9.1",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.2/patch-2.0.9.1-to-2.0.9.2.zip",
-    "sha256": "82fd2c53a6550df562576c7dd519fb7de3d0392429967be08ac3ceddaf13e148",
-    "size": 14176780
+    "from_version": "2.0.9.2",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.3/patch-2.0.9.2-to-2.0.9.3.zip",
+    "sha256": "18ad813d029c4f831844fff40d96be922fedfe2e5a86ee479767c6842b311c26",
+    "size": 14177379
   },
-  "signature": "wC53uMLmCouqVAixucLRkL2qEqkL3Kuj379lVI/1aK3RZkuwx5xfgN+RZZ4kovM5vweJ3GpvVJP/v6RqUUQ0Ag=="
+  "signature": "nAn2OC5QRajJBIyDU8VklOrwNsYHaLNt+FjIdAiHTUpty/lOC8SQUf8axFdo2QkzV88OEbDZa3xznH4Q/Xv5Aw=="
 }

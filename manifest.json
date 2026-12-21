@@ -1,16 +1,16 @@
 {
-  "version": "2.1.0.2",
+  "version": "2.1.0.3",
   "release_date": "2026-12-21",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.1.0.2/EcoBuroSystem-Setup-2.1.0.2.exe",
-  "sha256": "4f36c77e4673d214614c919642396d76f74385d71275dc6b79f25f57a688abb7",
-  "notes": "- В расчёт больше не попадают служебные строки без вида экспертизы и строки «выезд» — цифры по эксперту теперь сходятся с листами (например, Матросова: 103 дела, как в «распределении»).\n- Вкладка «Нагрузка» при выбранном эксперте показывает только его показатели и подписывается его именем; при «Все эксперты» — общую нагрузку.\n- «Всего» в карточках пересчитывается под выбранного эксперта (было общее число по всем).",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.1.0.3/EcoBuroSystem-Setup-2.1.0.3.exe",
+  "sha256": "6d28f225e794327bbf55c6208397ac5c5613582bedb280d55caa2f82976097f2",
+  "notes": "- Исправлены даты срока, которые раньше даты получения (опечатка в годе): например, 0789К-2026 у Сергеевой — срок 13.01.2027 вместо 13.01.2026, просрочки больше нет. Проверено по всем 644 делам: таких строк было 3.\n- Во вкладке «Нагрузка» уволенные эксперты (Матюнин, Кузьмин, Мабенджиева, Санникова) больше не показываются; их дела остались в «Все эксперты» и в таблице.\n- Проверка цифр теперь идёт по одним правилам и для карточек, и для таблицы, и для месячной разбивки.",
   "plugins": [],
   "patch": {
-    "from_version": "2.1.0.1",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.1.0.2/patch-2.1.0.1-to-2.1.0.2.zip",
-    "sha256": "167bb1b20b0354c65495d45dc1947a28ccfe9c351689facbdabf85783afd3a6f",
-    "size": 14682773
+    "from_version": "2.1.0.2",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.1.0.3/patch-2.1.0.2-to-2.1.0.3.zip",
+    "sha256": "d0ecfaefdee8559257262321fedbd1b23bdaabe568f51925ac41b59bfb8b113a",
+    "size": 14683033
   },
-  "signature": "mJJ/LSBbzM8ids5gdlfuFxkv0pGgxKUjp1pxlrQJNSiDI6hChlI3SUxyjgucG3F7tEt8m1QM43k6VDCp8jP8Dg=="
+  "signature": "CvjAed0US48Vh7fDzA0ZEGT/qeCFZtFQB2hLCUle2WuojfzKOfFEC8IE2xvNBduTRRObYrX50UGn0S/bqm60DA=="
 }

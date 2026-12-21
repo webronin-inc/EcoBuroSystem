@@ -1,16 +1,16 @@
 {
-  "version": "2.1.0.1",
+  "version": "2.1.0.2",
   "release_date": "2026-12-21",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.1.0.1/EcoBuroSystem-Setup-2.1.0.1.exe",
-  "sha256": "f5851ebf417d564a2da0e805664f442212c1098938c99efed0b80b4ee00a3512",
-  "notes": "- Все листы книги читаются целиком (сейчас 10 листов, ~661 дело). Лист «Сергеева» и «Кулагина» используют нестандартный заголовок первого столбца («А», «у») — теперь номер дела берётся из первого столбца, поэтому работы Сергеевой отображаются.\n- В выборе эксперта оставлены только работающие: уволенные/отсутствующие **Матюнин, Кузьмин, Мабенджиева, Санникова** убраны из списка выбора, но их дела по-прежнему видны в **«Все эксперты»** и в общей нагрузке.\n- Просроченные строки подсвечены красным, ближайшие 7 дней — жёлтым, сданные — приглушённым.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.1.0.2/EcoBuroSystem-Setup-2.1.0.2.exe",
+  "sha256": "4f36c77e4673d214614c919642396d76f74385d71275dc6b79f25f57a688abb7",
+  "notes": "- В расчёт больше не попадают служебные строки без вида экспертизы и строки «выезд» — цифры по эксперту теперь сходятся с листами (например, Матросова: 103 дела, как в «распределении»).\n- Вкладка «Нагрузка» при выбранном эксперте показывает только его показатели и подписывается его именем; при «Все эксперты» — общую нагрузку.\n- «Всего» в карточках пересчитывается под выбранного эксперта (было общее число по всем).",
   "plugins": [],
   "patch": {
-    "from_version": "2.1.0.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.1.0.1/patch-2.1.0.0-to-2.1.0.1.zip",
-    "sha256": "b430f4b0b66c226dead88df43cdc1e1e58d3045a58d64738faa8cca5b57b0377",
-    "size": 14682370
+    "from_version": "2.1.0.1",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.1.0.2/patch-2.1.0.1-to-2.1.0.2.zip",
+    "sha256": "167bb1b20b0354c65495d45dc1947a28ccfe9c351689facbdabf85783afd3a6f",
+    "size": 14682773
   },
-  "signature": "sIREHjuccixesPMzc+FNdRVKiJ2F6NSQlPV5fUle5oDNcU4o8Z7cbiI+1CM/rmQ2WxYghmprfNCS7cjVSP8tAg=="
+  "signature": "mJJ/LSBbzM8ids5gdlfuFxkv0pGgxKUjp1pxlrQJNSiDI6hChlI3SUxyjgucG3F7tEt8m1QM43k6VDCp8jP8Dg=="
 }

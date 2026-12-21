@@ -1,16 +1,16 @@
 {
-  "version": "2.1.0.3",
+  "version": "2.1.0.4",
   "release_date": "2026-12-21",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.1.0.3/EcoBuroSystem-Setup-2.1.0.3.exe",
-  "sha256": "6d28f225e794327bbf55c6208397ac5c5613582bedb280d55caa2f82976097f2",
-  "notes": "- Исправлены даты срока, которые раньше даты получения (опечатка в годе): например, 0789К-2026 у Сергеевой — срок 13.01.2027 вместо 13.01.2026, просрочки больше нет. Проверено по всем 644 делам: таких строк было 3.\n- Во вкладке «Нагрузка» уволенные эксперты (Матюнин, Кузьмин, Мабенджиева, Санникова) больше не показываются; их дела остались в «Все эксперты» и в таблице.\n- Проверка цифр теперь идёт по одним правилам и для карточек, и для таблицы, и для месячной разбивки.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.1.0.4/EcoBuroSystem-Setup-2.1.0.4.exe",
+  "sha256": "f3be8e6c3590d6fcfcf37f8873ebb69392383cc93deac0cd1f796942eafd2bd1",
+  "notes": "- Убран автоперенос года для срока сдачи: программа больше не «исправляет» даты, а показывает ровно то, что в таблице.\n- 0789К-2026 у Сергеевой снова со сроком 13.01.2026 — как в Google Таблице (и, соответственно, с той же просрочкой). Если в таблице дату исправят, программа покажет исправленную.\n- Нагрузка по-прежнему без уволенных экспертов; их дела остаются в «Все эксперты».",
   "plugins": [],
   "patch": {
-    "from_version": "2.1.0.2",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.1.0.3/patch-2.1.0.2-to-2.1.0.3.zip",
-    "sha256": "d0ecfaefdee8559257262321fedbd1b23bdaabe568f51925ac41b59bfb8b113a",
-    "size": 14683033
+    "from_version": "2.1.0.3",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.1.0.4/patch-2.1.0.3-to-2.1.0.4.zip",
+    "sha256": "9d9a9b01005dfb4eb5b1b60c33c3014fc87bf26922f44da56546a6b2a0c211a3",
+    "size": 14682565
   },
-  "signature": "CvjAed0US48Vh7fDzA0ZEGT/qeCFZtFQB2hLCUle2WuojfzKOfFEC8IE2xvNBduTRRObYrX50UGn0S/bqm60DA=="
+  "signature": "5Ex1QE5NROQdDCoYhnhKBfraotvYDU3KscwwsM9u0tz+btOdpS6kFzq+g2+lYO3v+tzk9L6PFzQHDVZwiI4YDw=="
 }

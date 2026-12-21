@@ -1,16 +1,16 @@
 {
-  "version": "2.1.0.4",
+  "version": "2.1.0.5",
   "release_date": "2026-12-21",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.1.0.4/EcoBuroSystem-Setup-2.1.0.4.exe",
-  "sha256": "f3be8e6c3590d6fcfcf37f8873ebb69392383cc93deac0cd1f796942eafd2bd1",
-  "notes": "- Убран автоперенос года для срока сдачи: программа больше не «исправляет» даты, а показывает ровно то, что в таблице.\n- 0789К-2026 у Сергеевой снова со сроком 13.01.2026 — как в Google Таблице (и, соответственно, с той же просрочкой). Если в таблице дату исправят, программа покажет исправленную.\n- Нагрузка по-прежнему без уволенных экспертов; их дела остаются в «Все эксперты».",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.1.0.5/EcoBuroSystem-Setup-2.1.0.5.exe",
+  "sha256": "2f8a5fbccf8ed4e2e59005ef8050e42b403015d6c8ca8b994928a11d2c334526",
+  "notes": "- Клик по заголовку таблицы сортирует дела: повторный клик — в обратную сторону (▲/▼). Работает по всем колонкам: № дела (естественный порядок чисел), эксперт, заказчик, вид, срок, осталось, статус.\n- Двойной клик по делу открывает **лист того эксперта**, к которому относится работа, — с учётом актуальных gid листов (загружаются из таблицы; если не удалось — используются сохранённые).\n- Это работает и в «Все эксперты», и при выбранном эксперте.",
   "plugins": [],
   "patch": {
-    "from_version": "2.1.0.3",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.1.0.4/patch-2.1.0.3-to-2.1.0.4.zip",
-    "sha256": "9d9a9b01005dfb4eb5b1b60c33c3014fc87bf26922f44da56546a6b2a0c211a3",
-    "size": 14682565
+    "from_version": "2.1.0.4",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.1.0.5/patch-2.1.0.4-to-2.1.0.5.zip",
+    "sha256": "f30dc7904bc40b17e64c594a065db1b296a90adf49a168f77b5feaed71a41a20",
+    "size": 14687639
   },
-  "signature": "5Ex1QE5NROQdDCoYhnhKBfraotvYDU3KscwwsM9u0tz+btOdpS6kFzq+g2+lYO3v+tzk9L6PFzQHDVZwiI4YDw=="
+  "signature": "WJCAEX9qnjNN90MRJ6TfOom0ho1vrcoAlBp4jHNwhkLQLdnWFDMx8o1Apa4ve9u+3l2AsrPThEQRoKo/cbRFDQ=="
 }

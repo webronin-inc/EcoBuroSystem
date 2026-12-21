@@ -1,16 +1,16 @@
 {
-  "version": "2.0.9.5",
-  "release_date": "2026-12-18",
+  "version": "2.1.0.0",
+  "release_date": "2026-12-21",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.5/EcoBuroSystem-Setup-2.0.9.5.exe",
-  "sha256": "6eb329fbf3d30105c2bfd00ac6bfaf1ece9fd52a1c829be7c96bf3c1ad132621",
-  "notes": "- **Причина**: полный установщик требует прав администратора (`PrivilegesRequired=admin`), а обновление запускало его без UAC — тихая установка не начиналась, версия оставалась старой.\n- Теперь установщик обновления запускается через **UAC (runas)**; после установки приложение автоматически открывается заново (`[Run]` без `skipifsilent`, `runasoriginaluser`).\n- Быстрое обновление (патч) по-прежнему перезапускает программу само.\n- Важно: чтобы получить 2.0.9.5, один раз установите её вручную — старый updater ещё не умеет запрашивать UAC.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.1.0.0/EcoBuroSystem-Setup-2.1.0.0.exe",
+  "sha256": "e741c932d18b88c879a78b30b0a30f008d30797e78f2fe3f882dace9fb4f5fb0",
+  "notes": "- **Несколько чатов одновременно**: при переключении чата работающий агент остаётся в фоне (метка «выполняется» в списке), его ответ дописывается в нужный чат. В другом чате можно запустить новую задачу; активных задач может быть несколько.\n- **Реестр**: читает все листы книги (5 реестров, ~500 дел) и список экспертов из «распределения» (12 имён). Добавлен выбор эксперта (сводка и месяцы пересчитываются), вкладка «Нагрузка и просрочки»: всего/в работе/просрочено/сдано за месяц/сумма по каждому эксперту и причины просрочки из «Отложенных», «Задач», «Контроля» и комментариев.\n- **Word 2013**: подпись больше не оборачивается в текстовое поле `wps` (Word 2013 ругался «обнаружено содержимое, которое не удалось прочитать»); подпись и печать — обычные плавающие картинки. Добавлены пути Office 2013 Click-to-Run.\n- **TEMP**: Word всегда получает короткий ASCII-путь `C:\\Users\\Public\\EcoBuroSystem\\Temp`; пользовательские TEMP/TMP с кириллицей (`C:\\Users\\Кирилл\\...`) автоматически чинятся. Старые `~WRD*.tmp` удаляются только если им больше 2 часов.\n- В сборку добавлен `openpyxl`.",
   "plugins": [],
   "patch": {
-    "from_version": "2.0.9.4",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.0.9.5/patch-2.0.9.4-to-2.0.9.5.zip",
-    "sha256": "a27efd308a18a1fefcd6e55ec39ccbd765e2b934f8b00d163471f7e23f2850b2",
-    "size": 14178578
+    "from_version": "2.0.9.5",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.1.0.0/patch-2.0.9.5-to-2.1.0.0.zip",
+    "sha256": "6c923392a08567397a7d92fdf94cfe55288e4c62be5c94c25e95b98b5f48ebd8",
+    "size": 14680704
   },
-  "signature": "B1dEkJXX4aqW+a0TjFtOf2l0i/dI4iZzmF40AEHWbo9cAzXaWLhRLTi1tiq1EZSTDWKssPiuebIcNLJsxpxQAw=="
+  "signature": "TDa7myUgQpT0kgV7fi4v8M3naYedv38d5lItkoCrF+biPSDfJkKs4feGSvZZPgC53AFe8Z7E7E8cn9egkykzDw=="
 }

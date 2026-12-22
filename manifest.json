@@ -1,16 +1,16 @@
 {
-  "version": "2.2.0.3",
+  "version": "2.2.0.4",
   "release_date": "2026-12-22",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.2.0.3/EcoBuroSystem-Setup-2.2.0.3.exe",
-  "sha256": "979016077290e49d6492f22abb26ca84d022c512dbc64b00f53531e2447304f7",
-  "notes": "- Увеличен шрифт во всех элементах «Поручений»: заголовок, подзаголовок, кнопки, фильтры, таблица (высота строки 32), детали, журнал, статус.\n- Шрифты переведены на пункты вместо пикселей — на 125/150% DPI текст больше не остаётся мелким, а масштабируется вместе с системой.\n- То же в диалоге нового поручения, календаре и панели привязки MAX (код крупный).",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.2.0.4/EcoBuroSystem-Setup-2.2.0.4.exe",
+  "sha256": "4ece03f48543b62ab60a21e499a8c12110c0060c636fa18c6d3c6d2fd6f5c7d5",
+  "notes": "- Диалог «Новое поручение» открывается **по центру** родительского окна (календарь и панель MAX — тоже).\n- Исправлена вёрстка «Дата / Время / Календарь»: поля теперь в одной строке, подписи не наезжают, подсказка переносится и не обрезается.\n- Все подписи в диалоге приведены к стилю программы: верхний регистр, единый шрифт и цвета; приоритеты — НИЗКИЙ/ОБЫЧНЫЙ/ВЫСОКИЙ/СРОЧНЫЙ.\n- Всем окнам и диалогам программы (включая новые Toplevel) теперь ставится **иконка программы** вместо стандартного пера Tk — это и был «листик» в заголовке.",
   "plugins": [],
   "patch": {
-    "from_version": "2.2.0.2",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.2.0.3/patch-2.2.0.2-to-2.2.0.3.zip",
-    "sha256": "5c4bd2ca3508338bf92eaf0611522d0127670b7283f89063d90a54aad683d78a",
-    "size": 14712521
+    "from_version": "2.2.0.3",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.2.0.4/patch-2.2.0.3-to-2.2.0.4.zip",
+    "sha256": "c2cebb4aa696bafd4fea50fc78be284fed738a9d3ac663c6f9ad29fd45752d95",
+    "size": 14715313
   },
-  "signature": "T3e0CUfltjjP+YO/+yTuewEtS0J48DHrT6SJ2fZIlkYXukvD1cmOMt6RgiYnMepSHP1VeIoCCWMHK3vR72WwDg=="
+  "signature": "KApZQjn2gBuEAK/XlsOc81D29uMkRR9SAOh5zMjLVzHAhOczr7CLBmHHCH7fuJ6TNtRt7oBptFVVfpLoLFe5Dg=="
 }

@@ -1,16 +1,16 @@
 {
-  "version": "2.1.0.5",
-  "release_date": "2026-12-21",
+  "version": "2.2.0.0",
+  "release_date": "2026-12-22",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.1.0.5/EcoBuroSystem-Setup-2.1.0.5.exe",
-  "sha256": "2f8a5fbccf8ed4e2e59005ef8050e42b403015d6c8ca8b994928a11d2c334526",
-  "notes": "- Клик по заголовку таблицы сортирует дела: повторный клик — в обратную сторону (▲/▼). Работает по всем колонкам: № дела (естественный порядок чисел), эксперт, заказчик, вид, срок, осталось, статус.\n- Двойной клик по делу открывает **лист того эксперта**, к которому относится работа, — с учётом актуальных gid листов (загружаются из таблицы; если не удалось — используются сохранённые).\n- Это работает и в «Все эксперты», и при выбранном эксперте.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.2.0.0/EcoBuroSystem-Setup-2.2.0.0.exe",
+  "sha256": "6bd416fcdc544692468dc7361587cf6b610fbb034b2e8e1d8ef6249fe0c39e86",
+  "notes": "- Новый модуль **«Поручения»** (Программы → Поручения): поставить задачу сотруднику, исполнитель принимает, отмечает готовность с результатом, постановщик принимает или возвращает на доработку.\n- Канал **MAX**: бот присылает поручения, напоминания и запросы подтверждения; команды /link, /tasks, /task, /accept, /startwork, /decline, /done, /approve, /return, /cancel, /remind, /comment и кнопки. Привязка: «Привязать MAX» в модуле → код/диплинк.\n- **ИИ-диспетчер**: напоминания (2 часа на принятие, сутки и 3 часа до срока), просрочка — исполнителю и постановщику, авто-приём результата, если постановщик разрешил галочкой «Разрешить ИИ принять результат автоматически».\n- **Роли**: сотрудник, руководитель (manager), администратор. Руководитель видит все поручения и может принимать/возвращать/напоминать/отменять. Поручения могут ставить и сотрудники, и руководство.\n- Сервер: таблицы поручений, API /api/v1/tasks*, вебхук /api/v1/max/webhook, фоновый диспетчер напоминаний.",
   "plugins": [],
   "patch": {
-    "from_version": "2.1.0.4",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.1.0.5/patch-2.1.0.4-to-2.1.0.5.zip",
-    "sha256": "f30dc7904bc40b17e64c594a065db1b296a90adf49a168f77b5feaed71a41a20",
-    "size": 14687639
+    "from_version": "2.1.0.5",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.2.0.0/patch-2.1.0.5-to-2.2.0.0.zip",
+    "sha256": "a670ee523ae5bbbdedd2f95dc470c5fdafec6effbf8fe8b8717cde98a11b3a8a",
+    "size": 14704656
   },
-  "signature": "WJCAEX9qnjNN90MRJ6TfOom0ho1vrcoAlBp4jHNwhkLQLdnWFDMx8o1Apa4ve9u+3l2AsrPThEQRoKo/cbRFDQ=="
+  "signature": "poHbLwvXqLvWSfV79cv6MKjQwlHBmA6MqU0GHeBQr9KFPSKDQKCcdwkZ09TcFaJ4Kh9AVAdquzahGCFMCDfQBg=="
 }

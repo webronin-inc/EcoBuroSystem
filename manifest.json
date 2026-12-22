@@ -1,16 +1,16 @@
 {
-  "version": "2.4.0.0",
+  "version": "2.4.1.0",
   "release_date": "2026-12-22",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.4.0.0/EcoBuroSystem-Setup-2.4.0.0.exe",
-  "sha256": "cb9c60af10053841e9f422999efa6f3fe59dad2fe52ddc7d5208dfd52f8cca8d",
-  "notes": "- В «Поручениях» у администратора появилась кнопка **«НАСТРОЙКИ MAX»** — окно с разделами «Подключение», «Уведомления», «Расписание» и «Диагностика».\n- В нём можно менять токен, имя бота, URL и секрет webhook, включать/выключать категории уведомлений, задавать интервалы напоминаний и тихие часы, проверять связь и переподписывать webhook.\n- Токен и секрет не показываются; пустое поле сохраняет текущее значение. Изменения применяются сразу, без перезапуска.\n- Раздел «MAX-бот» удалён из веб-админки сайта — настройка теперь только в программе.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.4.1.0/EcoBuroSystem-Setup-2.4.1.0.exe",
+  "sha256": "5caa5c243cc45aae90371ba92dc09ddc2c0c905e50bb54be8158f5e75af07ff8",
+  "notes": "- В настройках MAX появился раздел **«Рассылка»**: можно отправить общее уведомление всем привязанным MAX-пользователям или проверить текст, отправив его себе.\n- Перед массовой отправкой показывается подтверждение с текстом и числом получателей.\n- После отправки показывается результат: сколько доставлено и сколько не удалось.\n- Рассылка доступна только администратору; пустой текст и тексты длиннее 4000 символов отклоняются.\n- Общее уведомление не создаёт поручение и не требует ответа.",
   "plugins": [],
   "patch": {
-    "from_version": "2.3.0.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.4.0.0/patch-2.3.0.0-to-2.4.0.0.zip",
-    "sha256": "1d4598d0370e8871b1f17e9541aeff17e6cbb631eabea2107b2146d545502c2c",
-    "size": 14760496
+    "from_version": "2.4.0.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.4.1.0/patch-2.4.0.0-to-2.4.1.0.zip",
+    "sha256": "64b1ad31cbce58e9405fb099349332cffd0f5f60b6024c27aeffbb9025ab5fe6",
+    "size": 14763914
   },
-  "signature": "FwBE8Q8jOSN4BENAzMywlHBGfIlyWZa2axGMsppm1/2sNEjAzNaNiE8QWyCBBndm6Nrm2A8j8WDDhQExxhzcDg=="
+  "signature": "J7+IYwFQotzXX/GvAeLJwlEjbtGqFoqbF12WoOmYD60nvT1G/GiUQlOoZk3YPxGpoB1ttVxTasIaVjkrQ5t9DA=="
 }

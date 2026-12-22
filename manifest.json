@@ -1,16 +1,16 @@
 {
-  "version": "2.2.0.0",
+  "version": "2.2.0.1",
   "release_date": "2026-12-22",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.2.0.0/EcoBuroSystem-Setup-2.2.0.0.exe",
-  "sha256": "6bd416fcdc544692468dc7361587cf6b610fbb034b2e8e1d8ef6249fe0c39e86",
-  "notes": "- Новый модуль **«Поручения»** (Программы → Поручения): поставить задачу сотруднику, исполнитель принимает, отмечает готовность с результатом, постановщик принимает или возвращает на доработку.\n- Канал **MAX**: бот присылает поручения, напоминания и запросы подтверждения; команды /link, /tasks, /task, /accept, /startwork, /decline, /done, /approve, /return, /cancel, /remind, /comment и кнопки. Привязка: «Привязать MAX» в модуле → код/диплинк.\n- **ИИ-диспетчер**: напоминания (2 часа на принятие, сутки и 3 часа до срока), просрочка — исполнителю и постановщику, авто-приём результата, если постановщик разрешил галочкой «Разрешить ИИ принять результат автоматически».\n- **Роли**: сотрудник, руководитель (manager), администратор. Руководитель видит все поручения и может принимать/возвращать/напоминать/отменять. Поручения могут ставить и сотрудники, и руководство.\n- Сервер: таблицы поручений, API /api/v1/tasks*, вебхук /api/v1/max/webhook, фоновый диспетчер напоминаний.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.2.0.1/EcoBuroSystem-Setup-2.2.0.1.exe",
+  "sha256": "62df16c898d586fa3478b311bff8d7a483d872e038d191c34bd65d48aeb6519a",
+  "notes": "- **Имена из MAX**: при привязке бота MAX сохраняются `first_name` / `last_name` / ник профиля; они показываются в списке исполнителей вместо логина (логин остаётся для входа). Если привязки нет — в модуле «Поручения» кнопка **«ИМЯ»** позволяет задать ФИО вручную.\n- В уведомлениях и журнале используются человеческие имена; логин — только запасной вариант.\n- В диалоге «Новое поручение» кнопка **«СОЗДАТЬ ПОРУЧЕНИЕ»** вынесена в закреплённый подвал — раньше при высоте 520 px она уезжала за край окна. Работает Ctrl+Enter / Ctrl+S.\n- Сервер: миграции `users.full_name` и полей MAX-профиля.",
   "plugins": [],
   "patch": {
-    "from_version": "2.1.0.5",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.2.0.0/patch-2.1.0.5-to-2.2.0.0.zip",
-    "sha256": "a670ee523ae5bbbdedd2f95dc470c5fdafec6effbf8fe8b8717cde98a11b3a8a",
-    "size": 14704656
+    "from_version": "2.2.0.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.2.0.1/patch-2.2.0.0-to-2.2.0.1.zip",
+    "sha256": "80550bce3ccc34e5d1b340d594a70c35af861ddb37193097e6b59f3aa0653168",
+    "size": 14705124
   },
-  "signature": "poHbLwvXqLvWSfV79cv6MKjQwlHBmA6MqU0GHeBQr9KFPSKDQKCcdwkZ09TcFaJ4Kh9AVAdquzahGCFMCDfQBg=="
+  "signature": "CDTPX9PXzW+05sYuJ6rdVyk7p+/KeuaGrvWjB+ODpZHY18PJbuFFuCU616PdLyfOQZol6wlgaJsYjmQx5V85Aw=="
 }

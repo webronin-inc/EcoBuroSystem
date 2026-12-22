@@ -1,16 +1,16 @@
 {
-  "version": "2.3.0.0",
+  "version": "2.4.0.0",
   "release_date": "2026-12-22",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.3.0.0/EcoBuroSystem-Setup-2.3.0.0.exe",
-  "sha256": "cbfd3145630997faafef703905698a46eb8cc094d48925b3c5fa63804b3e0b7a",
-  "notes": "- В программе появились уведомления о поручениях: новые назначения, принятие/отклонение, «Готово» с результатом, возврат на доработку, принятие результата, комментарии, напоминания и просрочка.\n- **Windows-уведомления**: всплывают тосты Windows 10/11 (winotify + PowerShell) с названием поручения и текстом события; работают, даже когда окно программы свёрнуто.\n- Внутри программы — HUD-тост с кнопкой «Открыть» (открывает «Поручения»), в окне поручений и на главном экране.\n- Фоновый опрос каждые 15 секунд; первый запуск запоминает уже известные события, чтобы не показывать старые; состояние хранится в `%APPDATA%\\\\EcoBuroSystem\\\\task_notify_<id>.json`.\n- В сборку добавлен `winotify`; если системный тост недоступен, остаётся тост внутри программы.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.4.0.0/EcoBuroSystem-Setup-2.4.0.0.exe",
+  "sha256": "cb9c60af10053841e9f422999efa6f3fe59dad2fe52ddc7d5208dfd52f8cca8d",
+  "notes": "- В «Поручениях» у администратора появилась кнопка **«НАСТРОЙКИ MAX»** — окно с разделами «Подключение», «Уведомления», «Расписание» и «Диагностика».\n- В нём можно менять токен, имя бота, URL и секрет webhook, включать/выключать категории уведомлений, задавать интервалы напоминаний и тихие часы, проверять связь и переподписывать webhook.\n- Токен и секрет не показываются; пустое поле сохраняет текущее значение. Изменения применяются сразу, без перезапуска.\n- Раздел «MAX-бот» удалён из веб-админки сайта — настройка теперь только в программе.",
   "plugins": [],
   "patch": {
-    "from_version": "2.2.0.6",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.3.0.0/patch-2.2.0.6-to-2.3.0.0.zip",
-    "sha256": "c159054e612eadd9d586209c83494cc03e133b4eb8c3937bcdaed8f133366742",
-    "size": 14743130
+    "from_version": "2.3.0.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.4.0.0/patch-2.3.0.0-to-2.4.0.0.zip",
+    "sha256": "1d4598d0370e8871b1f17e9541aeff17e6cbb631eabea2107b2146d545502c2c",
+    "size": 14760496
   },
-  "signature": "X8aOUXMqI8VInCJbvwGaEuIuScnElOI6Mtk8xlIG17kPNSS+sclk0U7weMhMyWJvNR3/LV3TCVyS3EV1zuX4CQ=="
+  "signature": "FwBE8Q8jOSN4BENAzMywlHBGfIlyWZa2axGMsppm1/2sNEjAzNaNiE8QWyCBBndm6Nrm2A8j8WDDhQExxhzcDg=="
 }

@@ -1,16 +1,16 @@
 {
-  "version": "2.2.0.5",
+  "version": "2.2.0.6",
   "release_date": "2026-12-22",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.2.0.5/EcoBuroSystem-Setup-2.2.0.5.exe",
-  "sha256": "499f0d0730e9fe99cd195eb001dbe6044c0193a08e2d6621c38a1988a67395f2",
-  "notes": "- **«Листик» побеждён окончательно**: Tk ставил стандартное перо в заголовок каждого Toplevel. Теперь нативная иконка программы принудительно назначается всем окнам процесса через `WM_SETICON` (раз в секунду), включая системные диалоги и окна, созданные позже.\n- Диалог «Имя для поручений» переделан в HUD-стиль программы (тёмная панель, кнопки как везде, код/поле и подписи); больше не используется системный simpledialog.\n- Так же в HUD-стиле теперь запрос результата, комментария, возврата, отклонения и отмены.\n- Шрифт диалога имени уменьшен и выровнен, окно по центру.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.2.0.6/EcoBuroSystem-Setup-2.2.0.6.exe",
+  "sha256": "05f36c2bb7be5588867b0472425b95ced6a7c06c1ca4e005dfdf36ec940ea978",
+  "notes": "- «Поручения» переделаны в две панели: слева список, справа карточка выбранного поручения с описанием, результатом, обсуждением и журналом. Список сам выбирает первое поручение.\n- Таблица компактнее по колонкам, строки подсвечиваются по статусу; карточка структурирована заголовками и блоками, исправлен показ комментариев/журнала (раньше отображались не последние записи).\n- Кнопки действий собраны в две ровные колонки; в шапке остались только «Обновить» и «Новое поручение».\n- Окно «Привязка MAX» шире (720 px), текст переносится и не обрезается; убрана кнопка копирования кода, оставлена одна выделенная **«СКОПИРОВАТЬ КОМАНДУ /link»**, код по-прежнему можно выделить в поле.\n- Кнопка «Открыть в MAX» стала второстепенной.",
   "plugins": [],
   "patch": {
-    "from_version": "2.2.0.4",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.2.0.5/patch-2.2.0.4-to-2.2.0.5.zip",
-    "sha256": "bbf28cf6b42128179ceb7006d300c10389d8edbce77b37b9814a86153d01a872",
-    "size": 14720741
+    "from_version": "2.2.0.5",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.2.0.6/patch-2.2.0.5-to-2.2.0.6.zip",
+    "sha256": "bf22189501d87c5f934c573e9d875676cd4583a3d97a3687ad0deb03791497a6",
+    "size": 14719883
   },
-  "signature": "Ob0EZY9saPjHSUIyTm/li8R5RMv9ApLtTmSIvOEglnxdqhVqk+4nhZHBdteLtlz1/JC3Eojd5ES18YL6+AVnAw=="
+  "signature": "pbsCPXjyO3kSmNEWcdEXIaSPGnzcKFrxaV/xMjjDTDRF7I6FhCFjE6cGEstx3C6uIUkOg3d2riPgWcPsIxKdAw=="
 }

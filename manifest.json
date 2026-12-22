@@ -1,16 +1,16 @@
 {
-  "version": "2.2.0.2",
+  "version": "2.2.0.3",
   "release_date": "2026-12-22",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.2.0.2/EcoBuroSystem-Setup-2.2.0.2.exe",
-  "sha256": "1d2eb5fb53c1eb106efabaa28894c61089324c45780d836493b4b8b1bbf1ad7f",
-  "notes": "- «Поручения» переведены на общий HUD-стиль программы: единые кнопки, панели, заголовки и читаемые подписи.\n- Панель «Привязать MAX» — в стиле программы: код крупный, выделяемый и **копируется кнопкой**; есть копирование команды `/link КОД` и кнопка открытия бота.\n- В диалоге нового поручения: дату можно ввести вручную (ДД.ММ.ГГГГ) или выбрать в **календаре**; добавлено поле **времени** (ЧЧ:ММ, по умолчанию 18:00). Кнопка создания закреплена внизу.\n- Убран обрез правой части окна: шапка компактнее, таблица с горизонтальной прокруткой, детали и действия всегда видны.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.2.0.3/EcoBuroSystem-Setup-2.2.0.3.exe",
+  "sha256": "979016077290e49d6492f22abb26ca84d022c512dbc64b00f53531e2447304f7",
+  "notes": "- Увеличен шрифт во всех элементах «Поручений»: заголовок, подзаголовок, кнопки, фильтры, таблица (высота строки 32), детали, журнал, статус.\n- Шрифты переведены на пункты вместо пикселей — на 125/150% DPI текст больше не остаётся мелким, а масштабируется вместе с системой.\n- То же в диалоге нового поручения, календаре и панели привязки MAX (код крупный).",
   "plugins": [],
   "patch": {
-    "from_version": "2.2.0.1",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.2.0.2/patch-2.2.0.1-to-2.2.0.2.zip",
-    "sha256": "29d58fbc141f5ad2d9dd011519bde85355a2dfe2f2fac6a4863f39a6de83a88b",
-    "size": 14712635
+    "from_version": "2.2.0.2",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.2.0.3/patch-2.2.0.2-to-2.2.0.3.zip",
+    "sha256": "5c4bd2ca3508338bf92eaf0611522d0127670b7283f89063d90a54aad683d78a",
+    "size": 14712521
   },
-  "signature": "tM+AbqcJ9ErrseS86Xf0L3jq2Y5OP80VXcwr+LzMTlaJmkX9dSIA8grpMYj+jSIRFytx0iNzwVNKRK8s3jsWBw=="
+  "signature": "T3e0CUfltjjP+YO/+yTuewEtS0J48DHrT6SJ2fZIlkYXukvD1cmOMt6RgiYnMepSHP1VeIoCCWMHK3vR72WwDg=="
 }

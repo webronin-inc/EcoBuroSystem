@@ -1,16 +1,16 @@
 {
-  "version": "2.2.0.6",
+  "version": "2.3.0.0",
   "release_date": "2026-12-22",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.2.0.6/EcoBuroSystem-Setup-2.2.0.6.exe",
-  "sha256": "05f36c2bb7be5588867b0472425b95ced6a7c06c1ca4e005dfdf36ec940ea978",
-  "notes": "- «Поручения» переделаны в две панели: слева список, справа карточка выбранного поручения с описанием, результатом, обсуждением и журналом. Список сам выбирает первое поручение.\n- Таблица компактнее по колонкам, строки подсвечиваются по статусу; карточка структурирована заголовками и блоками, исправлен показ комментариев/журнала (раньше отображались не последние записи).\n- Кнопки действий собраны в две ровные колонки; в шапке остались только «Обновить» и «Новое поручение».\n- Окно «Привязка MAX» шире (720 px), текст переносится и не обрезается; убрана кнопка копирования кода, оставлена одна выделенная **«СКОПИРОВАТЬ КОМАНДУ /link»**, код по-прежнему можно выделить в поле.\n- Кнопка «Открыть в MAX» стала второстепенной.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.3.0.0/EcoBuroSystem-Setup-2.3.0.0.exe",
+  "sha256": "cbfd3145630997faafef703905698a46eb8cc094d48925b3c5fa63804b3e0b7a",
+  "notes": "- В программе появились уведомления о поручениях: новые назначения, принятие/отклонение, «Готово» с результатом, возврат на доработку, принятие результата, комментарии, напоминания и просрочка.\n- **Windows-уведомления**: всплывают тосты Windows 10/11 (winotify + PowerShell) с названием поручения и текстом события; работают, даже когда окно программы свёрнуто.\n- Внутри программы — HUD-тост с кнопкой «Открыть» (открывает «Поручения»), в окне поручений и на главном экране.\n- Фоновый опрос каждые 15 секунд; первый запуск запоминает уже известные события, чтобы не показывать старые; состояние хранится в `%APPDATA%\\\\EcoBuroSystem\\\\task_notify_<id>.json`.\n- В сборку добавлен `winotify`; если системный тост недоступен, остаётся тост внутри программы.",
   "plugins": [],
   "patch": {
-    "from_version": "2.2.0.5",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.2.0.6/patch-2.2.0.5-to-2.2.0.6.zip",
-    "sha256": "bf22189501d87c5f934c573e9d875676cd4583a3d97a3687ad0deb03791497a6",
-    "size": 14719883
+    "from_version": "2.2.0.6",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.3.0.0/patch-2.2.0.6-to-2.3.0.0.zip",
+    "sha256": "c159054e612eadd9d586209c83494cc03e133b4eb8c3937bcdaed8f133366742",
+    "size": 14743130
   },
-  "signature": "pbsCPXjyO3kSmNEWcdEXIaSPGnzcKFrxaV/xMjjDTDRF7I6FhCFjE6cGEstx3C6uIUkOg3d2riPgWcPsIxKdAw=="
+  "signature": "X8aOUXMqI8VInCJbvwGaEuIuScnElOI6Mtk8xlIG17kPNSS+sclk0U7weMhMyWJvNR3/LV3TCVyS3EV1zuX4CQ=="
 }

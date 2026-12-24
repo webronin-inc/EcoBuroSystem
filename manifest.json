@@ -1,16 +1,16 @@
 {
-  "version": "2.4.1.0",
-  "release_date": "2026-12-22",
+  "version": "2.5.0.0",
+  "release_date": "2026-12-24",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.4.1.0/EcoBuroSystem-Setup-2.4.1.0.exe",
-  "sha256": "5caa5c243cc45aae90371ba92dc09ddc2c0c905e50bb54be8158f5e75af07ff8",
-  "notes": "- В настройках MAX появился раздел **«Рассылка»**: можно отправить общее уведомление всем привязанным MAX-пользователям или проверить текст, отправив его себе.\n- Перед массовой отправкой показывается подтверждение с текстом и числом получателей.\n- После отправки показывается результат: сколько доставлено и сколько не удалось.\n- Рассылка доступна только администратору; пустой текст и тексты длиннее 4000 символов отклоняются.\n- Общее уведомление не создаёт поручение и не требует ответа.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.5.0.0/EcoBuroSystem-Setup-2.5.0.0.exe",
+  "sha256": "1e0c55d34fb0afbc1343cf4b1f47fd81f5f526cbdd864c13aea3898f28f996a4",
+  "notes": "- В AI-чате появилась кнопка **🎤**: нажмите и говорите, повторное нажатие останавливает запись и вставляет распознанный текст в поле ввода.\n- Запись идёт до 110 секунд, на экране — таймер и красная индикация; пустая или слишком короткая запись не отправляется.\n- Распознавание выполняет DeepSeek ASR на сервере; токены за распознавание не списываются, но нужен включённый AI и положительный баланс.\n- Голос работает в обоих режимах — «Чат» и «Агент». Во время записи отправка сообщения заблокирована.\n- Добавлен серверный `POST /api/v1/ai/transcribe` и модуль записи `photogrid/voice_input.py`; в сборку добавлен PyAudio.",
   "plugins": [],
   "patch": {
-    "from_version": "2.4.0.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.4.1.0/patch-2.4.0.0-to-2.4.1.0.zip",
-    "sha256": "64b1ad31cbce58e9405fb099349332cffd0f5f60b6024c27aeffbb9025ab5fe6",
-    "size": 14763914
+    "from_version": "2.4.1.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.5.0.0/patch-2.4.1.0-to-2.5.0.0.zip",
+    "sha256": "a7445dcf13ceaa04533e6078cb6e0b9769fa898ccca8d187929ed049bbfe3693",
+    "size": 14960025
   },
-  "signature": "J7+IYwFQotzXX/GvAeLJwlEjbtGqFoqbF12WoOmYD60nvT1G/GiUQlOoZk3YPxGpoB1ttVxTasIaVjkrQ5t9DA=="
+  "signature": "MLwIv6kWX++9uzUOO5+RRMdvH0n93U8LGtGYIntQw8l2YC+UsLWKQxpS1osNhMLfqOnfaBVYpAZ63uBKuZ0lCw=="
 }

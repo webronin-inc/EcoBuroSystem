@@ -1,16 +1,16 @@
 {
-  "version": "2.7.0.0",
+  "version": "2.8.0.0",
   "release_date": "2026-12-24",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.7.0.0/EcoBuroSystem-Setup-2.7.0.0.exe",
-  "sha256": "cc42f640232a591d8f876eaedd699e701ca350811cde5905e103da38fad5beaa",
-  "notes": "- Русский TTS переведён на локальный **Piper** (\nu_RU-irina-medium): нативный русский голос без английского акцента. Для не-русского текста остаётся DeepSeek TTS.\n- Ответ агента **озвучивается по мере поступления**: текст режется на предложения, первое звучит, не дожидаясь конца ответа; следующее предложение синтезируется, пока играет предыдущее.\n- Добавлена очередь TTS с защитой от устаревших ответов: при новой записи/отправке сообщения старая озвучка и очередь сбрасываются.\n- Скрипт установки русского голоса: deploy/tts-setup.sh; модель по умолчанию — /opt/ecoburo-tts/ru_RU-irina-medium.onnx.\n- Если Piper недоступен, сервер откатывается на DeepSeek TTS.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.8.0.0/EcoBuroSystem-Setup-2.8.0.0.exe",
+  "sha256": "0ef3be8bc14d0c1e3d4246a2ec6258d3cae57a72f03b3004fe4ebd9aa261f4a1",
+  "notes": "- Русская озвучка снова использует DeepSeek TTS с голосом **stella** (милый голос). Piper остался опцией: PE_TTS_PROVIDER=piper.\n- Добавлен режим **«● ДИАЛОГ»** (включён по умолчанию): после ответа AI и окончания озвучки микрофон включается сам — можно общаться без нажатий.\n- Нажатие 🎤 во время речи останавливает озвучку и начинает новую запись; потоковая озвучка по предложениям сохранена.\n- Чтобы выключить автопрослушивание, нажмите «ДИАЛОГ».",
   "plugins": [],
   "patch": {
-    "from_version": "2.6.0.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.7.0.0/patch-2.6.0.0-to-2.7.0.0.zip",
-    "sha256": "0cf8131f4db012980904979e720d92ad41ad051e458555c8db536a4c239546c4",
-    "size": 14805396
+    "from_version": "2.7.0.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.8.0.0/patch-2.7.0.0-to-2.8.0.0.zip",
+    "sha256": "08be4ac0a9719609a3ff00d00e68047f7abaeddb9a785cf062ee260ebf25b437",
+    "size": 14807260
   },
-  "signature": "aNJTg4/5NRwDHZZWEn9BDa+JwaflmqycLmGu9Vgc2rJrTujs7/pfTCtS02jak6HtepNyo7odDGKQgcxujGNlBw=="
+  "signature": "h8IuZZAxXJgn/aX5Mt7IBFFdhiYBH/ezVUn/Gx7E1qwaK3M7gPrh2vlXaLRlmN0iXgQIP1Yx85cTfanM0aVqAg=="
 }

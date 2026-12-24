@@ -1,16 +1,16 @@
 {
-  "version": "2.6.0.0",
+  "version": "2.7.0.0",
   "release_date": "2026-12-24",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.6.0.0/EcoBuroSystem-Setup-2.6.0.0.exe",
-  "sha256": "a5bc4e141b4c13a634560a0e6b091163db68f9a515279047a02c00e9e16d47ee",
-  "notes": "- 🎤 запускает голосовой режим: запись сама останавливается после ~1,6 с тишины (или по повторному нажатию), текст автоматически отправляется ассистенту — нажимать «Отправить» не нужно.\n- Рядом появилась кнопка 🔊/🔇: включить или выключить озвучку ответов AI. Так доступны оба варианта: полный голосовой диалог и голосовой ввод без озвучки.\n- Ответы озвучиваются через DeepSeek TTS (/api/v1/ai/tts), проигрывание — системным winsound; аудио ответа кэшируется во временном WAV и удаляется после проигрывания.\n- Запись по-прежнему до 110 секунд; во время записи отправка заблокирована, на экране таймер. Озвучка не списывает токены, но требует включённого AI и положительного баланса.\n- Для голосовых запросов отдельный лимит — 30 в минуту (не расходует лимит чата).",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.7.0.0/EcoBuroSystem-Setup-2.7.0.0.exe",
+  "sha256": "cc42f640232a591d8f876eaedd699e701ca350811cde5905e103da38fad5beaa",
+  "notes": "- Русский TTS переведён на локальный **Piper** (\nu_RU-irina-medium): нативный русский голос без английского акцента. Для не-русского текста остаётся DeepSeek TTS.\n- Ответ агента **озвучивается по мере поступления**: текст режется на предложения, первое звучит, не дожидаясь конца ответа; следующее предложение синтезируется, пока играет предыдущее.\n- Добавлена очередь TTS с защитой от устаревших ответов: при новой записи/отправке сообщения старая озвучка и очередь сбрасываются.\n- Скрипт установки русского голоса: deploy/tts-setup.sh; модель по умолчанию — /opt/ecoburo-tts/ru_RU-irina-medium.onnx.\n- Если Piper недоступен, сервер откатывается на DeepSeek TTS.",
   "plugins": [],
   "patch": {
-    "from_version": "2.5.0.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.6.0.0/patch-2.5.0.0-to-2.6.0.0.zip",
-    "sha256": "8e04ab71342e3de4833dde880021f1194445bb02e357994df65f66f49303d2e5",
-    "size": 14820500
+    "from_version": "2.6.0.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.7.0.0/patch-2.6.0.0-to-2.7.0.0.zip",
+    "sha256": "0cf8131f4db012980904979e720d92ad41ad051e458555c8db536a4c239546c4",
+    "size": 14805396
   },
-  "signature": "y1es5uRESjjJ51crWiAP3ak1hSq7UhPVj8QXu79kcMAxZEqYVMDbMYr3Wyl6tWzk87Vx/hyKedzeXE/FKmzgCA=="
+  "signature": "aNJTg4/5NRwDHZZWEn9BDa+JwaflmqycLmGu9Vgc2rJrTujs7/pfTCtS02jak6HtepNyo7odDGKQgcxujGNlBw=="
 }

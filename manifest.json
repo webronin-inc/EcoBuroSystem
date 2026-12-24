@@ -1,16 +1,16 @@
 {
-  "version": "2.8.0.0",
+  "version": "2.9.0.0",
   "release_date": "2026-12-24",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.8.0.0/EcoBuroSystem-Setup-2.8.0.0.exe",
-  "sha256": "0ef3be8bc14d0c1e3d4246a2ec6258d3cae57a72f03b3004fe4ebd9aa261f4a1",
-  "notes": "- Русская озвучка снова использует DeepSeek TTS с голосом **stella** (милый голос). Piper остался опцией: PE_TTS_PROVIDER=piper.\n- Добавлен режим **«● ДИАЛОГ»** (включён по умолчанию): после ответа AI и окончания озвучки микрофон включается сам — можно общаться без нажатий.\n- Нажатие 🎤 во время речи останавливает озвучку и начинает новую запись; потоковая озвучка по предложениям сохранена.\n- Чтобы выключить автопрослушивание, нажмите «ДИАЛОГ».",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.9.0.0/EcoBuroSystem-Setup-2.9.0.0.exe",
+  "sha256": "02838fa5e032a6cd07ecba61aea8ecf2a9d962998e51099e17bbd6261a10a8af",
+  "notes": "- Команды «открой ссылку …», «открой Google/Яндекс/YouTube/Авито…», «загугли …», «найди в гугле …» выполняются сразу локально, без кругов агента: браузер открывает URL или страницу поиска, в чат добавляется короткий ответ.\n- Для длинных первых предложений TTS режет текст на фрагменты до 160 символов — озвучка стартует раньше и не ждёт конца длинной фразы.\n- В быстрых командах сохраняется голосовой режим: после действия AI коротко подтверждает голосом, затем микрофон снова слушает (если включён «ДИАЛОГ»).\n- Голос остаётся DeepSeek TTS stella; Piper по-прежнему доступен через PE_TTS_PROVIDER=piper.",
   "plugins": [],
   "patch": {
-    "from_version": "2.7.0.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.8.0.0/patch-2.7.0.0-to-2.8.0.0.zip",
-    "sha256": "08be4ac0a9719609a3ff00d00e68047f7abaeddb9a785cf062ee260ebf25b437",
-    "size": 14807260
+    "from_version": "2.8.0.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.9.0.0/patch-2.8.0.0-to-2.9.0.0.zip",
+    "sha256": "0bc2b115982a8a970e8ad08aa02245a0c407a90edfe4c4b2549911b5e97fd4d9",
+    "size": 14810770
   },
-  "signature": "h8IuZZAxXJgn/aX5Mt7IBFFdhiYBH/ezVUn/Gx7E1qwaK3M7gPrh2vlXaLRlmN0iXgQIP1Yx85cTfanM0aVqAg=="
+  "signature": "Tx/DO63DKmVQMCFkbKsayJF8+Cg7/ZRcQTNx5kDyUdwp4nyD8qSigP/QCwL0NIVsAIQ6mTwcfxeDYzPj/NBbDA=="
 }

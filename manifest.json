@@ -1,16 +1,16 @@
 {
-  "version": "2.10.0.0",
+  "version": "2.11.0.0",
   "release_date": "2026-12-25",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.10.0.0/EcoBuroSystem-Setup-2.10.0.0.exe",
-  "sha256": "003cf0d0bad3eac226062495deb76c92f3f45e4e7d7365098a3e46b9b6a4b167",
-  "notes": "- В «Пульте» появилась секция **«ГОЛОС»**: Стелла, Тайд, Светлана, Ирина, Денис, Дмитрий. Выбор сохраняется в \u0007i_voice и применяется к новым фразам без перезапуска.\n- По умолчанию в программе — «Стелла»; локальные Piper-голоса и Edge-голос можно выбрать в любой момент.\n- Перед отправкой в TTS текст очищается от Markdown, ссылок, HTML, эмодзи, знаков препинания и прочих символов — вслух произносятся только слова и числа.\n- Готовы голоса: DeepSeek stella/\tide, Edge svetlana, локальные Piper irina/denis/dmitri; список легко расширять новыми голосами.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.11.0.0/EcoBuroSystem-Setup-2.11.0.0.exe",
+  "sha256": "36299faa40794fa0886e30302479a08a43163c0cea3eaa43412692f1d45d9e9d",
+  "notes": "- Выбор голоса перенесён из AI-окна в админку: **AI → «Голос озвучки»**. Пользователи больше не могут выбирать голос самостоятельно.\n- Сервер игнорирует поле \u000boice из запроса и берёт голос из административной настройки \u0007i_tts_voice; смена применяется без перезапуска.\n- Добавлены 10 голосов **Yandex SpeechKit**: Джейн, Алёна, Даша, Маша (детский), Филипп, Ермил, Александр, Захар, София (LiveTTS), Сергей (LiveTTS).\n- Всего доступно 16 голосов: DeepSeek, Edge, локальные Piper и Yandex. Для Yandex нужен ключ YANDEX_SPEECHKIT_API_KEY в окружении сервера.\n- Список голосов отдаётся сервером, поэтому новые голоса можно добавлять без изменения интерфейса.",
   "plugins": [],
   "patch": {
-    "from_version": "2.9.0.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.10.0.0/patch-2.9.0.0-to-2.10.0.0.zip",
-    "sha256": "198446134a5f2967303c1c2f027532966f0c89f8dc573e4d411c7e25c1bc3b28",
-    "size": 14814889
+    "from_version": "2.10.0.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.11.0.0/patch-2.10.0.0-to-2.11.0.0.zip",
+    "sha256": "3ed4789b7174a325db68dc95fe936918db6a73e04b4973fcad5d10b4b28000e5",
+    "size": 14815372
   },
-  "signature": "ewoyGAdBAB/NePmpz5rRKNILw+dMu5rhusL7/GNke2HaRAylug4zo2L6JjIaKJybh5s0ivf33T/0tCOVqAfGDA=="
+  "signature": "W0V62IA4KAFGCWmvXCDtAPlIakubpVyWW7Zfgz6Y3wH0ErgSYTViUOk+ReAMC7F4ark1ms6L58LJQxCxIQJbDg=="
 }

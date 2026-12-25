@@ -1,16 +1,16 @@
 {
-  "version": "2.11.0.0",
+  "version": "2.12.0.0",
   "release_date": "2026-12-25",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.11.0.0/EcoBuroSystem-Setup-2.11.0.0.exe",
-  "sha256": "36299faa40794fa0886e30302479a08a43163c0cea3eaa43412692f1d45d9e9d",
-  "notes": "- Выбор голоса перенесён из AI-окна в админку: **AI → «Голос озвучки»**. Пользователи больше не могут выбирать голос самостоятельно.\n- Сервер игнорирует поле \u000boice из запроса и берёт голос из административной настройки \u0007i_tts_voice; смена применяется без перезапуска.\n- Добавлены 10 голосов **Yandex SpeechKit**: Джейн, Алёна, Даша, Маша (детский), Филипп, Ермил, Александр, Захар, София (LiveTTS), Сергей (LiveTTS).\n- Всего доступно 16 голосов: DeepSeek, Edge, локальные Piper и Yandex. Для Yandex нужен ключ YANDEX_SPEECHKIT_API_KEY в окружении сервера.\n- Список голосов отдаётся сервером, поэтому новые голоса можно добавлять без изменения интерфейса.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.12.0.0/EcoBuroSystem-Setup-2.12.0.0.exe",
+  "sha256": "7597d89ea9eaff623c45ae3b5a787e334a435b0625f1fe808242e619b8b7ca53",
+  "notes": "- certifi и cacert.pem явно включаются в сборку; убран небезопасный fallback с отключением проверки сертификата.\n- TEMP/TMP чинятся в самом начале запуска — до патч-helper, deeplink и DSH; обновление использует исправленный TEMP.\n- Улучшен выбор резервной TEMP-папки: сначала короткие ASCII-пути, затем пользовательские; Word-профиль чинится при старте.\n- В «Настройки → Сеть» добавлена проверка HTTPS-сертификата и TEMP/TMP с кнопкой «Починить TEMP».\n- В диагностический zip добавлены сведения о сертификате сервера и состоянии TEMP.\n- Поддержка корпоративного CA через переменную PE_CA_BUNDLE; памятка — docs/TEMP-CERTIFICATES.md.",
   "plugins": [],
   "patch": {
-    "from_version": "2.10.0.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.11.0.0/patch-2.10.0.0-to-2.11.0.0.zip",
-    "sha256": "3ed4789b7174a325db68dc95fe936918db6a73e04b4973fcad5d10b4b28000e5",
-    "size": 14815372
+    "from_version": "2.11.0.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.12.0.0/patch-2.11.0.0-to-2.12.0.0.zip",
+    "sha256": "7dbc1905c988b9ac0ff783d6d4b1c57a9393ccbc5980378f293c73b33b95cbcd",
+    "size": 14825541
   },
-  "signature": "W0V62IA4KAFGCWmvXCDtAPlIakubpVyWW7Zfgz6Y3wH0ErgSYTViUOk+ReAMC7F4ark1ms6L58LJQxCxIQJbDg=="
+  "signature": "AT0xq8dvLk8fEf8wgcPEJ/jqFnqZbk3F1qGVeAwic4W5NpCTOXCiUK9K8JaAgGrG5IxGC/r0sn/yGyAwZZ65Bw=="
 }

@@ -1,16 +1,16 @@
 {
-  "version": "2.12.0.0",
-  "release_date": "2026-12-25",
+  "version": "2.13.0.0",
+  "release_date": "2026-12-26",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.12.0.0/EcoBuroSystem-Setup-2.12.0.0.exe",
-  "sha256": "7597d89ea9eaff623c45ae3b5a787e334a435b0625f1fe808242e619b8b7ca53",
-  "notes": "- certifi и cacert.pem явно включаются в сборку; убран небезопасный fallback с отключением проверки сертификата.\n- TEMP/TMP чинятся в самом начале запуска — до патч-helper, deeplink и DSH; обновление использует исправленный TEMP.\n- Улучшен выбор резервной TEMP-папки: сначала короткие ASCII-пути, затем пользовательские; Word-профиль чинится при старте.\n- В «Настройки → Сеть» добавлена проверка HTTPS-сертификата и TEMP/TMP с кнопкой «Починить TEMP».\n- В диагностический zip добавлены сведения о сертификате сервера и состоянии TEMP.\n- Поддержка корпоративного CA через переменную PE_CA_BUNDLE; памятка — docs/TEMP-CERTIFICATES.md.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.13.0.0/EcoBuroSystem-Setup-2.13.0.0.exe",
+  "sha256": "29807e29f2ca54b4620f9b5c4edec8155b7afa12deadad1aedee2e3558f16705",
+  "notes": "- AI-чат переведён на минималистичный HUD из референса: единый тёмный фон, скруглённые карточки и пузыри, «Пульт» справа, компактная верхняя панель.\n- Все скругления сглажены: кнопки, чипы, карточки, пузыри, композер, аватары и окно поиска рисуются с антиалиасингом — пиксельная «лесенка» убрана.\n- Скан-линии стали фоном только поля чата: они не заходят в поле ввода, не перекрывают текст и не рисуются поверх остального интерфейса; контраст снижен.\n- Поиск по сессиям открывается по центру поверх размытого фона: подсказки из всех чатов, переход к сообщению, закрытие кликом вне палитры или по Esc.\n- «Пульт» нормализован: показывает актуальные чат, модель, голос, рабочую папку и время; данные обновляются в реальном времени.\n- Исправлены кнопка повтора после ошибки, отображение голоса из серверного состояния и мелкие артефакты рамок.\n- Перед входом требуется актуальная версия: старые клиенты получают экран обновления и могут скачать установщик; администратор по-прежнему может войти для обслуживания.",
   "plugins": [],
   "patch": {
-    "from_version": "2.11.0.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.12.0.0/patch-2.11.0.0-to-2.12.0.0.zip",
-    "sha256": "7dbc1905c988b9ac0ff783d6d4b1c57a9393ccbc5980378f293c73b33b95cbcd",
-    "size": 14825541
+    "from_version": "2.12.0.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.13.0.0/patch-2.12.0.0-to-2.13.0.0.zip",
+    "sha256": "b5e913980efea47b978937f6ff14ba60c8525b3ffa69615c71b0f8323f8a50f2",
+    "size": 14865070
   },
-  "signature": "AT0xq8dvLk8fEf8wgcPEJ/jqFnqZbk3F1qGVeAwic4W5NpCTOXCiUK9K8JaAgGrG5IxGC/r0sn/yGyAwZZ65Bw=="
+  "signature": "7VTazv2QDGrmI2jlXgE8haGs7jGfQPLUG3AswFO1Dt3Sn5OF0h/1ARWCVVbEyIH+wfvMC28sg2qU/pHlJUF1Ag=="
 }

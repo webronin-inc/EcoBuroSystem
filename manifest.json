@@ -1,16 +1,16 @@
 {
-  "version": "2.13.4.1",
+  "version": "2.13.4.2",
   "release_date": "2026-12-27",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.13.4.1/EcoBuroSystem-Setup-2.13.4.1.exe",
-  "sha256": "ffdd95b84de47477f81054345715625f80c878a45198639daec688d60df19472",
-  "notes": "- Исправлен огромный пустой разрыв под ответом с Markdown-таблицей: после выноса таблицы в карточку высота текста пересчитывается заново, и таблица больше не уезжает вниз через пустые строки.\n- Тот же пересчёт выполняется после завершения ответа и через короткую задержку, чтобы отложенная подгонка высоты не возвращала разрыв.\n- Перед входом требуется версия 2.13.4.1.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.13.4.2/EcoBuroSystem-Setup-2.13.4.2.exe",
+  "sha256": "c18e631cad4eb0916695731fa60d5f8cfa99c33c7d4c4f268f8d9a43a5b1b4ba",
+  "notes": "- Исправлен пустой разрыв между ответом и таблицей для длинных ответов: высота текста больше не «раздувается» из-за отложенной проверки до фактической раскладки Text.\n- Колесо мыши над таблицей и другими поздними блоками ответа теперь прокручивает ленту — кликать по полю чата больше не нужно.\n- Перед входом требуется версия 2.13.4.2.",
   "plugins": [],
   "patch": {
-    "from_version": "2.13.4.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.13.4.1/patch-2.13.4.0-to-2.13.4.1.zip",
-    "sha256": "56adb49439be28c8c507204ec0da6c91df6bf6d2c554aa42a86a626410dbc46c",
-    "size": 14960036
+    "from_version": "2.13.4.1",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.13.4.2/patch-2.13.4.1-to-2.13.4.2.zip",
+    "sha256": "321f1c5d77722a3fd6358b06b5cbc6c521700846ebe626c619a5015800ec7b9c",
+    "size": 14960773
   },
-  "signature": "R5K4htXL4CLKfgxsk00VHvpl+Ox+16AYo3qlHw3fwLK/WsE4qr1AytnvTEnnFgUe/kABuSfOvz59fxwmpVTSBA=="
+  "signature": "J8PpjtEYZPhk7t0QxForqPvP3vEuGpjyzDNs4BAKpGq/EydgTiZAjRsYRxoE80gIJVCto41DWV6o1Ks/recqDQ=="
 }

@@ -1,16 +1,16 @@
 {
-  "version": "2.13.4.5",
+  "version": "2.13.4.6",
   "release_date": "2026-12-27",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.13.4.5/EcoBuroSystem-Setup-2.13.4.5.exe",
-  "sha256": "5f2362d19484fa79bc13ff7622e5ebe282d763ed56375bebdc5f4e69dda60c04",
-  "notes": "- При наведении на файловую ссылку курсор становится рукой, а текст ссылки чуть ярче.\n- После ухода курсора текст возвращается к обычному виду, курсор — к текстовому.\n- Остальные интерактивные элементы (вложения, кнопки, строки чатов и поиск) уже имели hand-курсор — добавлен только недостающий случай.\n- Перед входом требуется версия 2.13.4.5.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.13.4.6/EcoBuroSystem-Setup-2.13.4.6.exe",
+  "sha256": "9e133429a08dc76be4727921ff5ae9244d8fbeb692d4726fc699c466786e28fe",
+  "notes": "- Исправлено отображение конструкций вида `**`Готово`:**`, а также жирного/курсива/зачёркивания и ссылок с inline-кодом: сырые `**`, обратные кавычки, `~~` и `](` больше не остаются в тексте.\n- `***жирный курсив***` теперь отображается без лишних звёздочек; экранированные маркеры остаются буквальными, а не съедаются форматтером.\n- Проверены все сохранённые ответы: сырых маркеров форматирования в ленте не осталось.\n- Сниппеты поиска тоже показывают подпись ссылки вместо `[файл](путь)` и не содержат сырой Markdown-разметки.\n- Перед входом требуется версия 2.13.4.6.",
   "plugins": [],
   "patch": {
-    "from_version": "2.13.4.4",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.13.4.5/patch-2.13.4.4-to-2.13.4.5.zip",
-    "sha256": "844ca01e9deb3dbfb5de35e210ce7925226f1d0f913b3ba82ae4d99611d5de42",
-    "size": 14961690
+    "from_version": "2.13.4.5",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.13.4.6/patch-2.13.4.5-to-2.13.4.6.zip",
+    "sha256": "c5525855d1e0986c83bc567b32262ecdf7371320f22f51fafc396aee26b2b389",
+    "size": 14961806
   },
-  "signature": "jgndfaR4sN3keNz1glm5drELV89r4ouQY3wRtm/fTmsqr3PriMyI6HDxz4t9ou7f1BwI+1fPkptSjIMm9gC+Bg=="
+  "signature": "KDoJYxF0+uxltAovUppbXQ/aZEBU+vC4GIt0tewO6m1LbJH97VE96813JWMsE2SwX9oCINPb/E9eliTrlSz7BA=="
 }

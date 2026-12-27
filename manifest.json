@@ -1,16 +1,16 @@
 {
-  "version": "2.13.4.0",
+  "version": "2.13.4.1",
   "release_date": "2026-12-27",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.13.4.0/EcoBuroSystem-Setup-2.13.4.0.exe",
-  "sha256": "1605ba6efbaf191c4bb24295688e5b9aad47bc8936ed8b5e05157887e0087320",
-  "notes": "- Ответ агента больше не разрывается на два пузыря вокруг блока действий: весь текст идёт одним сообщением, а действия показываются над ним и скрываются после завершения.\n- Кнопки **«Пауза»** и **«Стоп»** увеличены и получили иконки: «Пауза» — янтарная, «Стоп» — красная.\n- Во время ответа кнопка **«Отправить»** скрывается; на её месте показываются только «Пауза» и «Стоп». После окончания хода «Отправить» возвращается.\n- Перед входом требуется версия 2.13.4.0.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.13.4.1/EcoBuroSystem-Setup-2.13.4.1.exe",
+  "sha256": "ffdd95b84de47477f81054345715625f80c878a45198639daec688d60df19472",
+  "notes": "- Исправлен огромный пустой разрыв под ответом с Markdown-таблицей: после выноса таблицы в карточку высота текста пересчитывается заново, и таблица больше не уезжает вниз через пустые строки.\n- Тот же пересчёт выполняется после завершения ответа и через короткую задержку, чтобы отложенная подгонка высоты не возвращала разрыв.\n- Перед входом требуется версия 2.13.4.1.",
   "plugins": [],
   "patch": {
-    "from_version": "2.13.3.0",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.13.4.0/patch-2.13.3.0-to-2.13.4.0.zip",
-    "sha256": "19f19a6ff07690aba00e016f521c4191828bd2aad2bf42be398c0bd41959edd1",
-    "size": 14959046
+    "from_version": "2.13.4.0",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.13.4.1/patch-2.13.4.0-to-2.13.4.1.zip",
+    "sha256": "56adb49439be28c8c507204ec0da6c91df6bf6d2c554aa42a86a626410dbc46c",
+    "size": 14960036
   },
-  "signature": "kryi/GKWfYFlqzKQED1S77ctTU6JG7RWzL54Z/zE0NeIfRTCNESrj/Y94mROvfGNKzqw4QByynzSDAgjfk6rBw=="
+  "signature": "R5K4htXL4CLKfgxsk00VHvpl+Ox+16AYo3qlHw3fwLK/WsE4qr1AytnvTEnnFgUe/kABuSfOvz59fxwmpVTSBA=="
 }

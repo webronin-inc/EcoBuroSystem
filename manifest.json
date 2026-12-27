@@ -1,16 +1,16 @@
 {
-  "version": "2.13.4.6",
+  "version": "2.13.4.7",
   "release_date": "2026-12-27",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://ecosystemburo.ru/downloads/EcoBuroSystem-Setup-2.13.4.6.exe",
-  "sha256": "9e133429a08dc76be4727921ff5ae9244d8fbeb692d4726fc699c466786e28fe",
-  "notes": "- Исправлено отображение конструкций вида `**`Готово`:**`, а также жирного/курсива/зачёркивания и ссылок с inline-кодом: сырые `**`, обратные кавычки, `~~` и `](` больше не остаются в тексте.\n- `***жирный курсив***` теперь отображается без лишних звёздочек; экранированные маркеры остаются буквальными, а не съедаются форматтером.\n- Проверены все сохранённые ответы: сырых маркеров форматирования в ленте не осталось.\n- Сниппеты поиска тоже показывают подпись ссылки вместо `[файл](путь)` и не содержат сырой Markdown-разметки.\n- Перед входом требуется версия 2.13.4.6.",
+  "download_url": "https://ecosystemburo.ru/downloads/EcoBuroSystem-Setup-2.13.4.7.exe",
+  "sha256": "fe00f229ea9688991f83da622ebd0028e9b3a2838b342e2ec2b19f3530845521",
+  "notes": "- Исправлена ошибка «Не удалось получить ответ модели» при работе агента в рабочей папке на диске, отличном от `C:` (например, `D:\\Нейронка`): pkg-рантайм DSH искал нативный модуль `koffi.node` по адресу `D:\\snapshot\\...` и падал.\n- Добавлен preload, который извлекает нативные модули из pkg-snapshot на любом диске; на `C:` он не мешает штатному механизму.\n- До обновления помогает перенос рабочей папки на `C:` (например, `C:\\Нейронка`) — на 2.13.4.6 агент в такой папке работает.\n- Перед входом требуется версия 2.13.4.7.",
   "plugins": [],
   "patch": {
-    "from_version": "2.13.4.5",
-    "url": "https://ecosystemburo.ru/downloads/patch-2.13.4.5-to-2.13.4.6.zip",
-    "sha256": "c5525855d1e0986c83bc567b32262ecdf7371320f22f51fafc396aee26b2b389",
-    "size": 14961806
+    "from_version": "2.13.4.6",
+    "url": "https://ecosystemburo.ru/downloads/patch-2.13.4.6-to-2.13.4.7.zip",
+    "sha256": "689289919a0f495ce5f6d8058e9ab7b30f6467f385fefad3b7ad68fec6e07c11",
+    "size": 14965262
   },
-  "signature": "uiZhHJ7eavFm9XaRb7xFJa2oY8H4QT4AmprrQRaVfaYyv8p6F1dmB8t/tKZFnJHw6TG0AHrm+H9LwbQxIgHKAw=="
+  "signature": "uwFfnPbe/qpOTZOLcAYLobqkqzQvhy3749u/JEokUhLzdQqQRvAjTuiA6dGgSgxYyPqFchXp3XBvgqsmiQjlAA=="
 }

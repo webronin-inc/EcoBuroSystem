@@ -1,16 +1,16 @@
 {
-  "version": "2.13.4.3",
+  "version": "2.13.4.4",
   "release_date": "2026-12-27",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.13.4.3/EcoBuroSystem-Setup-2.13.4.3.exe",
-  "sha256": "1aeb20e359c61b990e53e3a72a2ecbe82a7c891ebe075728e11a64d40b682f2e",
-  "notes": "- Убрана системная рамка фокуса вокруг поля чата: после клика по ленте она больше не выглядит выделенным отдельным блоком.\n- Рамка ленты остаётся только как подсветка при перетаскивании файлов.\n- Перед входом требуется версия 2.13.4.3.",
+  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.13.4.4/EcoBuroSystem-Setup-2.13.4.4.exe",
+  "sha256": "c007efee4b555f903e1f8b5f11932ebebfadd5a4d8c45673ce7d8d72b7fdb70c",
+  "notes": "- Фокус в тексте сообщения больше не рисует системную рамку вокруг всего пузыря.\n- У ответа агента рамка полностью исчезает; у сообщения пользователя остаётся только штатный бордер пузыря.\n- Перед входом требуется версия 2.13.4.4.",
   "plugins": [],
   "patch": {
-    "from_version": "2.13.4.2",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.13.4.3/patch-2.13.4.2-to-2.13.4.3.zip",
-    "sha256": "35267c27c15a409749428f13ead5528711253d06bdc1060430e832bcf5c03a18",
-    "size": 14960694
+    "from_version": "2.13.4.3",
+    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.13.4.4/patch-2.13.4.3-to-2.13.4.4.zip",
+    "sha256": "588aae13e60e62faf851eaabc646a274c77d10e170e49ee960eba5b3725c12f8",
+    "size": 14961335
   },
-  "signature": "ROfNHbEw2c7AWiKFZVRSTEXoFthmVHXa7414ApBPeynSTQKQLneWaZnMMxTQyu4mmBN1EffvI8bLLeyBtRJpAg=="
+  "signature": "qLhZlHncm9L1aSowywuzDt4niXkDysQq2IyxumR+3GdJDZylFyAtsszileSdZ4UA3b2gIJvSFRv99R0/aS5qCg=="
 }

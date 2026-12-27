@@ -2,15 +2,15 @@
   "version": "2.13.4.6",
   "release_date": "2026-12-27",
   "homepage": "https://github.com/webronin-inc/PhotoEnjoyer",
-  "download_url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.13.4.6/EcoBuroSystem-Setup-2.13.4.6.exe",
+  "download_url": "https://ecosystemburo.ru/downloads/EcoBuroSystem-Setup-2.13.4.6.exe",
   "sha256": "9e133429a08dc76be4727921ff5ae9244d8fbeb692d4726fc699c466786e28fe",
   "notes": "- Исправлено отображение конструкций вида `**`Готово`:**`, а также жирного/курсива/зачёркивания и ссылок с inline-кодом: сырые `**`, обратные кавычки, `~~` и `](` больше не остаются в тексте.\n- `***жирный курсив***` теперь отображается без лишних звёздочек; экранированные маркеры остаются буквальными, а не съедаются форматтером.\n- Проверены все сохранённые ответы: сырых маркеров форматирования в ленте не осталось.\n- Сниппеты поиска тоже показывают подпись ссылки вместо `[файл](путь)` и не содержат сырой Markdown-разметки.\n- Перед входом требуется версия 2.13.4.6.",
   "plugins": [],
   "patch": {
     "from_version": "2.13.4.5",
-    "url": "https://github.com/webronin-inc/EcoBuroSystem/releases/download/v2.13.4.6/patch-2.13.4.5-to-2.13.4.6.zip",
+    "url": "https://ecosystemburo.ru/downloads/patch-2.13.4.5-to-2.13.4.6.zip",
     "sha256": "c5525855d1e0986c83bc567b32262ecdf7371320f22f51fafc396aee26b2b389",
     "size": 14961806
   },
-  "signature": "KDoJYxF0+uxltAovUppbXQ/aZEBU+vC4GIt0tewO6m1LbJH97VE96813JWMsE2SwX9oCINPb/E9eliTrlSz7BA=="
+  "signature": "uiZhHJ7eavFm9XaRb7xFJa2oY8H4QT4AmprrQRaVfaYyv8p6F1dmB8t/tKZFnJHw6TG0AHrm+H9LwbQxIgHKAw=="
 }
